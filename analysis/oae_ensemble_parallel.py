@@ -46,6 +46,8 @@ WORKER_ENVIRONMENT = {
 
 SPACE_3D = ["s_rho", "eta_rho", "xi_rho"]
 SPACE_2D = ["eta_rho", "xi_rho"]
+# All rho points but the outermost row and column on each side (the boundary points)
+INTERIOR = {"eta_rho": slice(1, -1), "xi_rho": slice(1, -1)}
 
 _GRID = None  # the roms-tools grid of a worker process, set by _init_worker
 
@@ -148,19 +150,24 @@ def cdr_sums(path):
     """Domain sums that the roms-tools CDR metrics are built from, for one cdr file.
 
     The sums are the ones in roms-tools' `compute_cdr_metrics`, formed the same way:
-    the difference of the two fields first, then the sum over the domain.
+    the difference of the two fields first, then the sum over the domain. The two
+    area-weighted sums are returned twice, over the whole domain and over the interior
+    points only, because roms-tools versions differ in which of the two they use
+    (see `cdr_metrics_from_sums`).
     """
     ds = _open(path).ds
     area = 1 / (_GRID.ds["pm"] * _GRID.ds["pn"])  # m2
+    flux = (ds["FG_CO2"] - ds["FG_ALT_CO2"]) * area  # air-sea CO2 flux anomaly
+    dic = (ds["hDIC"] - ds["hDIC_ALT_CO2"]) * area  # DIC inventory anomaly
 
     sums = xr.Dataset(
         {
             # alkalinity added by the release, per unit time
             "source": (ds["ALK_source"] - ds["DIC_source"]).sum(SPACE_3D),
-            # air-sea CO2 flux anomaly, integrated over the domain
-            "flux": ((ds["FG_CO2"] - ds["FG_ALT_CO2"]) * area).sum(SPACE_2D),
-            # DIC inventory anomaly of the domain
-            "dic": ((ds["hDIC"] - ds["hDIC_ALT_CO2"]) * area).sum(SPACE_3D),
+            "flux": flux.sum(SPACE_2D),
+            "flux_interior": flux.isel(INTERIOR).sum(SPACE_2D),
+            "dic": dic.sum(SPACE_3D),
+            "dic_interior": dic.isel(INTERIOR).sum(SPACE_3D),
             # the checks roms-tools makes on the release: ALK_source >= 0, DIC_source <= 0
             "alk_source_ok": (ds["ALK_source"] >= 0).all(SPACE_3D),
             "dic_source_ok": (ds["DIC_source"] <= 0).all(SPACE_3D),
@@ -180,38 +187,81 @@ def cdr_metrics_from_sums(sums):
     """roms-tools CDR metrics from the per-record domain sums of `cdr_sums`.
 
     roms-tools' `compute_cdr_metrics` sums fields over the domain. Here the domain sums
-    are handed to it as the fields of a one-cell domain of unit area, so the cumulative
-    sums, the efficiencies and the conversion to tonnes of CO2 are its own.
+    are handed to it as the fields of a small stand-in domain of unit cell area, so the
+    cumulative sums, the efficiencies and the conversion to tonnes of CO2 are its own.
+
+    The stand-in domain is 3 x 3 cells. Its centre cell holds the sum over the interior
+    points, and one edge cell holds the sum over the outermost row and column on each
+    side (the boundary points). roms-tools 5.1.1 integrates the flux and DIC anomalies
+    over the whole domain; later versions leave the boundary points out. Either way it
+    gets the same number from the stand-in domain as from the full fields. The result is
+    checked against the sums, so a roms-tools that integrates differently again stops
+    here instead of returning wrong numbers.
     """
     if not bool(sums["alk_source_ok"].all()):
         raise ValueError("'ALK_source' contains negative values, which violates release constraints.")
     if not bool(sums["dic_source_ok"].all()):
         raise ValueError("'DIC_source' contains positive values, which violates release constraints.")
 
-    def one_cell(values, dims, units=None):
-        values = np.asarray(values, dtype=float)
-        shape = (values.size,) + (1,) * (len(dims) - 1)
-        attrs = {"units": units} if units else {}
-        return (dims, values.reshape(shape), attrs)
+    n_time = sums.sizes["time"]
+
+    def stand_in(dims, centre, edge=None, units=None):
+        values = np.zeros((n_time,) + (1,) * (len(dims) - 3) + (3, 3))
+        values[..., 1, 1] = np.asarray(centre, dtype=float).reshape((n_time,) + (1,) * (len(dims) - 3))
+        if edge is not None:
+            values[..., 0, 0] = np.asarray(edge, dtype=float).reshape((n_time,) + (1,) * (len(dims) - 3))
+        return (dims, values, {"units": units} if units else {})
 
     dims_3d = ("time", "s_rho", "eta_rho", "xi_rho")
     dims_2d = ("time", "eta_rho", "xi_rho")
-    zeros = np.zeros(sums.sizes["time"])
-    one_cell_domain = xr.Dataset(
+    stand_in_domain = xr.Dataset(
         {
             "avg_begin_time": sums["avg_begin_time"],
             "avg_end_time": sums["avg_end_time"],
-            "ALK_source": one_cell(sums["source"], dims_3d),
-            "DIC_source": one_cell(zeros, dims_3d),
-            "FG_CO2": one_cell(sums["flux"], dims_2d, sums.attrs.get("flux_units")),
-            "FG_ALT_CO2": one_cell(zeros, dims_2d),
-            "hDIC": one_cell(sums["dic"], dims_3d, sums.attrs.get("dic_units")),
-            "hDIC_ALT_CO2": one_cell(zeros, dims_3d),
+            "ALK_source": stand_in(dims_3d, sums["source"]),
+            "DIC_source": stand_in(dims_3d, np.zeros(n_time)),
+            "FG_CO2": stand_in(
+                dims_2d, sums["flux_interior"], sums["flux"] - sums["flux_interior"], sums.attrs.get("flux_units")
+            ),
+            "FG_ALT_CO2": stand_in(dims_2d, np.zeros(n_time)),
+            "hDIC": stand_in(
+                dims_3d, sums["dic_interior"], sums["dic"] - sums["dic_interior"], sums.attrs.get("dic_units")
+            ),
+            "hDIC_ALT_CO2": stand_in(dims_3d, np.zeros(n_time)),
         },
         coords={"time": sums["time"]},
     )
-    unit_area = xr.Dataset({name: (("eta_rho", "xi_rho"), np.ones((1, 1))) for name in ("pm", "pn")})
-    return compute_cdr_metrics(one_cell_domain, unit_area)
+    unit_area = xr.Dataset({name: (("eta_rho", "xi_rho"), np.ones((3, 3))) for name in ("pm", "pn")})
+    ds_cdr = compute_cdr_metrics(stand_in_domain, unit_area)
+    ds_cdr.attrs["integration_domain"] = _integration_domain(ds_cdr, sums)
+    return ds_cdr
+
+
+def _integration_domain(ds_cdr, sums):
+    """Which points roms-tools integrated the DIC anomaly over, found from its result.
+
+    The efficiency from the DIC difference times the cumulative source is the integrated
+    DIC anomaly. It must equal one of the two sums of `cdr_sums`.
+    """
+    window = sums["avg_end_time"] - sums["avg_begin_time"]
+    cumulative_source = (sums["source"] * window).cumsum("time")
+    released = (cumulative_source > 0).values
+    if not released.any():
+        return "not determined (no release in these records)"
+    dic_used = (ds_cdr["cdr_efficiency_from_DIC_difference"] * cumulative_source).values[released]
+    candidates = {
+        "interior points (boundary points left out)": sums["dic_interior"].values[released],
+        "whole domain": sums["dic"].values[released],
+    }
+    for name, expected in candidates.items():
+        scale = max(np.abs(expected).max(), np.finfo(float).tiny)
+        if np.allclose(dic_used, expected, rtol=1e-9, atol=1e-12 * scale):
+            return name
+    raise RuntimeError(
+        "roms-tools' compute_cdr_metrics did not return the DIC anomaly summed over the whole "
+        "domain or over its interior points, so the CDR metrics cannot be built from per-file sums "
+        "with this roms-tools version. oae_ensemble_parallel.cdr_metrics_from_sums needs updating."
+    )
 
 
 def cdr_metrics(files_by_member, grid_path, n_workers):
