@@ -9,7 +9,8 @@ It replaces [C-Star-in-Hvalfjordur](https://github.com/CWorthy-Ocean/C-Star-in-H
 ```
 setup/      per-domain forge blueprints, workplans and inputs prepared outside forge (Iceland0–3)
 data/       observed data: staging notebook, field data files; raw/ and staged/ are not tracked
-analysis/   model–observation comparison and OAE analysis notebooks, and the roms_regrid.py helper
+analysis/   model–observation comparison and OAE analysis notebooks, and the roms_regrid.py and
+            oae_ensemble_parallel.py helpers
 docs/       introduction page of the documentation site
 images/     photographs and logos used by the documentation site
 archive/    files from the old layout, kept locally and not tracked (see archive/README.md)
