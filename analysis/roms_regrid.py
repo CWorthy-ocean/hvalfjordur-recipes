@@ -16,8 +16,8 @@ def roms_regrid(gridfile,romsfile):
 
     ds_out = xr.Dataset(
         {
-            "lon": (["lon"], np.arange(lon_min, lon_max, lon_step), {"units": "degrees_north"}),
-            "lat": (["lat"], np.arange(lat_min, lat_max, lat_step), {"units": "degrees_east"}),
+            "lon": (["lon"], np.arange(lon_min, lon_max, lon_step), {"units": "degrees_east"}),
+            "lat": (["lat"], np.arange(lat_min, lat_max, lat_step), {"units": "degrees_north"}),
         }
     )
 
@@ -46,8 +46,8 @@ def roms_regrid_u(gridfile,romsfile):
 
     ds_out = xr.Dataset(
         {
-            "lon": (["lon"], np.arange(lon_min, lon_max, lon_step), {"units": "degrees_north"}),
-            "lat": (["lat"], np.arange(lat_min, lat_max, lat_step), {"units": "degrees_east"}),
+            "lon": (["lon"], np.arange(lon_min, lon_max, lon_step), {"units": "degrees_east"}),
+            "lat": (["lat"], np.arange(lat_min, lat_max, lat_step), {"units": "degrees_north"}),
         }
     )
 
@@ -77,8 +77,8 @@ def roms_regrid_v(gridfile,romsfile):
 
     ds_out = xr.Dataset(
         {
-            "lon": (["lon"], np.arange(lon_min, lon_max, lon_step), {"units": "degrees_north"}),
-            "lat": (["lat"], np.arange(lat_min, lat_max, lat_step), {"units": "degrees_east"}),
+            "lon": (["lon"], np.arange(lon_min, lon_max, lon_step), {"units": "degrees_east"}),
+            "lat": (["lat"], np.arange(lat_min, lat_max, lat_step), {"units": "degrees_north"}),
         }
     )
 
