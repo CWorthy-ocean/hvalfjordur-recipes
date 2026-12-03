@@ -20,6 +20,7 @@ project:
     - title: Observations
       children:
         - file: data/obs_data_staging.ipynb
+        - file: data/obs_catalogs.ipynb
     - title: Site and grids
       children:
         - file: analysis/site_description.ipynb
@@ -27,6 +28,7 @@ project:
         - file: analysis/wind_conditions.ipynb
     - title: Model–observation comparison
       children:
+        - file: analysis/model_skill_metrics.ipynb
         - file: analysis/ssh_comparison.ipynb
         - file: analysis/velocity_analysis.ipynb
         - file: analysis/ctd_comparison.ipynb

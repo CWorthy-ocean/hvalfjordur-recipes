@@ -1,0 +1,3556 @@
+aliases:
+  ctd_mooring_HVIN1_CTDox_28m_20240404_20240814: ctd_mooring_HVIN1_CTDox_28m_20240404_20240814
+  ctd_mooring_HVIN1_CTDphox_60m_20240404_20240814: ctd_mooring_HVIN1_CTDphox_60m_20240404_20240814
+  ctd_mooring_HVIN2_CTDox_25m_20240814_20250217: ctd_mooring_HVIN2_CTDox_25m_20240814_20250217
+  ctd_mooring_HVIN2_CTDphox_57m_20240814_20250217: ctd_mooring_HVIN2_CTDphox_57m_20240814_20250217
+  ctd_mooring_HVIN3_CTDox_28m_20250217_20250430: ctd_mooring_HVIN3_CTDox_28m_20250217_20250430
+  ctd_mooring_HVIN3_CTDphox_60m_20250217_20250428: ctd_mooring_HVIN3_CTDphox_60m_20250217_20250428
+  ctd_mooring_HVIN4_CTDox_62m_20250428_20251105: ctd_mooring_HVIN4_CTDox_62m_20250428_20251105
+  ctd_mooring_HVIN4_CTDphox_15m_20250428_20251105: ctd_mooring_HVIN4_CTDphox_15m_20250428_20251105
+  ctd_mooring_HVNA1_CTDox_26m_20240404_20240814: ctd_mooring_HVNA1_CTDox_26m_20240404_20240814
+  ctd_mooring_HVNA2_CTDox_24m_20240814_20250217: ctd_mooring_HVNA2_CTDox_24m_20240814_20250217
+  ctd_mooring_HVNA3_CTDox_26m_20250217_20250430: ctd_mooring_HVNA3_CTDox_26m_20250217_20250430
+  ctd_mooring_HVNV1_CTDox_31m_20240404_20240814: ctd_mooring_HVNV1_CTDox_31m_20240404_20240814
+  ctd_mooring_HVNV2_CTDox_30m_20240814_20250117: ctd_mooring_HVNV2_CTDox_30m_20240814_20250117
+  ctd_mooring_HVNV3_CTDox_30m_20250217_20250430: ctd_mooring_HVNV3_CTDox_30m_20250217_20250430
+  ctd_mooring_HVSA1_CTDox_28m_20240404_20240814: ctd_mooring_HVSA1_CTDox_28m_20240404_20240814
+  ctd_mooring_HVSA2_CTDox_27m_20240814_20250217: ctd_mooring_HVSA2_CTDox_27m_20240814_20250217
+  ctd_mooring_HVSA3_CTDox_27m_20250217_20250430: ctd_mooring_HVSA3_CTDox_27m_20250217_20250430
+  ctd_mooring_HVSV1_CTDox_25m_20240404_20240815: ctd_mooring_HVSV1_CTDox_25m_20240404_20240815
+data:
+  08c58e6c5935953c:
+    datatype: intake.readers.datatypes:CSV
+    kwargs:
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring data final_.csv/HVNA2_CTDox_24m_20240814_20250217.csv::simplecache://::https://www.seanoe.org/data/01021/113246/data/127701.zip
+    metadata: {}
+    user_parameters: {}
+  16994a7c28257df1:
+    datatype: intake.readers.datatypes:CSV
+    kwargs:
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring data final_.csv/HVIN4_CTDphox_15m_20250428_20251105.csv::simplecache://::https://www.seanoe.org/data/01021/113246/data/127701.zip
+    metadata: {}
+    user_parameters: {}
+  39f2fcc7d3598a20:
+    datatype: intake.readers.datatypes:CSV
+    kwargs:
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring data final_.csv/HVNA1_CTDox_26m_20240404_20240814.csv::simplecache://::https://www.seanoe.org/data/01021/113246/data/127701.zip
+    metadata: {}
+    user_parameters: {}
+  40890ad7a093b34f:
+    datatype: intake.readers.datatypes:CSV
+    kwargs:
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring data final_.csv/HVIN3_CTDphox_60m_20250217_20250428.csv::simplecache://::https://www.seanoe.org/data/01021/113246/data/127701.zip
+    metadata: {}
+    user_parameters: {}
+  41c42387ed49281a:
+    datatype: intake.readers.datatypes:CSV
+    kwargs:
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring data final_.csv/HVNV3_CTDox_30m_20250217_20250430.csv::simplecache://::https://www.seanoe.org/data/01021/113246/data/127701.zip
+    metadata: {}
+    user_parameters: {}
+  4519a441cde36d02:
+    datatype: intake.readers.datatypes:CSV
+    kwargs:
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring data final_.csv/HVSA2_CTDox_27m_20240814_20250217.csv::simplecache://::https://www.seanoe.org/data/01021/113246/data/127701.zip
+    metadata: {}
+    user_parameters: {}
+  454b24578721c017:
+    datatype: intake.readers.datatypes:CSV
+    kwargs:
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring data final_.csv/HVNA3_CTDox_26m_20250217_20250430.csv::simplecache://::https://www.seanoe.org/data/01021/113246/data/127701.zip
+    metadata: {}
+    user_parameters: {}
+  4ea8df1aea00ed8c:
+    datatype: intake.readers.datatypes:CSV
+    kwargs:
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring data final_.csv/HVSA1_CTDox_28m_20240404_20240814.csv::simplecache://::https://www.seanoe.org/data/01021/113246/data/127701.zip
+    metadata: {}
+    user_parameters: {}
+  57fe75b586bbd946:
+    datatype: intake.readers.datatypes:CSV
+    kwargs:
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring data final_.csv/HVNV1_CTDox_31m_20240404_20240814.csv::simplecache://::https://www.seanoe.org/data/01021/113246/data/127701.zip
+    metadata: {}
+    user_parameters: {}
+  6947b4b1e85014ed:
+    datatype: intake.readers.datatypes:CSV
+    kwargs:
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring data final_.csv/HVIN4_CTDox_62m_20250428_20251105.csv::simplecache://::https://www.seanoe.org/data/01021/113246/data/127701.zip
+    metadata: {}
+    user_parameters: {}
+  9148bad36277f613:
+    datatype: intake.readers.datatypes:CSV
+    kwargs:
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring data final_.csv/HVSA3_CTDox_27m_20250217_20250430.csv::simplecache://::https://www.seanoe.org/data/01021/113246/data/127701.zip
+    metadata: {}
+    user_parameters: {}
+  9219fef2cf1e80d9:
+    datatype: intake.readers.datatypes:CSV
+    kwargs:
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring data final_.csv/HVIN2_CTDox_25m_20240814_20250217.csv::simplecache://::https://www.seanoe.org/data/01021/113246/data/127701.zip
+    metadata: {}
+    user_parameters: {}
+  9d2584f554a35222:
+    datatype: intake.readers.datatypes:CSV
+    kwargs:
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring data final_.csv/HVSV1_CTDox_25m_20240404_20240815.csv::simplecache://::https://www.seanoe.org/data/01021/113246/data/127701.zip
+    metadata: {}
+    user_parameters: {}
+  a78b838bb9929a11:
+    datatype: intake.readers.datatypes:CSV
+    kwargs:
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring data final_.csv/HVIN1_CTDox_28m_20240404_20240814.csv::simplecache://::https://www.seanoe.org/data/01021/113246/data/127701.zip
+    metadata: {}
+    user_parameters: {}
+  bc797f9e3b1e0528:
+    datatype: intake.readers.datatypes:CSV
+    kwargs:
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring data final_.csv/HVIN2_CTDphox_57m_20240814_20250217.csv::simplecache://::https://www.seanoe.org/data/01021/113246/data/127701.zip
+    metadata: {}
+    user_parameters: {}
+  bf07429c31a5b427:
+    datatype: intake.readers.datatypes:CSV
+    kwargs:
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring data final_.csv/HVNV2_CTDox_30m_20240814_20250117.csv::simplecache://::https://www.seanoe.org/data/01021/113246/data/127701.zip
+    metadata: {}
+    user_parameters: {}
+  efd5797d68a387d3:
+    datatype: intake.readers.datatypes:CSV
+    kwargs:
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring data final_.csv/HVIN1_CTDphox_60m_20240404_20240814.csv::simplecache://::https://www.seanoe.org/data/01021/113246/data/127701.zip
+    metadata: {}
+    user_parameters: {}
+  f8000dddc49aecd6:
+    datatype: intake.readers.datatypes:CSV
+    kwargs:
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring data final_.csv/HVIN3_CTDox_28m_20250217_20250430.csv::simplecache://::https://www.seanoe.org/data/01021/113246/data/127701.zip
+    metadata: {}
+    user_parameters: {}
+entries:
+  04dbb26ad7216cc2:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(995bd3c52a0e76b2)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:GetItem)}'
+        - - Time[days_since_1950-01-01T00:00:00Z]
+        - {}
+      - - '{func(intake.readers.convert:GenericFunc)}'
+        - []
+        - func: '{func(pandas.core.tools.datetimes:to_datetime)}'
+          origin: '1950-01-01'
+          unit: D
+          utc: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  0e876c2aeb3bbde0:
+    kwargs:
+      args:
+      - '{data(9219fef2cf1e80d9)}'
+      compression: null
+      storage_options:
+        simplecache:
+          same_names: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.readers:PandasCSV
+    user_parameters: {}
+  2501fbb92f023bf4:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(6f336fe171738001)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:GetItem)}'
+        - - Time[days_since_1950-01-01T00:00:00Z]
+        - {}
+      - - '{func(intake.readers.convert:GenericFunc)}'
+        - []
+        - func: '{func(pandas.core.tools.datetimes:to_datetime)}'
+          origin: '1950-01-01'
+          unit: D
+          utc: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  28136af3df9c5d7b:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(95349a4fd29942ca)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:GetItem)}'
+        - - Time[days_since_1950-01-01T00:00:00Z]
+        - {}
+      - - '{func(intake.readers.convert:GenericFunc)}'
+        - []
+        - func: '{func(pandas.core.tools.datetimes:to_datetime)}'
+          origin: '1950-01-01'
+          unit: D
+          utc: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  2a7f2e62e702a9d7:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(89fca5a073233cd7)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+            pH_flag: pH_flag
+            pH_qc[mL/L]: pH[mL/L]
+            pH_raw[mL/L]: pH_raw[mL/L]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:GetItem)}'
+        - - Time[days_since_1950-01-01T00:00:00Z]
+        - {}
+      - - '{func(intake.readers.convert:GenericFunc)}'
+        - []
+        - func: '{func(pandas.core.tools.datetimes:to_datetime)}'
+          origin: '1950-01-01'
+          unit: D
+          utc: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  2ac7a9f669e1b204:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(54184e5a15faa5f6)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+            pH_flag: pH_flag
+            pH_qc[mL/L]: pH[mL/L]
+            pH_raw[mL/L]: pH_raw[mL/L]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:GetItem)}'
+        - - Time[days_since_1950-01-01T00:00:00Z]
+        - {}
+      - - '{func(intake.readers.convert:GenericFunc)}'
+        - []
+        - func: '{func(pandas.core.tools.datetimes:to_datetime)}'
+          origin: '1950-01-01'
+          unit: D
+          utc: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  326ca13c03cb1d62:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(aa388e5cd3670efd)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:GetItem)}'
+        - - Time[days_since_1950-01-01T00:00:00Z]
+        - {}
+      - - '{func(intake.readers.convert:GenericFunc)}'
+        - []
+        - func: '{func(pandas.core.tools.datetimes:to_datetime)}'
+          origin: '1950-01-01'
+          unit: D
+          utc: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  328197580805d546:
+    kwargs:
+      args:
+      - '{data(a78b838bb9929a11)}'
+      compression: null
+      storage_options:
+        simplecache:
+          same_names: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.readers:PandasCSV
+    user_parameters: {}
+  3a4b997c0c063712:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(328197580805d546)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:GetItem)}'
+        - - Time[days_since_1950-01-01T00:00:00Z]
+        - {}
+      - - '{func(intake.readers.convert:GenericFunc)}'
+        - []
+        - func: '{func(pandas.core.tools.datetimes:to_datetime)}'
+          origin: '1950-01-01'
+          unit: D
+          utc: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  51725b08cbfac116:
+    kwargs:
+      args:
+      - '{data(6947b4b1e85014ed)}'
+      compression: null
+      storage_options:
+        simplecache:
+          same_names: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.readers:PandasCSV
+    user_parameters: {}
+  54184e5a15faa5f6:
+    kwargs:
+      args:
+      - '{data(bc797f9e3b1e0528)}'
+      compression: null
+      storage_options:
+        simplecache:
+          same_names: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.readers:PandasCSV
+    user_parameters: {}
+  60f8dc57f50901e8:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(edbc8485ed0d876e)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:GetItem)}'
+        - - Time[days_since_1950-01-01T00:00:00Z]
+        - {}
+      - - '{func(intake.readers.convert:GenericFunc)}'
+        - []
+        - func: '{func(pandas.core.tools.datetimes:to_datetime)}'
+          origin: '1950-01-01'
+          unit: D
+          utc: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  62e0bf1777c97667:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(51725b08cbfac116)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:GetItem)}'
+        - - Time[days_since_1950-01-01T00:00:00Z]
+        - {}
+      - - '{func(intake.readers.convert:GenericFunc)}'
+        - []
+        - func: '{func(pandas.core.tools.datetimes:to_datetime)}'
+          origin: '1950-01-01'
+          unit: D
+          utc: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  64446ec450f56d1d:
+    kwargs:
+      args:
+      - '{data(efd5797d68a387d3)}'
+      compression: null
+      storage_options:
+        simplecache:
+          same_names: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.readers:PandasCSV
+    user_parameters: {}
+  6c39d5751263f9ee:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(f518c5f71812e2e6)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:GetItem)}'
+        - - Time[days_since_1950-01-01T00:00:00Z]
+        - {}
+      - - '{func(intake.readers.convert:GenericFunc)}'
+        - []
+        - func: '{func(pandas.core.tools.datetimes:to_datetime)}'
+          origin: '1950-01-01'
+          unit: D
+          utc: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  6f336fe171738001:
+    kwargs:
+      args:
+      - '{data(9148bad36277f613)}'
+      compression: null
+      storage_options:
+        simplecache:
+          same_names: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.readers:PandasCSV
+    user_parameters: {}
+  770dcf3f0727396a:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(0e876c2aeb3bbde0)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:GetItem)}'
+        - - Time[days_since_1950-01-01T00:00:00Z]
+        - {}
+      - - '{func(intake.readers.convert:GenericFunc)}'
+        - []
+        - func: '{func(pandas.core.tools.datetimes:to_datetime)}'
+          origin: '1950-01-01'
+          unit: D
+          utc: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  79bceca85afd866c:
+    kwargs:
+      args:
+      - '{data(4ea8df1aea00ed8c)}'
+      compression: null
+      storage_options:
+        simplecache:
+          same_names: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.readers:PandasCSV
+    user_parameters: {}
+  871c8a887e477c76:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(c8782fce36c7d801)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:GetItem)}'
+        - - Time[days_since_1950-01-01T00:00:00Z]
+        - {}
+      - - '{func(intake.readers.convert:GenericFunc)}'
+        - []
+        - func: '{func(pandas.core.tools.datetimes:to_datetime)}'
+          origin: '1950-01-01'
+          unit: D
+          utc: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  88fc069350ef606a:
+    kwargs:
+      args:
+      - '{data(bf07429c31a5b427)}'
+      compression: null
+      storage_options:
+        simplecache:
+          same_names: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.readers:PandasCSV
+    user_parameters: {}
+  89fca5a073233cd7:
+    kwargs:
+      args:
+      - '{data(40890ad7a093b34f)}'
+      compression: null
+      storage_options:
+        simplecache:
+          same_names: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.readers:PandasCSV
+    user_parameters: {}
+  937cc7cbd14b7da6:
+    kwargs:
+      args:
+      - '{data(f8000dddc49aecd6)}'
+      compression: null
+      storage_options:
+        simplecache:
+          same_names: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.readers:PandasCSV
+    user_parameters: {}
+  95349a4fd29942ca:
+    kwargs:
+      args:
+      - '{data(4519a441cde36d02)}'
+      compression: null
+      storage_options:
+        simplecache:
+          same_names: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.readers:PandasCSV
+    user_parameters: {}
+  995bd3c52a0e76b2:
+    kwargs:
+      args:
+      - '{data(454b24578721c017)}'
+      compression: null
+      storage_options:
+        simplecache:
+          same_names: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.readers:PandasCSV
+    user_parameters: {}
+  aa388e5cd3670efd:
+    kwargs:
+      args:
+      - '{data(41c42387ed49281a)}'
+      compression: null
+      storage_options:
+        simplecache:
+          same_names: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.readers:PandasCSV
+    user_parameters: {}
+  ad67358d4b2a6ad0:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(64446ec450f56d1d)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+            pH_flag: pH_flag
+            pH_qc[mL/L]: pH[mL/L]
+            pH_raw[mL/L]: pH_raw[mL/L]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:GetItem)}'
+        - - Time[days_since_1950-01-01T00:00:00Z]
+        - {}
+      - - '{func(intake.readers.convert:GenericFunc)}'
+        - []
+        - func: '{func(pandas.core.tools.datetimes:to_datetime)}'
+          origin: '1950-01-01'
+          unit: D
+          utc: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  b7aae830ea62ffea:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(ebe070bcce66563b)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+            pH_flag: pH_flag
+            pH_qc[mL/L]: pH[mL/L]
+            pH_raw[mL/L]: pH_raw[mL/L]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:GetItem)}'
+        - - Time[days_since_1950-01-01T00:00:00Z]
+        - {}
+      - - '{func(intake.readers.convert:GenericFunc)}'
+        - []
+        - func: '{func(pandas.core.tools.datetimes:to_datetime)}'
+          origin: '1950-01-01'
+          unit: D
+          utc: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  baf669114d91028c:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(79bceca85afd866c)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:GetItem)}'
+        - - Time[days_since_1950-01-01T00:00:00Z]
+        - {}
+      - - '{func(intake.readers.convert:GenericFunc)}'
+        - []
+        - func: '{func(pandas.core.tools.datetimes:to_datetime)}'
+          origin: '1950-01-01'
+          unit: D
+          utc: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  bc741ed66f2147aa:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(decbdbdf72ac45ce)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:GetItem)}'
+        - - Time[days_since_1950-01-01T00:00:00Z]
+        - {}
+      - - '{func(intake.readers.convert:GenericFunc)}'
+        - []
+        - func: '{func(pandas.core.tools.datetimes:to_datetime)}'
+          origin: '1950-01-01'
+          unit: D
+          utc: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  c7f407ce4131dd8d:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(937cc7cbd14b7da6)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:GetItem)}'
+        - - Time[days_since_1950-01-01T00:00:00Z]
+        - {}
+      - - '{func(intake.readers.convert:GenericFunc)}'
+        - []
+        - func: '{func(pandas.core.tools.datetimes:to_datetime)}'
+          origin: '1950-01-01'
+          unit: D
+          utc: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  c8782fce36c7d801:
+    kwargs:
+      args:
+      - '{data(9d2584f554a35222)}'
+      compression: null
+      storage_options:
+        simplecache:
+          same_names: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.readers:PandasCSV
+    user_parameters: {}
+  ctd_mooring_HVIN1_CTDox_28m_20240404_20240814:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(328197580805d546)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: assign
+          time: '{data(3a4b997c0c063712)}'
+    metadata:
+      axes:
+        T: Time[days_since_1950-01-01T00:00:00Z]
+        X: Longitude[degrees_east]
+        Y: Latitude[degrees_north]
+        Z: Pressure[dbar]
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        inferred:
+          origin: surface
+          reason: Z column 'Pressure[dbar]'
+          units: dbar
+        origin: fixed
+      doi: 10.17882/113246
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.382
+      geospatial_lat_min: 64.382
+      geospatial_lon_max: -21.5248
+      geospatial_lon_min: -21.5248
+      geospatial_vertical_max: 30.141
+      geospatial_vertical_min: 25.337
+      lon_convention: -180-180
+      nominal_depth_m: 27.8
+      qc:
+        fill_values:
+        - 9999.0
+        flags: {}
+        scheme_source: provider-applied QC (_qc series); Argo-style flags, SEANOE
+          record page
+      standard_names:
+        Conductivity[mS/cm]: Conductivity
+        Instrument_SN: Instrument_SN
+        Instrument_Type: Instrument_Type
+        Mooring_name: Mooring_name
+        Oxygen[mL/L]: Oxygen
+        Oxygen_saturation[%]: Oxygen_saturation
+        Salinity[PSU]: Salinity
+        Sigma_theta[kg/m^3]: Sigma_theta
+        Temperature[degree_C]: Temperature
+      time_coverage_end: '2024-08-14'
+      time_coverage_start: '2024-04-04'
+      units:
+        Conductivity[mS/cm]: mS/cm
+        Oxygen[mL/L]: mL/L
+        Oxygen_saturation[%]: '%'
+        Salinity[PSU]: PSU
+        Sigma_theta[kg/m^3]: kg/m^3
+        Temperature[degree_C]: degree_C
+      variables:
+      - Conductivity
+      - Instrument_SN
+      - Instrument_Type
+      - Mooring_name
+      - Oxygen
+      - Oxygen_saturation
+      - Salinity
+      - Sigma_theta
+      - Temperature
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  ctd_mooring_HVIN1_CTDphox_60m_20240404_20240814:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(64446ec450f56d1d)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+            pH_flag: pH_flag
+            pH_qc[mL/L]: pH[mL/L]
+            pH_raw[mL/L]: pH_raw[mL/L]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: assign
+          time: '{data(ad67358d4b2a6ad0)}'
+    metadata:
+      axes:
+        T: Time[days_since_1950-01-01T00:00:00Z]
+        X: Longitude[degrees_east]
+        Y: Latitude[degrees_north]
+        Z: Pressure[dbar]
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        inferred:
+          origin: surface
+          reason: Z column 'Pressure[dbar]'
+          units: dbar
+        origin: fixed
+      doi: 10.17882/113246
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.382
+      geospatial_lat_min: 64.382
+      geospatial_lon_max: -21.5248
+      geospatial_lon_min: -21.5248
+      geospatial_vertical_max: 62.588
+      geospatial_vertical_min: 57.787
+      lon_convention: -180-180
+      nominal_depth_m: 60.3
+      qc:
+        fill_values:
+        - 9999.0
+        flags: {}
+        scheme_source: provider-applied QC (_qc series); Argo-style flags, SEANOE
+          record page
+      standard_names:
+        Conductivity[mS/cm]: Conductivity
+        Instrument_SN: Instrument_SN
+        Instrument_Type: Instrument_Type
+        Mooring_name: Mooring_name
+        Oxygen[mL/L]: Oxygen
+        Oxygen_saturation[%]: Oxygen_saturation
+        Salinity[PSU]: Salinity
+        Sigma_theta[kg/m^3]: Sigma_theta
+        Temperature[degree_C]: Temperature
+        pH[mL/L]: pH
+      time_coverage_end: '2024-08-14'
+      time_coverage_start: '2024-04-04'
+      units:
+        Conductivity[mS/cm]: mS/cm
+        Oxygen[mL/L]: mL/L
+        Oxygen_saturation[%]: '%'
+        Salinity[PSU]: PSU
+        Sigma_theta[kg/m^3]: kg/m^3
+        Temperature[degree_C]: degree_C
+        pH[mL/L]: mL/L
+      variables:
+      - Conductivity
+      - Instrument_SN
+      - Instrument_Type
+      - Mooring_name
+      - Oxygen
+      - Oxygen_saturation
+      - Salinity
+      - Sigma_theta
+      - Temperature
+      - pH
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  ctd_mooring_HVIN2_CTDox_25m_20240814_20250217:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(0e876c2aeb3bbde0)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: assign
+          time: '{data(770dcf3f0727396a)}'
+    metadata:
+      axes:
+        T: Time[days_since_1950-01-01T00:00:00Z]
+        X: Longitude[degrees_east]
+        Y: Latitude[degrees_north]
+        Z: Pressure[dbar]
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        inferred:
+          origin: surface
+          reason: Z column 'Pressure[dbar]'
+          units: dbar
+        origin: fixed
+      doi: 10.17882/113246
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.382
+      geospatial_lat_min: 64.382
+      geospatial_lon_max: -21.5248
+      geospatial_lon_min: -21.5248
+      geospatial_vertical_max: 27.792
+      geospatial_vertical_min: 22.436
+      lon_convention: -180-180
+      nominal_depth_m: 25.0
+      qc:
+        fill_values:
+        - 9999.0
+        flags: {}
+        scheme_source: provider-applied QC (_qc series); Argo-style flags, SEANOE
+          record page
+      standard_names:
+        Conductivity[mS/cm]: Conductivity
+        Instrument_SN: Instrument_SN
+        Instrument_Type: Instrument_Type
+        Mooring_name: Mooring_name
+        Oxygen[mL/L]: Oxygen
+        Oxygen_saturation[%]: Oxygen_saturation
+        Salinity[PSU]: Salinity
+        Sigma_theta[kg/m^3]: Sigma_theta
+        Temperature[degree_C]: Temperature
+      time_coverage_end: '2025-02-17'
+      time_coverage_start: '2024-08-14'
+      units:
+        Conductivity[mS/cm]: mS/cm
+        Oxygen[mL/L]: mL/L
+        Oxygen_saturation[%]: '%'
+        Salinity[PSU]: PSU
+        Sigma_theta[kg/m^3]: kg/m^3
+        Temperature[degree_C]: degree_C
+      variables:
+      - Conductivity
+      - Instrument_SN
+      - Instrument_Type
+      - Mooring_name
+      - Oxygen
+      - Oxygen_saturation
+      - Salinity
+      - Sigma_theta
+      - Temperature
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  ctd_mooring_HVIN2_CTDphox_57m_20240814_20250217:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(54184e5a15faa5f6)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+            pH_flag: pH_flag
+            pH_qc[mL/L]: pH[mL/L]
+            pH_raw[mL/L]: pH_raw[mL/L]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: assign
+          time: '{data(2ac7a9f669e1b204)}'
+    metadata:
+      axes:
+        T: Time[days_since_1950-01-01T00:00:00Z]
+        X: Longitude[degrees_east]
+        Y: Latitude[degrees_north]
+        Z: Pressure[dbar]
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        inferred:
+          origin: surface
+          reason: Z column 'Pressure[dbar]'
+          units: dbar
+        origin: fixed
+      doi: 10.17882/113246
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.382
+      geospatial_lat_min: 64.382
+      geospatial_lon_max: -21.5248
+      geospatial_lon_min: -21.5248
+      geospatial_vertical_max: 59.948
+      geospatial_vertical_min: 54.924
+      lon_convention: -180-180
+      nominal_depth_m: 57.5
+      qc:
+        fill_values:
+        - 9999.0
+        flags: {}
+        scheme_source: provider-applied QC (_qc series); Argo-style flags, SEANOE
+          record page
+      standard_names:
+        Conductivity[mS/cm]: Conductivity
+        Instrument_SN: Instrument_SN
+        Instrument_Type: Instrument_Type
+        Mooring_name: Mooring_name
+        Oxygen[mL/L]: Oxygen
+        Oxygen_saturation[%]: Oxygen_saturation
+        Salinity[PSU]: Salinity
+        Sigma_theta[kg/m^3]: Sigma_theta
+        Temperature[degree_C]: Temperature
+        pH[mL/L]: pH
+      time_coverage_end: '2025-02-17'
+      time_coverage_start: '2024-08-14'
+      units:
+        Conductivity[mS/cm]: mS/cm
+        Oxygen[mL/L]: mL/L
+        Oxygen_saturation[%]: '%'
+        Salinity[PSU]: PSU
+        Sigma_theta[kg/m^3]: kg/m^3
+        Temperature[degree_C]: degree_C
+        pH[mL/L]: mL/L
+      variables:
+      - Conductivity
+      - Instrument_SN
+      - Instrument_Type
+      - Mooring_name
+      - Oxygen
+      - Oxygen_saturation
+      - Salinity
+      - Sigma_theta
+      - Temperature
+      - pH
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  ctd_mooring_HVIN3_CTDox_28m_20250217_20250430:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(937cc7cbd14b7da6)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: assign
+          time: '{data(c7f407ce4131dd8d)}'
+    metadata:
+      axes:
+        T: Time[days_since_1950-01-01T00:00:00Z]
+        X: Longitude[degrees_east]
+        Y: Latitude[degrees_north]
+        Z: Pressure[dbar]
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        inferred:
+          origin: surface
+          reason: Z column 'Pressure[dbar]'
+          units: dbar
+        origin: fixed
+      doi: 10.17882/113246
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.382
+      geospatial_lat_min: 64.382
+      geospatial_lon_max: -21.525
+      geospatial_lon_min: -21.525
+      geospatial_vertical_max: 31.069
+      geospatial_vertical_min: 25.439
+      lon_convention: -180-180
+      nominal_depth_m: 28.1
+      qc:
+        fill_values:
+        - 9999.0
+        flags: {}
+        scheme_source: provider-applied QC (_qc series); Argo-style flags, SEANOE
+          record page
+      standard_names:
+        Conductivity[mS/cm]: Conductivity
+        Instrument_SN: Instrument_SN
+        Instrument_Type: Instrument_Type
+        Mooring_name: Mooring_name
+        Oxygen[mL/L]: Oxygen
+        Oxygen_saturation[%]: Oxygen_saturation
+        Salinity[PSU]: Salinity
+        Sigma_theta[kg/m^3]: Sigma_theta
+        Temperature[degree_C]: Temperature
+      time_coverage_end: '2025-04-30'
+      time_coverage_start: '2025-02-17'
+      units:
+        Conductivity[mS/cm]: mS/cm
+        Oxygen[mL/L]: mL/L
+        Oxygen_saturation[%]: '%'
+        Salinity[PSU]: PSU
+        Sigma_theta[kg/m^3]: kg/m^3
+        Temperature[degree_C]: degree_C
+      variables:
+      - Conductivity
+      - Instrument_SN
+      - Instrument_Type
+      - Mooring_name
+      - Oxygen
+      - Oxygen_saturation
+      - Salinity
+      - Sigma_theta
+      - Temperature
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  ctd_mooring_HVIN3_CTDphox_60m_20250217_20250428:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(89fca5a073233cd7)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+            pH_flag: pH_flag
+            pH_qc[mL/L]: pH[mL/L]
+            pH_raw[mL/L]: pH_raw[mL/L]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: assign
+          time: '{data(2a7f2e62e702a9d7)}'
+    metadata:
+      axes:
+        T: Time[days_since_1950-01-01T00:00:00Z]
+        X: Longitude[degrees_east]
+        Y: Latitude[degrees_north]
+        Z: Pressure[dbar]
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        inferred:
+          origin: surface
+          reason: Z column 'Pressure[dbar]'
+          units: dbar
+        origin: fixed
+      doi: 10.17882/113246
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.382
+      geospatial_lat_min: 64.382
+      geospatial_lon_max: -21.525
+      geospatial_lon_min: -21.525
+      geospatial_vertical_max: 63.158
+      geospatial_vertical_min: 57.882
+      lon_convention: -180-180
+      nominal_depth_m: 60.5
+      qc:
+        fill_values:
+        - 9999.0
+        flags: {}
+        scheme_source: provider-applied QC (_qc series); Argo-style flags, SEANOE
+          record page
+      standard_names:
+        Conductivity[mS/cm]: Conductivity
+        Instrument_SN: Instrument_SN
+        Instrument_Type: Instrument_Type
+        Mooring_name: Mooring_name
+        Oxygen[mL/L]: Oxygen
+        Oxygen_saturation[%]: Oxygen_saturation
+        Salinity[PSU]: Salinity
+        Sigma_theta[kg/m^3]: Sigma_theta
+        Temperature[degree_C]: Temperature
+        pH[mL/L]: pH
+      time_coverage_end: '2025-04-28'
+      time_coverage_start: '2025-02-17'
+      units:
+        Conductivity[mS/cm]: mS/cm
+        Oxygen[mL/L]: mL/L
+        Oxygen_saturation[%]: '%'
+        Salinity[PSU]: PSU
+        Sigma_theta[kg/m^3]: kg/m^3
+        Temperature[degree_C]: degree_C
+        pH[mL/L]: mL/L
+      variables:
+      - Conductivity
+      - Instrument_SN
+      - Instrument_Type
+      - Mooring_name
+      - Oxygen
+      - Oxygen_saturation
+      - Salinity
+      - Sigma_theta
+      - Temperature
+      - pH
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  ctd_mooring_HVIN4_CTDox_62m_20250428_20251105:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(51725b08cbfac116)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: assign
+          time: '{data(62e0bf1777c97667)}'
+    metadata:
+      axes:
+        T: Time[days_since_1950-01-01T00:00:00Z]
+        X: Longitude[degrees_east]
+        Y: Latitude[degrees_north]
+        Z: Pressure[dbar]
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        inferred:
+          origin: surface
+          reason: Z column 'Pressure[dbar]'
+          units: dbar
+        origin: fixed
+      doi: 10.17882/113246
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.382
+      geospatial_lat_min: 64.382
+      geospatial_lon_max: -21.5248
+      geospatial_lon_min: -21.5248
+      geospatial_vertical_max: 64.591
+      geospatial_vertical_min: 59.838
+      lon_convention: -180-180
+      nominal_depth_m: 62.3
+      qc:
+        fill_values:
+        - 9999.0
+        flags: {}
+        scheme_source: provider-applied QC (_qc series); Argo-style flags, SEANOE
+          record page
+      standard_names:
+        Conductivity[mS/cm]: Conductivity
+        Instrument_SN: Instrument_SN
+        Instrument_Type: Instrument_Type
+        Mooring_name: Mooring_name
+        Oxygen[mL/L]: Oxygen
+        Oxygen_saturation[%]: Oxygen_saturation
+        Salinity[PSU]: Salinity
+        Sigma_theta[kg/m^3]: Sigma_theta
+        Temperature[degree_C]: Temperature
+      time_coverage_end: '2025-11-05'
+      time_coverage_start: '2025-04-28'
+      units:
+        Conductivity[mS/cm]: mS/cm
+        Oxygen[mL/L]: mL/L
+        Oxygen_saturation[%]: '%'
+        Salinity[PSU]: PSU
+        Sigma_theta[kg/m^3]: kg/m^3
+        Temperature[degree_C]: degree_C
+      variables:
+      - Conductivity
+      - Instrument_SN
+      - Instrument_Type
+      - Mooring_name
+      - Oxygen
+      - Oxygen_saturation
+      - Salinity
+      - Sigma_theta
+      - Temperature
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  ctd_mooring_HVIN4_CTDphox_15m_20250428_20251105:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(ebe070bcce66563b)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+            pH_flag: pH_flag
+            pH_qc[mL/L]: pH[mL/L]
+            pH_raw[mL/L]: pH_raw[mL/L]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: assign
+          time: '{data(b7aae830ea62ffea)}'
+    metadata:
+      axes:
+        T: Time[days_since_1950-01-01T00:00:00Z]
+        X: Longitude[degrees_east]
+        Y: Latitude[degrees_north]
+        Z: Pressure[dbar]
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        inferred:
+          origin: surface
+          reason: Z column 'Pressure[dbar]'
+          units: dbar
+        origin: fixed
+      doi: 10.17882/113246
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.382
+      geospatial_lat_min: 64.382
+      geospatial_lon_max: -21.5248
+      geospatial_lon_min: -21.5248
+      geospatial_vertical_max: 19.018
+      geospatial_vertical_min: 12.966
+      lon_convention: -180-180
+      nominal_depth_m: 15.5
+      qc:
+        fill_values:
+        - 9999.0
+        flags: {}
+        scheme_source: provider-applied QC (_qc series); Argo-style flags, SEANOE
+          record page
+      standard_names:
+        Conductivity[mS/cm]: Conductivity
+        Instrument_SN: Instrument_SN
+        Instrument_Type: Instrument_Type
+        Mooring_name: Mooring_name
+        Oxygen[mL/L]: Oxygen
+        Oxygen_saturation[%]: Oxygen_saturation
+        Salinity[PSU]: Salinity
+        Sigma_theta[kg/m^3]: Sigma_theta
+        Temperature[degree_C]: Temperature
+        pH[mL/L]: pH
+      time_coverage_end: '2025-11-05'
+      time_coverage_start: '2025-04-28'
+      units:
+        Conductivity[mS/cm]: mS/cm
+        Oxygen[mL/L]: mL/L
+        Oxygen_saturation[%]: '%'
+        Salinity[PSU]: PSU
+        Sigma_theta[kg/m^3]: kg/m^3
+        Temperature[degree_C]: degree_C
+        pH[mL/L]: mL/L
+      variables:
+      - Conductivity
+      - Instrument_SN
+      - Instrument_Type
+      - Mooring_name
+      - Oxygen
+      - Oxygen_saturation
+      - Salinity
+      - Sigma_theta
+      - Temperature
+      - pH
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  ctd_mooring_HVNA1_CTDox_26m_20240404_20240814:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(f518c5f71812e2e6)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: assign
+          time: '{data(6c39d5751263f9ee)}'
+    metadata:
+      axes:
+        T: Time[days_since_1950-01-01T00:00:00Z]
+        X: Longitude[degrees_east]
+        Y: Latitude[degrees_north]
+        Z: Pressure[dbar]
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        inferred:
+          origin: surface
+          reason: Z column 'Pressure[dbar]'
+          units: dbar
+        origin: fixed
+      doi: 10.17882/113246
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.3703
+      geospatial_lat_min: 64.3703
+      geospatial_lon_max: -21.7143
+      geospatial_lon_min: -21.7143
+      geospatial_vertical_max: 28.211
+      geospatial_vertical_min: 23.452
+      lon_convention: -180-180
+      nominal_depth_m: 25.9
+      qc:
+        fill_values:
+        - 9999.0
+        flags: {}
+        scheme_source: provider-applied QC (_qc series); Argo-style flags, SEANOE
+          record page
+      standard_names:
+        Conductivity[mS/cm]: Conductivity
+        Instrument_SN: Instrument_SN
+        Instrument_Type: Instrument_Type
+        Mooring_name: Mooring_name
+        Oxygen[mL/L]: Oxygen
+        Oxygen_saturation[%]: Oxygen_saturation
+        Salinity[PSU]: Salinity
+        Sigma_theta[kg/m^3]: Sigma_theta
+        Temperature[degree_C]: Temperature
+      time_coverage_end: '2024-08-14'
+      time_coverage_start: '2024-04-04'
+      units:
+        Conductivity[mS/cm]: mS/cm
+        Oxygen[mL/L]: mL/L
+        Oxygen_saturation[%]: '%'
+        Salinity[PSU]: PSU
+        Sigma_theta[kg/m^3]: kg/m^3
+        Temperature[degree_C]: degree_C
+      variables:
+      - Conductivity
+      - Instrument_SN
+      - Instrument_Type
+      - Mooring_name
+      - Oxygen
+      - Oxygen_saturation
+      - Salinity
+      - Sigma_theta
+      - Temperature
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  ctd_mooring_HVNA2_CTDox_24m_20240814_20250217:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(edbc8485ed0d876e)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: assign
+          time: '{data(60f8dc57f50901e8)}'
+    metadata:
+      axes:
+        T: Time[days_since_1950-01-01T00:00:00Z]
+        X: Longitude[degrees_east]
+        Y: Latitude[degrees_north]
+        Z: Pressure[dbar]
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        inferred:
+          origin: surface
+          reason: Z column 'Pressure[dbar]'
+          units: dbar
+        origin: fixed
+      doi: 10.17882/113246
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.3703
+      geospatial_lat_min: 64.3703
+      geospatial_lon_max: -21.7143
+      geospatial_lon_min: -21.7143
+      geospatial_vertical_max: 26.254
+      geospatial_vertical_min: 21.407
+      lon_convention: -180-180
+      nominal_depth_m: 24.0
+      qc:
+        fill_values:
+        - 9999.0
+        flags: {}
+        scheme_source: provider-applied QC (_qc series); Argo-style flags, SEANOE
+          record page
+      standard_names:
+        Conductivity[mS/cm]: Conductivity
+        Instrument_SN: Instrument_SN
+        Instrument_Type: Instrument_Type
+        Mooring_name: Mooring_name
+        Oxygen[mL/L]: Oxygen
+        Oxygen_saturation[%]: Oxygen_saturation
+        Salinity[PSU]: Salinity
+        Sigma_theta[kg/m^3]: Sigma_theta
+        Temperature[degree_C]: Temperature
+      time_coverage_end: '2025-02-17'
+      time_coverage_start: '2024-08-14'
+      units:
+        Conductivity[mS/cm]: mS/cm
+        Oxygen[mL/L]: mL/L
+        Oxygen_saturation[%]: '%'
+        Salinity[PSU]: PSU
+        Sigma_theta[kg/m^3]: kg/m^3
+        Temperature[degree_C]: degree_C
+      variables:
+      - Conductivity
+      - Instrument_SN
+      - Instrument_Type
+      - Mooring_name
+      - Oxygen
+      - Oxygen_saturation
+      - Salinity
+      - Sigma_theta
+      - Temperature
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  ctd_mooring_HVNA3_CTDox_26m_20250217_20250430:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(995bd3c52a0e76b2)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: assign
+          time: '{data(04dbb26ad7216cc2)}'
+    metadata:
+      axes:
+        T: Time[days_since_1950-01-01T00:00:00Z]
+        X: Longitude[degrees_east]
+        Y: Latitude[degrees_north]
+        Z: Pressure[dbar]
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        inferred:
+          origin: surface
+          reason: Z column 'Pressure[dbar]'
+          units: dbar
+        origin: fixed
+      doi: 10.17882/113246
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.3703
+      geospatial_lat_min: 64.3703
+      geospatial_lon_max: -21.7143
+      geospatial_lon_min: -21.7143
+      geospatial_vertical_max: 28.548
+      geospatial_vertical_min: 23.551
+      lon_convention: -180-180
+      nominal_depth_m: 26.1
+      qc:
+        fill_values:
+        - 9999.0
+        flags: {}
+        scheme_source: provider-applied QC (_qc series); Argo-style flags, SEANOE
+          record page
+      standard_names:
+        Conductivity[mS/cm]: Conductivity
+        Instrument_SN: Instrument_SN
+        Instrument_Type: Instrument_Type
+        Mooring_name: Mooring_name
+        Oxygen[mL/L]: Oxygen
+        Oxygen_saturation[%]: Oxygen_saturation
+        Salinity[PSU]: Salinity
+        Sigma_theta[kg/m^3]: Sigma_theta
+        Temperature[degree_C]: Temperature
+      time_coverage_end: '2025-04-30'
+      time_coverage_start: '2025-02-17'
+      units:
+        Conductivity[mS/cm]: mS/cm
+        Oxygen[mL/L]: mL/L
+        Oxygen_saturation[%]: '%'
+        Salinity[PSU]: PSU
+        Sigma_theta[kg/m^3]: kg/m^3
+        Temperature[degree_C]: degree_C
+      variables:
+      - Conductivity
+      - Instrument_SN
+      - Instrument_Type
+      - Mooring_name
+      - Oxygen
+      - Oxygen_saturation
+      - Salinity
+      - Sigma_theta
+      - Temperature
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  ctd_mooring_HVNV1_CTDox_31m_20240404_20240814:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(decbdbdf72ac45ce)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: assign
+          time: '{data(bc741ed66f2147aa)}'
+    metadata:
+      axes:
+        T: Time[days_since_1950-01-01T00:00:00Z]
+        X: Longitude[degrees_east]
+        Y: Latitude[degrees_north]
+        Z: Pressure[dbar]
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        inferred:
+          origin: surface
+          reason: Z column 'Pressure[dbar]'
+          units: dbar
+        origin: fixed
+      doi: 10.17882/113246
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.3082
+      geospatial_lat_min: 64.3082
+      geospatial_lon_max: -21.8908
+      geospatial_lon_min: -21.8908
+      geospatial_vertical_max: 33.763
+      geospatial_vertical_min: 29.12
+      lon_convention: -180-180
+      nominal_depth_m: 31.5
+      qc:
+        fill_values:
+        - 9999.0
+        flags: {}
+        scheme_source: provider-applied QC (_qc series); Argo-style flags, SEANOE
+          record page
+      standard_names:
+        Conductivity[mS/cm]: Conductivity
+        Instrument_SN: Instrument_SN
+        Instrument_Type: Instrument_Type
+        Mooring_name: Mooring_name
+        Oxygen[mL/L]: Oxygen
+        Oxygen_saturation[%]: Oxygen_saturation
+        Salinity[PSU]: Salinity
+        Sigma_theta[kg/m^3]: Sigma_theta
+        Temperature[degree_C]: Temperature
+      time_coverage_end: '2024-08-14'
+      time_coverage_start: '2024-04-04'
+      units:
+        Conductivity[mS/cm]: mS/cm
+        Oxygen[mL/L]: mL/L
+        Oxygen_saturation[%]: '%'
+        Salinity[PSU]: PSU
+        Sigma_theta[kg/m^3]: kg/m^3
+        Temperature[degree_C]: degree_C
+      variables:
+      - Conductivity
+      - Instrument_SN
+      - Instrument_Type
+      - Mooring_name
+      - Oxygen
+      - Oxygen_saturation
+      - Salinity
+      - Sigma_theta
+      - Temperature
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  ctd_mooring_HVNV2_CTDox_30m_20240814_20250117:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(88fc069350ef606a)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: assign
+          time: '{data(e0daf12a1921bb3f)}'
+    metadata:
+      axes:
+        T: Time[days_since_1950-01-01T00:00:00Z]
+        X: Longitude[degrees_east]
+        Y: Latitude[degrees_north]
+        Z: Pressure[dbar]
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        inferred:
+          origin: surface
+          reason: Z column 'Pressure[dbar]'
+          units: dbar
+        origin: fixed
+      doi: 10.17882/113246
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.3082
+      geospatial_lat_min: 64.3082
+      geospatial_lon_max: -21.8907
+      geospatial_lon_min: -21.8907
+      geospatial_vertical_max: 32.55
+      geospatial_vertical_min: 27.775
+      lon_convention: -180-180
+      nominal_depth_m: 30.3
+      qc:
+        fill_values:
+        - 9999.0
+        flags: {}
+        scheme_source: provider-applied QC (_qc series); Argo-style flags, SEANOE
+          record page
+      standard_names:
+        Conductivity[mS/cm]: Conductivity
+        Instrument_SN: Instrument_SN
+        Instrument_Type: Instrument_Type
+        Mooring_name: Mooring_name
+        Oxygen[mL/L]: Oxygen
+        Oxygen_saturation[%]: Oxygen_saturation
+        Salinity[PSU]: Salinity
+        Sigma_theta[kg/m^3]: Sigma_theta
+        Temperature[degree_C]: Temperature
+      time_coverage_end: '2025-01-17'
+      time_coverage_start: '2024-08-14'
+      units:
+        Conductivity[mS/cm]: mS/cm
+        Oxygen[mL/L]: mL/L
+        Oxygen_saturation[%]: '%'
+        Salinity[PSU]: PSU
+        Sigma_theta[kg/m^3]: kg/m^3
+        Temperature[degree_C]: degree_C
+      variables:
+      - Conductivity
+      - Instrument_SN
+      - Instrument_Type
+      - Mooring_name
+      - Oxygen
+      - Oxygen_saturation
+      - Salinity
+      - Sigma_theta
+      - Temperature
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  ctd_mooring_HVNV3_CTDox_30m_20250217_20250430:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(aa388e5cd3670efd)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: assign
+          time: '{data(326ca13c03cb1d62)}'
+    metadata:
+      axes:
+        T: Time[days_since_1950-01-01T00:00:00Z]
+        X: Longitude[degrees_east]
+        Y: Latitude[degrees_north]
+        Z: Pressure[dbar]
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        inferred:
+          origin: surface
+          reason: Z column 'Pressure[dbar]'
+          units: dbar
+        origin: fixed
+      doi: 10.17882/113246
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.308
+      geospatial_lat_min: 64.308
+      geospatial_lon_max: -21.8905
+      geospatial_lon_min: -21.8905
+      geospatial_vertical_max: 32.457
+      geospatial_vertical_min: 27.377
+      lon_convention: -180-180
+      nominal_depth_m: 30.0
+      qc:
+        fill_values:
+        - 9999.0
+        flags: {}
+        scheme_source: provider-applied QC (_qc series); Argo-style flags, SEANOE
+          record page
+      standard_names:
+        Conductivity[mS/cm]: Conductivity
+        Instrument_SN: Instrument_SN
+        Instrument_Type: Instrument_Type
+        Mooring_name: Mooring_name
+        Oxygen[mL/L]: Oxygen
+        Oxygen_saturation[%]: Oxygen_saturation
+        Salinity[PSU]: Salinity
+        Sigma_theta[kg/m^3]: Sigma_theta
+        Temperature[degree_C]: Temperature
+      time_coverage_end: '2025-04-30'
+      time_coverage_start: '2025-02-17'
+      units:
+        Conductivity[mS/cm]: mS/cm
+        Oxygen[mL/L]: mL/L
+        Oxygen_saturation[%]: '%'
+        Salinity[PSU]: PSU
+        Sigma_theta[kg/m^3]: kg/m^3
+        Temperature[degree_C]: degree_C
+      variables:
+      - Conductivity
+      - Instrument_SN
+      - Instrument_Type
+      - Mooring_name
+      - Oxygen
+      - Oxygen_saturation
+      - Salinity
+      - Sigma_theta
+      - Temperature
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  ctd_mooring_HVSA1_CTDox_28m_20240404_20240814:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(79bceca85afd866c)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: assign
+          time: '{data(baf669114d91028c)}'
+    metadata:
+      axes:
+        T: Time[days_since_1950-01-01T00:00:00Z]
+        X: Longitude[degrees_east]
+        Y: Latitude[degrees_north]
+        Z: Pressure[dbar]
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        inferred:
+          origin: surface
+          reason: Z column 'Pressure[dbar]'
+          units: dbar
+        origin: fixed
+      doi: 10.17882/113246
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.361
+      geospatial_lat_min: 64.361
+      geospatial_lon_max: -21.6853
+      geospatial_lon_min: -21.6853
+      geospatial_vertical_max: 30.475
+      geospatial_vertical_min: 25.714
+      lon_convention: -180-180
+      nominal_depth_m: 28.1
+      qc:
+        fill_values:
+        - 9999.0
+        flags: {}
+        scheme_source: provider-applied QC (_qc series); Argo-style flags, SEANOE
+          record page
+      standard_names:
+        Conductivity[mS/cm]: Conductivity
+        Instrument_SN: Instrument_SN
+        Instrument_Type: Instrument_Type
+        Mooring_name: Mooring_name
+        Oxygen[mL/L]: Oxygen
+        Oxygen_saturation[%]: Oxygen_saturation
+        Salinity[PSU]: Salinity
+        Sigma_theta[kg/m^3]: Sigma_theta
+        Temperature[degree_C]: Temperature
+      time_coverage_end: '2024-08-14'
+      time_coverage_start: '2024-04-04'
+      units:
+        Conductivity[mS/cm]: mS/cm
+        Oxygen[mL/L]: mL/L
+        Oxygen_saturation[%]: '%'
+        Salinity[PSU]: PSU
+        Sigma_theta[kg/m^3]: kg/m^3
+        Temperature[degree_C]: degree_C
+      variables:
+      - Conductivity
+      - Instrument_SN
+      - Instrument_Type
+      - Mooring_name
+      - Oxygen
+      - Oxygen_saturation
+      - Salinity
+      - Sigma_theta
+      - Temperature
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  ctd_mooring_HVSA2_CTDox_27m_20240814_20250217:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(95349a4fd29942ca)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: assign
+          time: '{data(28136af3df9c5d7b)}'
+    metadata:
+      axes:
+        T: Time[days_since_1950-01-01T00:00:00Z]
+        X: Longitude[degrees_east]
+        Y: Latitude[degrees_north]
+        Z: Pressure[dbar]
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        inferred:
+          origin: surface
+          reason: Z column 'Pressure[dbar]'
+          units: dbar
+        origin: fixed
+      doi: 10.17882/113246
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.361
+      geospatial_lat_min: 64.361
+      geospatial_lon_max: -21.6853
+      geospatial_lon_min: -21.6853
+      geospatial_vertical_max: 29.067
+      geospatial_vertical_min: 24.199
+      lon_convention: -180-180
+      nominal_depth_m: 26.8
+      qc:
+        fill_values:
+        - 9999.0
+        flags: {}
+        scheme_source: provider-applied QC (_qc series); Argo-style flags, SEANOE
+          record page
+      standard_names:
+        Conductivity[mS/cm]: Conductivity
+        Instrument_SN: Instrument_SN
+        Instrument_Type: Instrument_Type
+        Mooring_name: Mooring_name
+        Oxygen[mL/L]: Oxygen
+        Oxygen_saturation[%]: Oxygen_saturation
+        Salinity[PSU]: Salinity
+        Sigma_theta[kg/m^3]: Sigma_theta
+        Temperature[degree_C]: Temperature
+      time_coverage_end: '2025-02-17'
+      time_coverage_start: '2024-08-14'
+      units:
+        Conductivity[mS/cm]: mS/cm
+        Oxygen[mL/L]: mL/L
+        Oxygen_saturation[%]: '%'
+        Salinity[PSU]: PSU
+        Sigma_theta[kg/m^3]: kg/m^3
+        Temperature[degree_C]: degree_C
+      variables:
+      - Conductivity
+      - Instrument_SN
+      - Instrument_Type
+      - Mooring_name
+      - Oxygen
+      - Oxygen_saturation
+      - Salinity
+      - Sigma_theta
+      - Temperature
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  ctd_mooring_HVSA3_CTDox_27m_20250217_20250430:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(6f336fe171738001)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: assign
+          time: '{data(2501fbb92f023bf4)}'
+    metadata:
+      axes:
+        T: Time[days_since_1950-01-01T00:00:00Z]
+        X: Longitude[degrees_east]
+        Y: Latitude[degrees_north]
+        Z: Pressure[dbar]
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        inferred:
+          origin: surface
+          reason: Z column 'Pressure[dbar]'
+          units: dbar
+        origin: fixed
+      doi: 10.17882/113246
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.361
+      geospatial_lat_min: 64.361
+      geospatial_lon_max: -21.6853
+      geospatial_lon_min: -21.6853
+      geospatial_vertical_max: 29.306
+      geospatial_vertical_min: 24.293
+      lon_convention: -180-180
+      nominal_depth_m: 26.9
+      qc:
+        fill_values:
+        - 9999.0
+        flags: {}
+        scheme_source: provider-applied QC (_qc series); Argo-style flags, SEANOE
+          record page
+      standard_names:
+        Conductivity[mS/cm]: Conductivity
+        Instrument_SN: Instrument_SN
+        Instrument_Type: Instrument_Type
+        Mooring_name: Mooring_name
+        Oxygen[mL/L]: Oxygen
+        Oxygen_saturation[%]: Oxygen_saturation
+        Salinity[PSU]: Salinity
+        Sigma_theta[kg/m^3]: Sigma_theta
+        Temperature[degree_C]: Temperature
+      time_coverage_end: '2025-04-30'
+      time_coverage_start: '2025-02-17'
+      units:
+        Conductivity[mS/cm]: mS/cm
+        Oxygen[mL/L]: mL/L
+        Oxygen_saturation[%]: '%'
+        Salinity[PSU]: PSU
+        Sigma_theta[kg/m^3]: kg/m^3
+        Temperature[degree_C]: degree_C
+      variables:
+      - Conductivity
+      - Instrument_SN
+      - Instrument_Type
+      - Mooring_name
+      - Oxygen
+      - Oxygen_saturation
+      - Salinity
+      - Sigma_theta
+      - Temperature
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  ctd_mooring_HVSV1_CTDox_25m_20240404_20240815:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(c8782fce36c7d801)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: assign
+          time: '{data(871c8a887e477c76)}'
+    metadata:
+      axes:
+        T: Time[days_since_1950-01-01T00:00:00Z]
+        X: Longitude[degrees_east]
+        Y: Latitude[degrees_north]
+        Z: Pressure[dbar]
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        inferred:
+          origin: surface
+          reason: Z column 'Pressure[dbar]'
+          units: dbar
+        origin: fixed
+      doi: 10.17882/113246
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.2992
+      geospatial_lat_min: 64.2992
+      geospatial_lon_max: -21.8813
+      geospatial_lon_min: -21.8813
+      geospatial_vertical_max: 27.32
+      geospatial_vertical_min: 22.69
+      lon_convention: -180-180
+      nominal_depth_m: 25.1
+      qc:
+        fill_values:
+        - 9999.0
+        flags: {}
+        scheme_source: provider-applied QC (_qc series); Argo-style flags, SEANOE
+          record page
+      standard_names:
+        Conductivity[mS/cm]: Conductivity
+        Instrument_SN: Instrument_SN
+        Instrument_Type: Instrument_Type
+        Mooring_name: Mooring_name
+        Oxygen[mL/L]: Oxygen
+        Oxygen_saturation[%]: Oxygen_saturation
+        Salinity[PSU]: Salinity
+        Sigma_theta[kg/m^3]: Sigma_theta
+        Temperature[degree_C]: Temperature
+      time_coverage_end: '2024-08-15'
+      time_coverage_start: '2024-04-04'
+      units:
+        Conductivity[mS/cm]: mS/cm
+        Oxygen[mL/L]: mL/L
+        Oxygen_saturation[%]: '%'
+        Salinity[PSU]: PSU
+        Sigma_theta[kg/m^3]: kg/m^3
+        Temperature[degree_C]: degree_C
+      variables:
+      - Conductivity
+      - Instrument_SN
+      - Instrument_Type
+      - Mooring_name
+      - Oxygen
+      - Oxygen_saturation
+      - Salinity
+      - Sigma_theta
+      - Temperature
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  decbdbdf72ac45ce:
+    kwargs:
+      args:
+      - '{data(57fe75b586bbd946)}'
+      compression: null
+      storage_options:
+        simplecache:
+          same_names: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.readers:PandasCSV
+    user_parameters: {}
+  e0daf12a1921bb3f:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(88fc069350ef606a)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Conductivity_flag: Conductivity_flag
+            Conductivity_qc[mS/cm]: Conductivity[mS/cm]
+            Conductivity_raw[mS/cm]: Conductivity_raw[mS/cm]
+            Instrument_SN: Instrument_SN
+            Instrument_Type: Instrument_Type
+            Latitude[degrees_north]: Latitude[degrees_north]
+            Longitude[degrees_east]: Longitude[degrees_east]
+            Mooring_name: Mooring_name
+            Oxygen_flag: Oxygen_flag
+            Oxygen_qc[mL/L]: Oxygen[mL/L]
+            Oxygen_raw[mL/L]: Oxygen_raw[mL/L]
+            Oxygen_saturation_flag: Oxygen_saturation_flag
+            Oxygen_saturation_qc[%]: Oxygen_saturation[%]
+            Oxygen_saturation_raw[%]: Oxygen_saturation_raw[%]
+            Pressure_flag: Pressure_flag
+            Pressure_qc[dbar]: Pressure[dbar]
+            Pressure_raw[dbar]: Pressure_raw[dbar]
+            Salinity_flag: Salinity_flag
+            Salinity_qc[PSU]: Salinity[PSU]
+            Salinity_raw[PSU]: Salinity_raw[PSU]
+            Sigma_theta_flag: Sigma_theta_flag
+            Sigma_theta_qc[kg/m^3]: Sigma_theta[kg/m^3]
+            Sigma_theta_raw[kg/m^3]: Sigma_theta_raw[kg/m^3]
+            Temperature_flag: Temperature_flag
+            Temperature_qc[degree_C]: Temperature[degree_C]
+            Temperature_raw[degree_C]: Temperature_raw[degree_C]
+            Time[days_since_1950-01-01T00:00:00Z]: Time[days_since_1950-01-01T00:00:00Z]
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: filter
+          regex: ^(?!.*(_flag|_raw)).*$
+      - - '{func(intake.readers.transform:GetItem)}'
+        - - Time[days_since_1950-01-01T00:00:00Z]
+        - {}
+      - - '{func(intake.readers.convert:GenericFunc)}'
+        - []
+        - func: '{func(pandas.core.tools.datetimes:to_datetime)}'
+          origin: '1950-01-01'
+          unit: D
+          utc: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  ebe070bcce66563b:
+    kwargs:
+      args:
+      - '{data(16994a7c28257df1)}'
+      compression: null
+      storage_options:
+        simplecache:
+          same_names: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.readers:PandasCSV
+    user_parameters: {}
+  edbc8485ed0d876e:
+    kwargs:
+      args:
+      - '{data(08c58e6c5935953c)}'
+      compression: null
+      storage_options:
+        simplecache:
+          same_names: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.readers:PandasCSV
+    user_parameters: {}
+  f518c5f71812e2e6:
+    kwargs:
+      args:
+      - '{data(39f2fcc7d3598a20)}'
+      compression: null
+      storage_options:
+        simplecache:
+          same_names: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.readers:PandasCSV
+    user_parameters: {}
+metadata:
+  featureTypes:
+  - timeSeries
+  geospatial_lat_max: 64.382
+  geospatial_lat_min: 64.2992
+  geospatial_lon_max: -21.5248
+  geospatial_lon_min: -21.8908
+  geospatial_vertical_max: 64.591
+  geospatial_vertical_min: 12.966
+  standard_names:
+  - Conductivity
+  - Instrument_SN
+  - Instrument_Type
+  - Mooring_name
+  - Oxygen
+  - Oxygen_saturation
+  - Salinity
+  - Sigma_theta
+  - Temperature
+  - pH
+  time_coverage_end: '2025-11-05'
+  time_coverage_start: '2024-04-04'
+  title: Iceland CTD mooring
+user_parameters: {}
+version: 2

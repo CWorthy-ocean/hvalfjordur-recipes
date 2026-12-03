@@ -1,0 +1,2949 @@
+aliases:
+  adcp_mooring_HVIN1_ADCP_64m_20240404_20240814: adcp_mooring_HVIN1_ADCP_64m_20240404_20240814
+  adcp_mooring_HVIN1_ADCP_64m_20240404_20240814_temperature: adcp_mooring_HVIN1_ADCP_64m_20240404_20240814_temperature
+  adcp_mooring_HVIN2_ADCP_59m_20240814_20250217: adcp_mooring_HVIN2_ADCP_59m_20240814_20250217
+  adcp_mooring_HVIN2_ADCP_59m_20240814_20250217_temperature: adcp_mooring_HVIN2_ADCP_59m_20240814_20250217_temperature
+  adcp_mooring_HVIN3_ADCP_62m_20250217_20250428: adcp_mooring_HVIN3_ADCP_62m_20250217_20250428
+  adcp_mooring_HVIN3_ADCP_62m_20250217_20250428_temperature: adcp_mooring_HVIN3_ADCP_62m_20250217_20250428_temperature
+  adcp_mooring_HVIN4_ADCP_22m_20250428_20251105: adcp_mooring_HVIN4_ADCP_22m_20250428_20251105
+  adcp_mooring_HVIN4_ADCP_22m_20250428_20251105_temperature: adcp_mooring_HVIN4_ADCP_22m_20250428_20251105_temperature
+  adcp_mooring_HVNA1_ADCP_26m_20240404_20240814: adcp_mooring_HVNA1_ADCP_26m_20240404_20240814
+  adcp_mooring_HVNA1_ADCP_26m_20240404_20240814_temperature: adcp_mooring_HVNA1_ADCP_26m_20240404_20240814_temperature
+  adcp_mooring_HVNA2_ADCP_26m_20240821_20250217: adcp_mooring_HVNA2_ADCP_26m_20240821_20250217
+  adcp_mooring_HVNA2_ADCP_26m_20240821_20250217_temperature: adcp_mooring_HVNA2_ADCP_26m_20240821_20250217_temperature
+  adcp_mooring_HVNA3_ADCP_26m_20250217_20250428: adcp_mooring_HVNA3_ADCP_26m_20250217_20250428
+  adcp_mooring_HVNA3_ADCP_26m_20250217_20250428_temperature: adcp_mooring_HVNA3_ADCP_26m_20250217_20250428_temperature
+  adcp_mooring_HVNV1_ADCP_33m_20240404_20240814: adcp_mooring_HVNV1_ADCP_33m_20240404_20240814
+  adcp_mooring_HVNV1_ADCP_33m_20240404_20240814_temperature: adcp_mooring_HVNV1_ADCP_33m_20240404_20240814_temperature
+  adcp_mooring_HVNV2_ADCP_33m_20240815_20250116: adcp_mooring_HVNV2_ADCP_33m_20240815_20250116
+  adcp_mooring_HVNV2_ADCP_33m_20240815_20250116_temperature: adcp_mooring_HVNV2_ADCP_33m_20240815_20250116_temperature
+  adcp_mooring_HVNV3_ADCP_33m_20250217_20250428: adcp_mooring_HVNV3_ADCP_33m_20250217_20250428
+  adcp_mooring_HVNV3_ADCP_33m_20250217_20250428_temperature: adcp_mooring_HVNV3_ADCP_33m_20250217_20250428_temperature
+  adcp_mooring_HVSA1_ADCP_29m_20240404_20240814: adcp_mooring_HVSA1_ADCP_29m_20240404_20240814
+  adcp_mooring_HVSA1_ADCP_29m_20240404_20240814_temperature: adcp_mooring_HVSA1_ADCP_29m_20240404_20240814_temperature
+  adcp_mooring_HVSA2_ADCP_30m_20240814_20250217: adcp_mooring_HVSA2_ADCP_30m_20240814_20250217
+  adcp_mooring_HVSA2_ADCP_30m_20240814_20250217_temperature: adcp_mooring_HVSA2_ADCP_30m_20240814_20250217_temperature
+  adcp_mooring_HVSA3_ADCP_30m_20250217_20250428: adcp_mooring_HVSA3_ADCP_30m_20250217_20250428
+  adcp_mooring_HVSA3_ADCP_30m_20250217_20250428_temperature: adcp_mooring_HVSA3_ADCP_30m_20250217_20250428_temperature
+  adcp_mooring_HVSV1_ADCP_27m_20240404_20240814: adcp_mooring_HVSV1_ADCP_27m_20240404_20240814
+  adcp_mooring_HVSV1_ADCP_27m_20240404_20240814_temperature: adcp_mooring_HVSV1_ADCP_27m_20240404_20240814_temperature
+data:
+  0a3e0433c89ffaa0:
+    datatype: intake.readers.datatypes:HDF5
+    kwargs:
+      path: ''
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring_data_Final_.nc/HVNA2_ADCP_26m_20240821_20250217.nc::simplecache://::https://www.seanoe.org/data/01021/113246/data/127702.zip
+    metadata: {}
+    user_parameters: {}
+  157f0bbbf6112ee4:
+    datatype: intake.readers.datatypes:HDF5
+    kwargs:
+      path: ''
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring_data_Final_.nc/HVSV1_ADCP_27m_20240404_20240814.nc::simplecache://::https://www.seanoe.org/data/01021/113246/data/127702.zip
+    metadata: {}
+    user_parameters: {}
+  1a6be721e8062715:
+    datatype: intake.readers.datatypes:HDF5
+    kwargs:
+      path: ''
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring_data_Final_.nc/HVSA1_ADCP_29m_20240404_20240814.nc::simplecache://::https://www.seanoe.org/data/01021/113246/data/127702.zip
+    metadata: {}
+    user_parameters: {}
+  2846c6ff5cefdce5:
+    datatype: intake.readers.datatypes:HDF5
+    kwargs:
+      path: ''
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring_data_Final_.nc/HVNA1_ADCP_26m_20240404_20240814.nc::simplecache://::https://www.seanoe.org/data/01021/113246/data/127702.zip
+    metadata: {}
+    user_parameters: {}
+  2bc949cdcb335313:
+    datatype: intake.readers.datatypes:HDF5
+    kwargs:
+      path: ''
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring_data_Final_.nc/HVSA2_ADCP_30m_20240814_20250217.nc::simplecache://::https://www.seanoe.org/data/01021/113246/data/127702.zip
+    metadata: {}
+    user_parameters: {}
+  32ebe626dc1d0014:
+    datatype: intake.readers.datatypes:HDF5
+    kwargs:
+      path: ''
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring_data_Final_.nc/HVNV3_ADCP_33m_20250217_20250428.nc::simplecache://::https://www.seanoe.org/data/01021/113246/data/127702.zip
+    metadata: {}
+    user_parameters: {}
+  36a803a6c0ebe04a:
+    datatype: intake.readers.datatypes:HDF5
+    kwargs:
+      path: ''
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring_data_Final_.nc/HVIN1_ADCP_64m_20240404_20240814.nc::simplecache://::https://www.seanoe.org/data/01021/113246/data/127702.zip
+    metadata: {}
+    user_parameters: {}
+  61135f37195c2700:
+    datatype: intake.readers.datatypes:HDF5
+    kwargs:
+      path: ''
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring_data_Final_.nc/HVNA3_ADCP_26m_20250217_20250428.nc::simplecache://::https://www.seanoe.org/data/01021/113246/data/127702.zip
+    metadata: {}
+    user_parameters: {}
+  7e785f5ca1102630:
+    datatype: intake.readers.datatypes:HDF5
+    kwargs:
+      path: ''
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring_data_Final_.nc/HVIN3_ADCP_62m_20250217_20250428.nc::simplecache://::https://www.seanoe.org/data/01021/113246/data/127702.zip
+    metadata: {}
+    user_parameters: {}
+  a44c5a7f81e27612:
+    datatype: intake.readers.datatypes:HDF5
+    kwargs:
+      path: ''
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring_data_Final_.nc/HVIN4_ADCP_22m_20250428_20251105.nc::simplecache://::https://www.seanoe.org/data/01021/113246/data/127702.zip
+    metadata: {}
+    user_parameters: {}
+  aa59fc4c5ee1cee0:
+    datatype: intake.readers.datatypes:HDF5
+    kwargs:
+      path: ''
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring_data_Final_.nc/HVNV2_ADCP_33m_20240815_20250116.nc::simplecache://::https://www.seanoe.org/data/01021/113246/data/127702.zip
+    metadata: {}
+    user_parameters: {}
+  e4d03afb7add7ff0:
+    datatype: intake.readers.datatypes:HDF5
+    kwargs:
+      path: ''
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring_data_Final_.nc/HVIN2_ADCP_59m_20240814_20250217.nc::simplecache://::https://www.seanoe.org/data/01021/113246/data/127702.zip
+    metadata: {}
+    user_parameters: {}
+  e758916783f2ad1d:
+    datatype: intake.readers.datatypes:HDF5
+    kwargs:
+      path: ''
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring_data_Final_.nc/HVNV1_ADCP_33m_20240404_20240814.nc::simplecache://::https://www.seanoe.org/data/01021/113246/data/127702.zip
+    metadata: {}
+    user_parameters: {}
+  e8f71ee01a7f3789:
+    datatype: intake.readers.datatypes:HDF5
+    kwargs:
+      path: ''
+      storage_options:
+        simplecache:
+          same_names: true
+      url: simplecache://::zip://Mooring_data_Final_.nc/HVSA3_ADCP_30m_20250217_20250428.nc::simplecache://::https://www.seanoe.org/data/01021/113246/data/127702.zip
+    metadata: {}
+    user_parameters: {}
+entries:
+  04f55911552b0b90:
+    kwargs:
+      args:
+      - '{data(157f0bbbf6112ee4)}'
+      chunks: {}
+      decode_times: false
+      drop_variables:
+      - WECT
+      - WECT_flag
+      - NSCT
+      - NSCT_flag
+      - VCSP
+      - VCSP_flag
+      - TEMP
+      - TEMP_flag
+      - PRES
+      - PRES_QC
+      - PRES_flag
+      - DEPH_QC_flag
+      - TEMP_QC
+      engine: h5netcdf
+    metadata: {}
+    output_instance: xarray:Dataset
+    reader: intake.readers.readers:XArrayDatasetReader
+    user_parameters: {}
+  15017db7c70acc6d:
+    kwargs:
+      args:
+      - '{data(1a6be721e8062715)}'
+      chunks: {}
+      decode_times: false
+      drop_variables:
+      - WECT
+      - WECT_flag
+      - NSCT
+      - NSCT_flag
+      - VCSP
+      - VCSP_flag
+      - TEMP
+      - TEMP_flag
+      - PRES
+      - PRES_QC
+      - PRES_flag
+      - DEPH_QC_flag
+      - TEMP_QC
+      engine: h5netcdf
+    metadata: {}
+    output_instance: xarray:Dataset
+    reader: intake.readers.readers:XArrayDatasetReader
+    user_parameters: {}
+  2445fbcf4cd232e2:
+    kwargs:
+      args:
+      - '{data(e4d03afb7add7ff0)}'
+      chunks: {}
+      decode_times: false
+      drop_variables:
+      - WECT
+      - WECT_flag
+      - NSCT
+      - NSCT_flag
+      - VCSP
+      - VCSP_flag
+      - TEMP
+      - TEMP_flag
+      - PRES
+      - PRES_QC
+      - PRES_flag
+      - DEPH_QC_flag
+      - TEMP_QC
+      engine: h5netcdf
+    metadata: {}
+    output_instance: xarray:Dataset
+    reader: intake.readers.readers:XArrayDatasetReader
+    user_parameters: {}
+  347cc58e4e06d88e:
+    kwargs:
+      args:
+      - '{data(a44c5a7f81e27612)}'
+      chunks: {}
+      decode_times: false
+      drop_variables:
+      - WECT
+      - WECT_flag
+      - NSCT
+      - NSCT_flag
+      - VCSP
+      - VCSP_flag
+      - TEMP
+      - TEMP_flag
+      - PRES
+      - PRES_QC
+      - PRES_flag
+      - DEPH_QC_flag
+      - TEMP_QC
+      engine: h5netcdf
+    metadata: {}
+    output_instance: xarray:Dataset
+    reader: intake.readers.readers:XArrayDatasetReader
+    user_parameters: {}
+  594099de15e82b2c:
+    kwargs:
+      args:
+      - '{data(e8f71ee01a7f3789)}'
+      chunks: {}
+      decode_times: false
+      drop_variables:
+      - WECT
+      - WECT_flag
+      - NSCT
+      - NSCT_flag
+      - VCSP
+      - VCSP_flag
+      - TEMP
+      - TEMP_flag
+      - PRES
+      - PRES_QC
+      - PRES_flag
+      - DEPH_QC_flag
+      - TEMP_QC
+      engine: h5netcdf
+    metadata: {}
+    output_instance: xarray:Dataset
+    reader: intake.readers.readers:XArrayDatasetReader
+    user_parameters: {}
+  6837b5dae25522c3:
+    kwargs:
+      args:
+      - '{data(0a3e0433c89ffaa0)}'
+      chunks: {}
+      decode_times: false
+      drop_variables:
+      - WECT
+      - WECT_flag
+      - NSCT
+      - NSCT_flag
+      - VCSP
+      - VCSP_flag
+      - TEMP
+      - TEMP_flag
+      - PRES
+      - PRES_QC
+      - PRES_flag
+      - DEPH_QC_flag
+      - TEMP_QC
+      engine: h5netcdf
+    metadata: {}
+    output_instance: xarray:Dataset
+    reader: intake.readers.readers:XArrayDatasetReader
+    user_parameters: {}
+  6a7d489878a9afb9:
+    kwargs:
+      args:
+      - '{data(32ebe626dc1d0014)}'
+      chunks: {}
+      decode_times: false
+      drop_variables:
+      - WECT
+      - WECT_flag
+      - NSCT
+      - NSCT_flag
+      - VCSP
+      - VCSP_flag
+      - TEMP
+      - TEMP_flag
+      - PRES
+      - PRES_QC
+      - PRES_flag
+      - DEPH_QC_flag
+      - TEMP_QC
+      engine: h5netcdf
+    metadata: {}
+    output_instance: xarray:Dataset
+    reader: intake.readers.readers:XArrayDatasetReader
+    user_parameters: {}
+  71efa3cb8af726de:
+    kwargs:
+      args:
+      - '{data(2846c6ff5cefdce5)}'
+      chunks: {}
+      decode_times: false
+      drop_variables:
+      - WECT
+      - WECT_flag
+      - NSCT
+      - NSCT_flag
+      - VCSP
+      - VCSP_flag
+      - TEMP
+      - TEMP_flag
+      - PRES
+      - PRES_QC
+      - PRES_flag
+      - DEPH_QC_flag
+      - TEMP_QC
+      engine: h5netcdf
+    metadata: {}
+    output_instance: xarray:Dataset
+    reader: intake.readers.readers:XArrayDatasetReader
+    user_parameters: {}
+  7a1ccf205dfd2dae:
+    kwargs:
+      args:
+      - '{data(36a803a6c0ebe04a)}'
+      chunks: {}
+      decode_times: false
+      drop_variables:
+      - WECT
+      - WECT_flag
+      - NSCT
+      - NSCT_flag
+      - VCSP
+      - VCSP_flag
+      - TEMP
+      - TEMP_flag
+      - PRES
+      - PRES_QC
+      - PRES_flag
+      - DEPH_QC_flag
+      - TEMP_QC
+      engine: h5netcdf
+    metadata: {}
+    output_instance: xarray:Dataset
+    reader: intake.readers.readers:XArrayDatasetReader
+    user_parameters: {}
+  835b22a78ea407ba:
+    kwargs:
+      args:
+      - '{data(e758916783f2ad1d)}'
+      chunks: {}
+      decode_times: false
+      drop_variables:
+      - WECT
+      - WECT_flag
+      - NSCT
+      - NSCT_flag
+      - VCSP
+      - VCSP_flag
+      - TEMP
+      - TEMP_flag
+      - PRES
+      - PRES_QC
+      - PRES_flag
+      - DEPH_QC_flag
+      - TEMP_QC
+      engine: h5netcdf
+    metadata: {}
+    output_instance: xarray:Dataset
+    reader: intake.readers.readers:XArrayDatasetReader
+    user_parameters: {}
+  98766dff0fb84ab8:
+    kwargs:
+      args:
+      - '{data(61135f37195c2700)}'
+      chunks: {}
+      decode_times: false
+      drop_variables:
+      - WECT
+      - WECT_flag
+      - NSCT
+      - NSCT_flag
+      - VCSP
+      - VCSP_flag
+      - TEMP
+      - TEMP_flag
+      - PRES
+      - PRES_QC
+      - PRES_flag
+      - DEPH_QC_flag
+      - TEMP_QC
+      engine: h5netcdf
+    metadata: {}
+    output_instance: xarray:Dataset
+    reader: intake.readers.readers:XArrayDatasetReader
+    user_parameters: {}
+  a2d6b234d687a175:
+    kwargs:
+      args:
+      - '{data(aa59fc4c5ee1cee0)}'
+      chunks: {}
+      decode_times: false
+      drop_variables:
+      - WECT
+      - WECT_flag
+      - NSCT
+      - NSCT_flag
+      - VCSP
+      - VCSP_flag
+      - TEMP
+      - TEMP_flag
+      - PRES
+      - PRES_QC
+      - PRES_flag
+      - DEPH_QC_flag
+      - TEMP_QC
+      engine: h5netcdf
+    metadata: {}
+    output_instance: xarray:Dataset
+    reader: intake.readers.readers:XArrayDatasetReader
+    user_parameters: {}
+  ada5ba794b99d498:
+    kwargs:
+      args:
+      - '{data(7e785f5ca1102630)}'
+      chunks: {}
+      decode_times: false
+      drop_variables:
+      - WECT
+      - WECT_flag
+      - NSCT
+      - NSCT_flag
+      - VCSP
+      - VCSP_flag
+      - TEMP
+      - TEMP_flag
+      - PRES
+      - PRES_QC
+      - PRES_flag
+      - DEPH_QC_flag
+      - TEMP_QC
+      engine: h5netcdf
+    metadata: {}
+    output_instance: xarray:Dataset
+    reader: intake.readers.readers:XArrayDatasetReader
+    user_parameters: {}
+  adcp_mooring_HVIN1_ADCP_64m_20240404_20240814:
+    kwargs:
+      out_instances:
+      - xarray:Dataset
+      - xarray:Dataset
+      - xarray:Dataset
+      steps:
+      - - '{data(7a1ccf205dfd2dae)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - DEPH: depth
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - depth
+          method_name: set_coords
+    metadata:
+      axes:
+        T: TIME
+        X: LONGITUDE
+        Y: LATITUDE
+        Z: depth
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        datum_z_m: 0.0
+        inferred:
+          positive: down
+          reason: vertical coordinate 'depth'
+          units: m
+        origin: fixed
+        positive: down
+        units: m
+      doi: 10.17882/113246
+      duplicate_standard_names: {}
+      featureType: timeSeriesProfile
+      featureType_source: declared
+      geospatial_lat_max: 64.382
+      geospatial_lat_min: 64.382
+      geospatial_lon_max: -21.524833333333333
+      geospatial_lon_min: -21.524833333333333
+      geospatial_vertical_max: 58.0304998664856
+      geospatial_vertical_min: -9.969500133514401
+      lon_convention: -180-180
+      standard_names:
+        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
+        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
+        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
+        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
+        CMAGZZ_A: ADCP_correlation_magnitude_average raw
+        LERRAP01: error_velocity raw
+        LERRAP01_QC: error_velocity QC
+        NSCT_QC: northward_sea_water_velocity
+        PCGDAP01: Percent_good_beam_1 raw
+        PCGDAP02: Percent_good_beam_2 raw
+        PCGDAP03: Percent_good_beam_3 raw
+        PCGDAP04: Percent_good_beam_4 raw
+        POSITION_QC_flag: aggregate_quality_flag
+        PTCH01: platform_pitch
+        ROLL01: platform_roll
+        TIME_QC_flag: aggregate_quality_flat
+        TNIHCE01: ADCP_echo_intensity_beam_1 raw
+        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
+        TNIHCE02: ADCP_echo_intensity_beam_2 raw
+        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
+        TNIHCE03: ADCP_echo_intensity_beam_3 raw
+        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
+        TNIHCE04: ADCP_echo_intensity_beam_4 raw
+        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
+        TNIHCEA: ADCP_echo_intensity_average raw
+        TNIHCEA_QC: ADCP_echo_intensity_average QC
+        VCSP_QC: upward_sea_water_velocity
+        WECT_QC: eastward_sea_water_velocity
+      time_coverage_end: '2024-08-14'
+      time_coverage_start: '2024-04-04'
+      time_resolution: PT10M
+      time_resolution_s: 600.0
+      variables:
+      - eastward_sea_water_velocity
+      - northward_sea_water_velocity
+      - upward_sea_water_velocity
+      vertical_levels: 18
+      vertical_resolution_max: 4.0
+      vertical_resolution_min: 4.0
+    output_instance: xarray:Dataset
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  adcp_mooring_HVIN1_ADCP_64m_20240404_20240814_temperature:
+    kwargs:
+      args:
+      - '{data(36a803a6c0ebe04a)}'
+      chunks: {}
+      decode_times: false
+      drop_variables:
+      - WECT
+      - WECT_flag
+      - NSCT
+      - NSCT_flag
+      - VCSP
+      - VCSP_flag
+      - TEMP
+      - TEMP_flag
+      - PRES
+      - PRES_QC
+      - PRES_flag
+      - DEPH_QC_flag
+      - WECT_QC
+      - NSCT_QC
+      - VCSP_QC
+      - DEPH
+      engine: h5netcdf
+    metadata:
+      axes:
+        T: TIME
+        X: LONGITUDE
+        Y: LATITUDE
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        datum_z_m: 0.0
+        origin: fixed
+        positive: down
+        units: m
+      doi: 10.17882/113246
+      duplicate_standard_names: {}
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.382
+      geospatial_lat_min: 64.382
+      geospatial_lon_max: -21.524833333333333
+      geospatial_lon_min: -21.524833333333333
+      geospatial_vertical_max: 64.12381751786455
+      geospatial_vertical_min: 64.12381751786455
+      lon_convention: -180-180
+      standard_names:
+        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
+        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
+        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
+        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
+        CMAGZZ_A: ADCP_correlation_magnitude_average raw
+        LERRAP01: error_velocity raw
+        LERRAP01_QC: error_velocity QC
+        PCGDAP01: Percent_good_beam_1 raw
+        PCGDAP02: Percent_good_beam_2 raw
+        PCGDAP03: Percent_good_beam_3 raw
+        PCGDAP04: Percent_good_beam_4 raw
+        POSITION_QC_flag: aggregate_quality_flag
+        PTCH01: platform_pitch
+        ROLL01: platform_roll
+        TEMP_QC: sea_water_temperature
+        TIME_QC_flag: aggregate_quality_flat
+        TNIHCE01: ADCP_echo_intensity_beam_1 raw
+        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
+        TNIHCE02: ADCP_echo_intensity_beam_2 raw
+        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
+        TNIHCE03: ADCP_echo_intensity_beam_3 raw
+        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
+        TNIHCE04: ADCP_echo_intensity_beam_4 raw
+        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
+        TNIHCEA: ADCP_echo_intensity_average raw
+        TNIHCEA_QC: ADCP_echo_intensity_average QC
+      time_coverage_end: '2024-08-14'
+      time_coverage_start: '2024-04-04'
+      time_resolution: PT10M
+      time_resolution_s: 600.0
+      variables:
+      - sea_water_temperature
+    output_instance: xarray:Dataset
+    reader: intake.readers.readers:XArrayDatasetReader
+    user_parameters: {}
+  adcp_mooring_HVIN2_ADCP_59m_20240814_20250217:
+    kwargs:
+      out_instances:
+      - xarray:Dataset
+      - xarray:Dataset
+      - xarray:Dataset
+      steps:
+      - - '{data(2445fbcf4cd232e2)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - DEPH: depth
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - depth
+          method_name: set_coords
+    metadata:
+      axes:
+        T: TIME
+        X: LONGITUDE
+        Y: LATITUDE
+        Z: depth
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        datum_z_m: 0.0
+        inferred:
+          positive: down
+          reason: vertical coordinate 'depth'
+          units: m
+        origin: fixed
+        positive: down
+        units: m
+      doi: 10.17882/113246
+      duplicate_standard_names: {}
+      featureType: timeSeriesProfile
+      featureType_source: declared
+      geospatial_lat_max: 64.382
+      geospatial_lat_min: 64.382
+      geospatial_lon_max: -21.524833333333333
+      geospatial_lon_min: -21.524833333333333
+      geospatial_vertical_max: 53.54799992370606
+      geospatial_vertical_min: -6.452000076293942
+      lon_convention: -180-180
+      standard_names:
+        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
+        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
+        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
+        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
+        CMAGZZ_A: ADCP_correlation_magnitude_average raw
+        LERRAP01: error_velocity raw
+        LERRAP01_QC: error_velocity QC
+        NSCT_QC: northward_sea_water_velocity
+        PCGDAP01: Percent_good_beam_1 raw
+        PCGDAP02: Percent_good_beam_2 raw
+        PCGDAP03: Percent_good_beam_3 raw
+        PCGDAP04: Percent_good_beam_4 raw
+        POSITION_QC_flag: aggregate_quality_flag
+        PTCH01: platform_pitch
+        ROLL01: platform_roll
+        TIME_QC_flag: aggregate_quality_flat
+        TNIHCE01: ADCP_echo_intensity_beam_1 raw
+        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
+        TNIHCE02: ADCP_echo_intensity_beam_2 raw
+        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
+        TNIHCE03: ADCP_echo_intensity_beam_3 raw
+        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
+        TNIHCE04: ADCP_echo_intensity_beam_4 raw
+        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
+        TNIHCEA: ADCP_echo_intensity_average raw
+        TNIHCEA_QC: ADCP_echo_intensity_average QC
+        VCSP_QC: upward_sea_water_velocity
+        WECT_QC: eastward_sea_water_velocity
+      time_coverage_end: '2025-02-17'
+      time_coverage_start: '2024-08-14'
+      time_resolution: PT3M
+      time_resolution_s: 160.0
+      variables:
+      - eastward_sea_water_velocity
+      - northward_sea_water_velocity
+      - upward_sea_water_velocity
+      vertical_levels: 16
+      vertical_resolution_max: 4.0
+      vertical_resolution_min: 4.0
+    output_instance: xarray:Dataset
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  adcp_mooring_HVIN2_ADCP_59m_20240814_20250217_temperature:
+    kwargs:
+      args:
+      - '{data(e4d03afb7add7ff0)}'
+      chunks: {}
+      decode_times: false
+      drop_variables:
+      - WECT
+      - WECT_flag
+      - NSCT
+      - NSCT_flag
+      - VCSP
+      - VCSP_flag
+      - TEMP
+      - TEMP_flag
+      - PRES
+      - PRES_QC
+      - PRES_flag
+      - DEPH_QC_flag
+      - WECT_QC
+      - NSCT_QC
+      - VCSP_QC
+      - DEPH
+      engine: h5netcdf
+    metadata:
+      axes:
+        T: TIME
+        X: LONGITUDE
+        Y: LATITUDE
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        datum_z_m: 0.0
+        origin: fixed
+        positive: down
+        units: m
+      doi: 10.17882/113246
+      duplicate_standard_names: {}
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.382
+      geospatial_lat_min: 64.382
+      geospatial_lon_max: -21.524833333333333
+      geospatial_lon_min: -21.524833333333333
+      geospatial_vertical_max: 59.712008185335854
+      geospatial_vertical_min: 59.712008185335854
+      lon_convention: -180-180
+      standard_names:
+        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
+        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
+        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
+        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
+        CMAGZZ_A: ADCP_correlation_magnitude_average raw
+        LERRAP01: error_velocity raw
+        LERRAP01_QC: error_velocity QC
+        PCGDAP01: Percent_good_beam_1 raw
+        PCGDAP02: Percent_good_beam_2 raw
+        PCGDAP03: Percent_good_beam_3 raw
+        PCGDAP04: Percent_good_beam_4 raw
+        POSITION_QC_flag: aggregate_quality_flag
+        PTCH01: platform_pitch
+        ROLL01: platform_roll
+        TEMP_QC: sea_water_temperature
+        TIME_QC_flag: aggregate_quality_flat
+        TNIHCE01: ADCP_echo_intensity_beam_1 raw
+        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
+        TNIHCE02: ADCP_echo_intensity_beam_2 raw
+        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
+        TNIHCE03: ADCP_echo_intensity_beam_3 raw
+        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
+        TNIHCE04: ADCP_echo_intensity_beam_4 raw
+        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
+        TNIHCEA: ADCP_echo_intensity_average raw
+        TNIHCEA_QC: ADCP_echo_intensity_average QC
+      time_coverage_end: '2025-02-17'
+      time_coverage_start: '2024-08-14'
+      time_resolution: PT3M
+      time_resolution_s: 160.0
+      variables:
+      - sea_water_temperature
+    output_instance: xarray:Dataset
+    reader: intake.readers.readers:XArrayDatasetReader
+    user_parameters: {}
+  adcp_mooring_HVIN3_ADCP_62m_20250217_20250428:
+    kwargs:
+      out_instances:
+      - xarray:Dataset
+      - xarray:Dataset
+      - xarray:Dataset
+      steps:
+      - - '{data(ada5ba794b99d498)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - DEPH: depth
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - depth
+          method_name: set_coords
+    metadata:
+      axes:
+        T: TIME
+        X: LONGITUDE
+        Y: LATITUDE
+        Z: depth
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        datum_z_m: 0.0
+        inferred:
+          positive: down
+          reason: vertical coordinate 'depth'
+          units: m
+        origin: fixed
+        positive: down
+        units: m
+      doi: 10.17882/113246
+      duplicate_standard_names: {}
+      featureType: timeSeriesProfile
+      featureType_source: declared
+      geospatial_lat_max: 64.382
+      geospatial_lat_min: 64.382
+      geospatial_lon_max: -21.525
+      geospatial_lon_min: -21.525
+      geospatial_vertical_max: 56.167999866485594
+      geospatial_vertical_min: -7.832000133514406
+      lon_convention: -180-180
+      standard_names:
+        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
+        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
+        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
+        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
+        CMAGZZ_A: ADCP_correlation_magnitude_average raw
+        LERRAP01: error_velocity raw
+        LERRAP01_QC: error_velocity QC
+        NSCT_QC: northward_sea_water_velocity
+        PCGDAP01: Percent_good_beam_1 raw
+        PCGDAP02: Percent_good_beam_2 raw
+        PCGDAP03: Percent_good_beam_3 raw
+        PCGDAP04: Percent_good_beam_4 raw
+        POSITION_QC_flag: aggregate_quality_flag
+        PTCH01: platform_pitch
+        ROLL01: platform_roll
+        TIME_QC_flag: aggregate_quality_flat
+        TNIHCE01: ADCP_echo_intensity_beam_1 raw
+        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
+        TNIHCE02: ADCP_echo_intensity_beam_2 raw
+        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
+        TNIHCE03: ADCP_echo_intensity_beam_3 raw
+        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
+        TNIHCE04: ADCP_echo_intensity_beam_4 raw
+        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
+        TNIHCEA: ADCP_echo_intensity_average raw
+        TNIHCEA_QC: ADCP_echo_intensity_average QC
+        VCSP_QC: upward_sea_water_velocity
+        WECT_QC: eastward_sea_water_velocity
+      time_coverage_end: '2025-04-28'
+      time_coverage_start: '2025-02-17'
+      time_resolution: PT3M
+      time_resolution_s: 160.0
+      variables:
+      - eastward_sea_water_velocity
+      - northward_sea_water_velocity
+      - upward_sea_water_velocity
+      vertical_levels: 17
+      vertical_resolution_max: 4.0
+      vertical_resolution_min: 4.0
+    output_instance: xarray:Dataset
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  adcp_mooring_HVIN3_ADCP_62m_20250217_20250428_temperature:
+    kwargs:
+      args:
+      - '{data(7e785f5ca1102630)}'
+      chunks: {}
+      decode_times: false
+      drop_variables:
+      - WECT
+      - WECT_flag
+      - NSCT
+      - NSCT_flag
+      - VCSP
+      - VCSP_flag
+      - TEMP
+      - TEMP_flag
+      - PRES
+      - PRES_QC
+      - PRES_flag
+      - DEPH_QC_flag
+      - WECT_QC
+      - NSCT_QC
+      - VCSP_QC
+      - DEPH
+      engine: h5netcdf
+    metadata:
+      axes:
+        T: TIME
+        X: LONGITUDE
+        Y: LATITUDE
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        datum_z_m: 0.0
+        origin: fixed
+        positive: down
+        units: m
+      doi: 10.17882/113246
+      duplicate_standard_names: {}
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.382
+      geospatial_lat_min: 64.382
+      geospatial_lon_max: -21.525
+      geospatial_lon_min: -21.525
+      geospatial_vertical_max: 62.31592378097302
+      geospatial_vertical_min: 62.31592378097302
+      lon_convention: -180-180
+      standard_names:
+        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
+        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
+        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
+        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
+        CMAGZZ_A: ADCP_correlation_magnitude_average raw
+        LERRAP01: error_velocity raw
+        LERRAP01_QC: error_velocity QC
+        PCGDAP01: Percent_good_beam_1 raw
+        PCGDAP02: Percent_good_beam_2 raw
+        PCGDAP03: Percent_good_beam_3 raw
+        PCGDAP04: Percent_good_beam_4 raw
+        POSITION_QC_flag: aggregate_quality_flag
+        PTCH01: platform_pitch
+        ROLL01: platform_roll
+        TEMP_QC: sea_water_temperature
+        TIME_QC_flag: aggregate_quality_flat
+        TNIHCE01: ADCP_echo_intensity_beam_1 raw
+        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
+        TNIHCE02: ADCP_echo_intensity_beam_2 raw
+        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
+        TNIHCE03: ADCP_echo_intensity_beam_3 raw
+        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
+        TNIHCE04: ADCP_echo_intensity_beam_4 raw
+        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
+        TNIHCEA: ADCP_echo_intensity_average raw
+        TNIHCEA_QC: ADCP_echo_intensity_average QC
+      time_coverage_end: '2025-04-28'
+      time_coverage_start: '2025-02-17'
+      time_resolution: PT3M
+      time_resolution_s: 160.0
+      variables:
+      - sea_water_temperature
+    output_instance: xarray:Dataset
+    reader: intake.readers.readers:XArrayDatasetReader
+    user_parameters: {}
+  adcp_mooring_HVIN4_ADCP_22m_20250428_20251105:
+    kwargs:
+      out_instances:
+      - xarray:Dataset
+      - xarray:Dataset
+      - xarray:Dataset
+      steps:
+      - - '{data(347cc58e4e06d88e)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - DEPH: depth
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - depth
+          method_name: set_coords
+    metadata:
+      axes:
+        T: TIME
+        X: LONGITUDE
+        Y: LATITUDE
+        Z: depth
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        datum_z_m: 0.0
+        inferred:
+          positive: down
+          reason: vertical coordinate 'depth'
+          units: m
+        origin: fixed
+        positive: down
+        units: m
+      doi: 10.17882/113246
+      duplicate_standard_names: {}
+      featureType: timeSeriesProfile
+      featureType_source: declared
+      geospatial_lat_max: 64.382
+      geospatial_lat_min: 64.382
+      geospatial_lon_max: -21.524833333333333
+      geospatial_lon_min: -21.524833333333333
+      geospatial_vertical_max: 20.8
+      geospatial_vertical_min: -6.2
+      lon_convention: -180-180
+      standard_names:
+        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
+        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
+        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
+        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
+        CMAGZZ_A: ADCP_correlation_magnitude_average raw
+        LERRAP01: error_velocity raw
+        LERRAP01_QC: error_velocity QC
+        NSCT_QC: northward_sea_water_velocity
+        PCGDAP01: Percent_good_beam_1 raw
+        PCGDAP02: Percent_good_beam_2 raw
+        PCGDAP03: Percent_good_beam_3 raw
+        PCGDAP04: Percent_good_beam_4 raw
+        POSITION_QC_flag: aggregate_quality_flag
+        PTCH01: platform_pitch
+        ROLL01: platform_roll
+        TIME_QC_flag: aggregate_quality_flat
+        TNIHCE01: ADCP_echo_intensity_beam_1 raw
+        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
+        TNIHCE02: ADCP_echo_intensity_beam_2 raw
+        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
+        TNIHCE03: ADCP_echo_intensity_beam_3 raw
+        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
+        TNIHCE04: ADCP_echo_intensity_beam_4 raw
+        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
+        TNIHCEA: ADCP_echo_intensity_average raw
+        TNIHCEA_QC: ADCP_echo_intensity_average QC
+        VCSP_QC: upward_sea_water_velocity
+        WECT_QC: eastward_sea_water_velocity
+      time_coverage_end: '2025-11-05'
+      time_coverage_start: '2025-04-28'
+      time_resolution: PT5M
+      time_resolution_s: 300.0
+      variables:
+      - eastward_sea_water_velocity
+      - northward_sea_water_velocity
+      - upward_sea_water_velocity
+      vertical_levels: 55
+      vertical_resolution_max: 0.5
+      vertical_resolution_min: 0.5
+    output_instance: xarray:Dataset
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  adcp_mooring_HVIN4_ADCP_22m_20250428_20251105_temperature:
+    kwargs:
+      args:
+      - '{data(a44c5a7f81e27612)}'
+      chunks: {}
+      decode_times: false
+      drop_variables:
+      - WECT
+      - WECT_flag
+      - NSCT
+      - NSCT_flag
+      - VCSP
+      - VCSP_flag
+      - TEMP
+      - TEMP_flag
+      - PRES
+      - PRES_QC
+      - PRES_flag
+      - DEPH_QC_flag
+      - WECT_QC
+      - NSCT_QC
+      - VCSP_QC
+      - DEPH
+      engine: h5netcdf
+    metadata:
+      axes:
+        T: TIME
+        X: LONGITUDE
+        Y: LATITUDE
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        datum_z_m: 0.0
+        origin: fixed
+        positive: down
+        units: m
+      doi: 10.17882/113246
+      duplicate_standard_names: {}
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.382
+      geospatial_lat_min: 64.382
+      geospatial_lon_max: -21.524833333333333
+      geospatial_lon_min: -21.524833333333333
+      geospatial_vertical_max: 22.400000023836057
+      geospatial_vertical_min: 22.400000023836057
+      lon_convention: -180-180
+      standard_names:
+        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
+        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
+        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
+        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
+        CMAGZZ_A: ADCP_correlation_magnitude_average raw
+        LERRAP01: error_velocity raw
+        LERRAP01_QC: error_velocity QC
+        PCGDAP01: Percent_good_beam_1 raw
+        PCGDAP02: Percent_good_beam_2 raw
+        PCGDAP03: Percent_good_beam_3 raw
+        PCGDAP04: Percent_good_beam_4 raw
+        POSITION_QC_flag: aggregate_quality_flag
+        PTCH01: platform_pitch
+        ROLL01: platform_roll
+        TEMP_QC: sea_water_temperature
+        TIME_QC_flag: aggregate_quality_flat
+        TNIHCE01: ADCP_echo_intensity_beam_1 raw
+        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
+        TNIHCE02: ADCP_echo_intensity_beam_2 raw
+        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
+        TNIHCE03: ADCP_echo_intensity_beam_3 raw
+        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
+        TNIHCE04: ADCP_echo_intensity_beam_4 raw
+        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
+        TNIHCEA: ADCP_echo_intensity_average raw
+        TNIHCEA_QC: ADCP_echo_intensity_average QC
+      time_coverage_end: '2025-11-05'
+      time_coverage_start: '2025-04-28'
+      time_resolution: PT5M
+      time_resolution_s: 300.0
+      variables:
+      - sea_water_temperature
+    output_instance: xarray:Dataset
+    reader: intake.readers.readers:XArrayDatasetReader
+    user_parameters: {}
+  adcp_mooring_HVNA1_ADCP_26m_20240404_20240814:
+    kwargs:
+      out_instances:
+      - xarray:Dataset
+      - xarray:Dataset
+      - xarray:Dataset
+      steps:
+      - - '{data(71efa3cb8af726de)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - DEPH: depth
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - depth
+          method_name: set_coords
+    metadata:
+      axes:
+        T: TIME
+        X: LONGITUDE
+        Y: LATITUDE
+        Z: depth
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        datum_z_m: 0.0
+        inferred:
+          positive: down
+          reason: vertical coordinate 'depth'
+          units: m
+        origin: fixed
+        positive: down
+        units: m
+      doi: 10.17882/113246
+      duplicate_standard_names: {}
+      featureType: timeSeriesProfile
+      featureType_source: declared
+      geospatial_lat_max: 64.37033333333333
+      geospatial_lat_min: 64.37033333333333
+      geospatial_lon_max: -21.714333333333332
+      geospatial_lon_min: -21.714333333333332
+      geospatial_vertical_max: 20.1
+      geospatial_vertical_min: -7.899999999999999
+      lon_convention: -180-180
+      standard_names:
+        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
+        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
+        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
+        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
+        CMAGZZ_A: ADCP_correlation_magnitude_average raw
+        LERRAP01: error_velocity raw
+        LERRAP01_QC: error_velocity QC
+        NSCT_QC: northward_sea_water_velocity
+        PCGDAP01: Percent_good_beam_1 raw
+        PCGDAP02: Percent_good_beam_2 raw
+        PCGDAP03: Percent_good_beam_3 raw
+        PCGDAP04: Percent_good_beam_4 raw
+        POSITION_QC_flag: aggregate_quality_flag
+        PTCH01: platform_pitch
+        ROLL01: platform_roll
+        TIME_QC_flag: aggregate_quality_flat
+        TNIHCE01: ADCP_echo_intensity_beam_1 raw
+        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
+        TNIHCE02: ADCP_echo_intensity_beam_2 raw
+        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
+        TNIHCE03: ADCP_echo_intensity_beam_3 raw
+        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
+        TNIHCE04: ADCP_echo_intensity_beam_4 raw
+        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
+        TNIHCEA: ADCP_echo_intensity_average raw
+        TNIHCEA_QC: ADCP_echo_intensity_average QC
+        VCSP_QC: upward_sea_water_velocity
+        WECT_QC: eastward_sea_water_velocity
+      time_coverage_end: '2024-08-14'
+      time_coverage_start: '2024-04-04'
+      time_resolution: PT10M
+      time_resolution_s: 600.0
+      variables:
+      - eastward_sea_water_velocity
+      - northward_sea_water_velocity
+      - upward_sea_water_velocity
+      vertical_levels: 8
+      vertical_resolution_max: 4.0
+      vertical_resolution_min: 4.0
+    output_instance: xarray:Dataset
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  adcp_mooring_HVNA1_ADCP_26m_20240404_20240814_temperature:
+    kwargs:
+      args:
+      - '{data(2846c6ff5cefdce5)}'
+      chunks: {}
+      decode_times: false
+      drop_variables:
+      - WECT
+      - WECT_flag
+      - NSCT
+      - NSCT_flag
+      - VCSP
+      - VCSP_flag
+      - TEMP
+      - TEMP_flag
+      - PRES
+      - PRES_QC
+      - PRES_flag
+      - DEPH_QC_flag
+      - WECT_QC
+      - NSCT_QC
+      - VCSP_QC
+      - DEPH
+      engine: h5netcdf
+    metadata:
+      axes:
+        T: TIME
+        X: LONGITUDE
+        Y: LATITUDE
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        datum_z_m: 0.0
+        origin: fixed
+        positive: down
+        units: m
+      doi: 10.17882/113246
+      duplicate_standard_names: {}
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.37033333333333
+      geospatial_lat_min: 64.37033333333333
+      geospatial_lon_max: -21.714333333333332
+      geospatial_lon_min: -21.714333333333332
+      geospatial_vertical_max: 26.210000133516626
+      geospatial_vertical_min: 26.210000133516626
+      lon_convention: -180-180
+      standard_names:
+        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
+        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
+        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
+        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
+        CMAGZZ_A: ADCP_correlation_magnitude_average raw
+        LERRAP01: error_velocity raw
+        LERRAP01_QC: error_velocity QC
+        PCGDAP01: Percent_good_beam_1 raw
+        PCGDAP02: Percent_good_beam_2 raw
+        PCGDAP03: Percent_good_beam_3 raw
+        PCGDAP04: Percent_good_beam_4 raw
+        POSITION_QC_flag: aggregate_quality_flag
+        PTCH01: platform_pitch
+        ROLL01: platform_roll
+        TEMP_QC: sea_water_temperature
+        TIME_QC_flag: aggregate_quality_flat
+        TNIHCE01: ADCP_echo_intensity_beam_1 raw
+        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
+        TNIHCE02: ADCP_echo_intensity_beam_2 raw
+        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
+        TNIHCE03: ADCP_echo_intensity_beam_3 raw
+        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
+        TNIHCE04: ADCP_echo_intensity_beam_4 raw
+        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
+        TNIHCEA: ADCP_echo_intensity_average raw
+        TNIHCEA_QC: ADCP_echo_intensity_average QC
+      time_coverage_end: '2024-08-14'
+      time_coverage_start: '2024-04-04'
+      time_resolution: PT10M
+      time_resolution_s: 600.0
+      variables:
+      - sea_water_temperature
+    output_instance: xarray:Dataset
+    reader: intake.readers.readers:XArrayDatasetReader
+    user_parameters: {}
+  adcp_mooring_HVNA2_ADCP_26m_20240821_20250217:
+    kwargs:
+      out_instances:
+      - xarray:Dataset
+      - xarray:Dataset
+      - xarray:Dataset
+      steps:
+      - - '{data(6837b5dae25522c3)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - DEPH: depth
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - depth
+          method_name: set_coords
+    metadata:
+      axes:
+        T: TIME
+        X: LONGITUDE
+        Y: LATITUDE
+        Z: depth
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        datum_z_m: 0.0
+        inferred:
+          positive: down
+          reason: vertical coordinate 'depth'
+          units: m
+        origin: fixed
+        positive: down
+        units: m
+      doi: 10.17882/113246
+      duplicate_standard_names: {}
+      featureType: timeSeriesProfile
+      featureType_source: declared
+      geospatial_lat_max: 64.37033333333333
+      geospatial_lat_min: 64.37033333333333
+      geospatial_lon_max: -21.714333333333332
+      geospatial_lon_min: -21.714333333333332
+      geospatial_vertical_max: 19.799999999999997
+      geospatial_vertical_min: -8.200000000000003
+      lon_convention: -180-180
+      standard_names:
+        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
+        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
+        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
+        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
+        CMAGZZ_A: ADCP_correlation_magnitude_average raw
+        LERRAP01: error_velocity raw
+        LERRAP01_QC: error_velocity QC
+        NSCT_QC: northward_sea_water_velocity
+        PCGDAP01: Percent_good_beam_1 raw
+        PCGDAP02: Percent_good_beam_2 raw
+        PCGDAP03: Percent_good_beam_3 raw
+        PCGDAP04: Percent_good_beam_4 raw
+        POSITION_QC_flag: aggregate_quality_flag
+        PTCH01: platform_pitch
+        ROLL01: platform_roll
+        TIME_QC_flag: aggregate_quality_flat
+        TNIHCE01: ADCP_echo_intensity_beam_1 raw
+        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
+        TNIHCE02: ADCP_echo_intensity_beam_2 raw
+        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
+        TNIHCE03: ADCP_echo_intensity_beam_3 raw
+        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
+        TNIHCE04: ADCP_echo_intensity_beam_4 raw
+        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
+        TNIHCEA: ADCP_echo_intensity_average raw
+        TNIHCEA_QC: ADCP_echo_intensity_average QC
+        VCSP_QC: upward_sea_water_velocity
+        WECT_QC: eastward_sea_water_velocity
+      time_coverage_end: '2025-02-17'
+      time_coverage_start: '2024-08-21'
+      time_resolution: PT3M
+      time_resolution_s: 160.0
+      variables:
+      - eastward_sea_water_velocity
+      - northward_sea_water_velocity
+      - upward_sea_water_velocity
+      vertical_levels: 8
+      vertical_resolution_max: 4.0
+      vertical_resolution_min: 4.0
+    output_instance: xarray:Dataset
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  adcp_mooring_HVNA2_ADCP_26m_20240821_20250217_temperature:
+    kwargs:
+      args:
+      - '{data(0a3e0433c89ffaa0)}'
+      chunks: {}
+      decode_times: false
+      drop_variables:
+      - WECT
+      - WECT_flag
+      - NSCT
+      - NSCT_flag
+      - VCSP
+      - VCSP_flag
+      - TEMP
+      - TEMP_flag
+      - PRES
+      - PRES_QC
+      - PRES_flag
+      - DEPH_QC_flag
+      - WECT_QC
+      - NSCT_QC
+      - VCSP_QC
+      - DEPH
+      engine: h5netcdf
+    metadata:
+      axes:
+        T: TIME
+        X: LONGITUDE
+        Y: LATITUDE
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        datum_z_m: 0.0
+        origin: fixed
+        positive: down
+        units: m
+      doi: 10.17882/113246
+      duplicate_standard_names: {}
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.37033333333333
+      geospatial_lat_min: 64.37033333333333
+      geospatial_lon_max: -21.714333333333332
+      geospatial_lon_min: -21.714333333333332
+      geospatial_vertical_max: 25.95999984741165
+      geospatial_vertical_min: 25.95999984741165
+      lon_convention: -180-180
+      standard_names:
+        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
+        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
+        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
+        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
+        CMAGZZ_A: ADCP_correlation_magnitude_average raw
+        LERRAP01: error_velocity raw
+        LERRAP01_QC: error_velocity QC
+        PCGDAP01: Percent_good_beam_1 raw
+        PCGDAP02: Percent_good_beam_2 raw
+        PCGDAP03: Percent_good_beam_3 raw
+        PCGDAP04: Percent_good_beam_4 raw
+        POSITION_QC_flag: aggregate_quality_flag
+        PTCH01: platform_pitch
+        ROLL01: platform_roll
+        TEMP_QC: sea_water_temperature
+        TIME_QC_flag: aggregate_quality_flat
+        TNIHCE01: ADCP_echo_intensity_beam_1 raw
+        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
+        TNIHCE02: ADCP_echo_intensity_beam_2 raw
+        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
+        TNIHCE03: ADCP_echo_intensity_beam_3 raw
+        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
+        TNIHCE04: ADCP_echo_intensity_beam_4 raw
+        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
+        TNIHCEA: ADCP_echo_intensity_average raw
+        TNIHCEA_QC: ADCP_echo_intensity_average QC
+      time_coverage_end: '2025-02-17'
+      time_coverage_start: '2024-08-21'
+      time_resolution: PT3M
+      time_resolution_s: 160.0
+      variables:
+      - sea_water_temperature
+    output_instance: xarray:Dataset
+    reader: intake.readers.readers:XArrayDatasetReader
+    user_parameters: {}
+  adcp_mooring_HVNA3_ADCP_26m_20250217_20250428:
+    kwargs:
+      out_instances:
+      - xarray:Dataset
+      - xarray:Dataset
+      - xarray:Dataset
+      steps:
+      - - '{data(98766dff0fb84ab8)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - DEPH: depth
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - depth
+          method_name: set_coords
+    metadata:
+      axes:
+        T: TIME
+        X: LONGITUDE
+        Y: LATITUDE
+        Z: depth
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        datum_z_m: 0.0
+        inferred:
+          positive: down
+          reason: vertical coordinate 'depth'
+          units: m
+        origin: fixed
+        positive: down
+        units: m
+      doi: 10.17882/113246
+      duplicate_standard_names: {}
+      featureType: timeSeriesProfile
+      featureType_source: declared
+      geospatial_lat_max: 64.37033333333333
+      geospatial_lat_min: 64.37033333333333
+      geospatial_lon_max: -21.714333333333332
+      geospatial_lon_min: -21.714333333333332
+      geospatial_vertical_max: 20.3
+      geospatial_vertical_min: -7.699999999999999
+      lon_convention: -180-180
+      standard_names:
+        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
+        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
+        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
+        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
+        CMAGZZ_A: ADCP_correlation_magnitude_average raw
+        LERRAP01: error_velocity raw
+        LERRAP01_QC: error_velocity QC
+        NSCT_QC: northward_sea_water_velocity
+        PCGDAP01: Percent_good_beam_1 raw
+        PCGDAP02: Percent_good_beam_2 raw
+        PCGDAP03: Percent_good_beam_3 raw
+        PCGDAP04: Percent_good_beam_4 raw
+        POSITION_QC_flag: aggregate_quality_flag
+        PTCH01: platform_pitch
+        ROLL01: platform_roll
+        TIME_QC_flag: aggregate_quality_flat
+        TNIHCE01: ADCP_echo_intensity_beam_1 raw
+        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
+        TNIHCE02: ADCP_echo_intensity_beam_2 raw
+        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
+        TNIHCE03: ADCP_echo_intensity_beam_3 raw
+        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
+        TNIHCE04: ADCP_echo_intensity_beam_4 raw
+        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
+        TNIHCEA: ADCP_echo_intensity_average raw
+        TNIHCEA_QC: ADCP_echo_intensity_average QC
+        VCSP_QC: upward_sea_water_velocity
+        WECT_QC: eastward_sea_water_velocity
+      time_coverage_end: '2025-04-28'
+      time_coverage_start: '2025-02-17'
+      time_resolution: PT3M
+      time_resolution_s: 160.0
+      variables:
+      - eastward_sea_water_velocity
+      - northward_sea_water_velocity
+      - upward_sea_water_velocity
+      vertical_levels: 8
+      vertical_resolution_max: 4.0
+      vertical_resolution_min: 4.0
+    output_instance: xarray:Dataset
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  adcp_mooring_HVNA3_ADCP_26m_20250217_20250428_temperature:
+    kwargs:
+      args:
+      - '{data(61135f37195c2700)}'
+      chunks: {}
+      decode_times: false
+      drop_variables:
+      - WECT
+      - WECT_flag
+      - NSCT
+      - NSCT_flag
+      - VCSP
+      - VCSP_flag
+      - TEMP
+      - TEMP_flag
+      - PRES
+      - PRES_QC
+      - PRES_flag
+      - DEPH_QC_flag
+      - WECT_QC
+      - NSCT_QC
+      - VCSP_QC
+      - DEPH
+      engine: h5netcdf
+    metadata:
+      axes:
+        T: TIME
+        X: LONGITUDE
+        Y: LATITUDE
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        datum_z_m: 0.0
+        origin: fixed
+        positive: down
+        units: m
+      doi: 10.17882/113246
+      duplicate_standard_names: {}
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.37033333333333
+      geospatial_lat_min: 64.37033333333333
+      geospatial_lon_max: -21.714333333333332
+      geospatial_lon_min: -21.714333333333332
+      geospatial_vertical_max: 26.41000013350999
+      geospatial_vertical_min: 26.41000013350999
+      lon_convention: -180-180
+      standard_names:
+        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
+        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
+        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
+        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
+        CMAGZZ_A: ADCP_correlation_magnitude_average raw
+        LERRAP01: error_velocity raw
+        LERRAP01_QC: error_velocity QC
+        PCGDAP01: Percent_good_beam_1 raw
+        PCGDAP02: Percent_good_beam_2 raw
+        PCGDAP03: Percent_good_beam_3 raw
+        PCGDAP04: Percent_good_beam_4 raw
+        POSITION_QC_flag: aggregate_quality_flag
+        PTCH01: platform_pitch
+        ROLL01: platform_roll
+        TEMP_QC: sea_water_temperature
+        TIME_QC_flag: aggregate_quality_flat
+        TNIHCE01: ADCP_echo_intensity_beam_1 raw
+        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
+        TNIHCE02: ADCP_echo_intensity_beam_2 raw
+        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
+        TNIHCE03: ADCP_echo_intensity_beam_3 raw
+        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
+        TNIHCE04: ADCP_echo_intensity_beam_4 raw
+        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
+        TNIHCEA: ADCP_echo_intensity_average raw
+        TNIHCEA_QC: ADCP_echo_intensity_average QC
+      time_coverage_end: '2025-04-28'
+      time_coverage_start: '2025-02-17'
+      time_resolution: PT3M
+      time_resolution_s: 160.0
+      variables:
+      - sea_water_temperature
+    output_instance: xarray:Dataset
+    reader: intake.readers.readers:XArrayDatasetReader
+    user_parameters: {}
+  adcp_mooring_HVNV1_ADCP_33m_20240404_20240814:
+    kwargs:
+      out_instances:
+      - xarray:Dataset
+      - xarray:Dataset
+      - xarray:Dataset
+      steps:
+      - - '{data(835b22a78ea407ba)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - DEPH: depth
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - depth
+          method_name: set_coords
+    metadata:
+      axes:
+        T: TIME
+        X: LONGITUDE
+        Y: LATITUDE
+        Z: depth
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        datum_z_m: 0.0
+        inferred:
+          positive: down
+          reason: vertical coordinate 'depth'
+          units: m
+        origin: fixed
+        positive: down
+        units: m
+      doi: 10.17882/113246
+      duplicate_standard_names: {}
+      featureType: timeSeriesProfile
+      featureType_source: declared
+      geospatial_lat_max: 64.30816666666666
+      geospatial_lat_min: 64.30816666666666
+      geospatial_lon_max: -21.890833333333333
+      geospatial_lon_min: -21.890833333333333
+      geospatial_vertical_max: 26.968500095367432
+      geospatial_vertical_min: -9.031499904632568
+      lon_convention: -180-180
+      standard_names:
+        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
+        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
+        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
+        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
+        CMAGZZ_A: ADCP_correlation_magnitude_average raw
+        LERRAP01: error_velocity raw
+        LERRAP01_QC: error_velocity QC
+        NSCT_QC: northward_sea_water_velocity
+        PCGDAP01: Percent_good_beam_1 raw
+        PCGDAP02: Percent_good_beam_2 raw
+        PCGDAP03: Percent_good_beam_3 raw
+        PCGDAP04: Percent_good_beam_4 raw
+        POSITION_QC_flag: aggregate_quality_flag
+        PTCH01: platform_pitch
+        ROLL01: platform_roll
+        TIME_QC_flag: aggregate_quality_flat
+        TNIHCE01: ADCP_echo_intensity_beam_1 raw
+        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
+        TNIHCE02: ADCP_echo_intensity_beam_2 raw
+        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
+        TNIHCE03: ADCP_echo_intensity_beam_3 raw
+        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
+        TNIHCE04: ADCP_echo_intensity_beam_4 raw
+        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
+        TNIHCEA: ADCP_echo_intensity_average raw
+        TNIHCEA_QC: ADCP_echo_intensity_average QC
+        VCSP_QC: upward_sea_water_velocity
+        WECT_QC: eastward_sea_water_velocity
+      time_coverage_end: '2024-08-14'
+      time_coverage_start: '2024-04-04'
+      time_resolution: PT10M
+      time_resolution_s: 600.0
+      variables:
+      - eastward_sea_water_velocity
+      - northward_sea_water_velocity
+      - upward_sea_water_velocity
+      vertical_levels: 10
+      vertical_resolution_max: 4.0
+      vertical_resolution_min: 4.0
+    output_instance: xarray:Dataset
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  adcp_mooring_HVNV1_ADCP_33m_20240404_20240814_temperature:
+    kwargs:
+      args:
+      - '{data(e758916783f2ad1d)}'
+      chunks: {}
+      decode_times: false
+      drop_variables:
+      - WECT
+      - WECT_flag
+      - NSCT
+      - NSCT_flag
+      - VCSP
+      - VCSP_flag
+      - TEMP
+      - TEMP_flag
+      - PRES
+      - PRES_QC
+      - PRES_flag
+      - DEPH_QC_flag
+      - WECT_QC
+      - NSCT_QC
+      - VCSP_QC
+      - DEPH
+      engine: h5netcdf
+    metadata:
+      axes:
+        T: TIME
+        X: LONGITUDE
+        Y: LATITUDE
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        datum_z_m: 0.0
+        origin: fixed
+        positive: down
+        units: m
+      doi: 10.17882/113246
+      duplicate_standard_names: {}
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.30816666666666
+      geospatial_lat_min: 64.30816666666666
+      geospatial_lon_max: -21.890833333333333
+      geospatial_lon_min: -21.890833333333333
+      geospatial_vertical_max: 33.05595740429113
+      geospatial_vertical_min: 33.05595740429113
+      lon_convention: -180-180
+      standard_names:
+        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
+        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
+        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
+        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
+        CMAGZZ_A: ADCP_correlation_magnitude_average raw
+        LERRAP01: error_velocity raw
+        LERRAP01_QC: error_velocity QC
+        PCGDAP01: Percent_good_beam_1 raw
+        PCGDAP02: Percent_good_beam_2 raw
+        PCGDAP03: Percent_good_beam_3 raw
+        PCGDAP04: Percent_good_beam_4 raw
+        POSITION_QC_flag: aggregate_quality_flag
+        PTCH01: platform_pitch
+        ROLL01: platform_roll
+        TEMP_QC: sea_water_temperature
+        TIME_QC_flag: aggregate_quality_flat
+        TNIHCE01: ADCP_echo_intensity_beam_1 raw
+        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
+        TNIHCE02: ADCP_echo_intensity_beam_2 raw
+        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
+        TNIHCE03: ADCP_echo_intensity_beam_3 raw
+        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
+        TNIHCE04: ADCP_echo_intensity_beam_4 raw
+        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
+        TNIHCEA: ADCP_echo_intensity_average raw
+        TNIHCEA_QC: ADCP_echo_intensity_average QC
+      time_coverage_end: '2024-08-14'
+      time_coverage_start: '2024-04-04'
+      time_resolution: PT10M
+      time_resolution_s: 600.0
+      variables:
+      - sea_water_temperature
+    output_instance: xarray:Dataset
+    reader: intake.readers.readers:XArrayDatasetReader
+    user_parameters: {}
+  adcp_mooring_HVNV2_ADCP_33m_20240815_20250116:
+    kwargs:
+      out_instances:
+      - xarray:Dataset
+      - xarray:Dataset
+      - xarray:Dataset
+      steps:
+      - - '{data(a2d6b234d687a175)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - DEPH: depth
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - depth
+          method_name: set_coords
+    metadata:
+      axes:
+        T: TIME
+        X: LONGITUDE
+        Y: LATITUDE
+        Z: depth
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        datum_z_m: 0.0
+        inferred:
+          positive: down
+          reason: vertical coordinate 'depth'
+          units: m
+        origin: fixed
+        positive: down
+        units: m
+      doi: 10.17882/113246
+      duplicate_standard_names: {}
+      featureType: timeSeriesProfile
+      featureType_source: declared
+      geospatial_lat_max: 64.30816666666666
+      geospatial_lat_min: 64.30816666666666
+      geospatial_lon_max: -21.890666666666668
+      geospatial_lon_min: -21.890666666666668
+      geospatial_vertical_max: 27.35800015258789
+      geospatial_vertical_min: -8.641999847412109
+      lon_convention: -180-180
+      standard_names:
+        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
+        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
+        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
+        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
+        CMAGZZ_A: ADCP_correlation_magnitude_average raw
+        LERRAP01: error_velocity raw
+        LERRAP01_QC: error_velocity QC
+        NSCT_QC: northward_sea_water_velocity
+        PCGDAP01: Percent_good_beam_1 raw
+        PCGDAP02: Percent_good_beam_2 raw
+        PCGDAP03: Percent_good_beam_3 raw
+        PCGDAP04: Percent_good_beam_4 raw
+        POSITION_QC_flag: aggregate_quality_flag
+        PTCH01: platform_pitch
+        ROLL01: platform_roll
+        TIME_QC_flag: aggregate_quality_flat
+        TNIHCE01: ADCP_echo_intensity_beam_1 raw
+        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
+        TNIHCE02: ADCP_echo_intensity_beam_2 raw
+        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
+        TNIHCE03: ADCP_echo_intensity_beam_3 raw
+        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
+        TNIHCE04: ADCP_echo_intensity_beam_4 raw
+        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
+        TNIHCEA: ADCP_echo_intensity_average raw
+        TNIHCEA_QC: ADCP_echo_intensity_average QC
+        VCSP_QC: upward_sea_water_velocity
+        WECT_QC: eastward_sea_water_velocity
+      time_coverage_end: '2025-01-16'
+      time_coverage_start: '2024-08-15'
+      time_resolution: PT3M
+      time_resolution_s: 160.0
+      variables:
+      - eastward_sea_water_velocity
+      - northward_sea_water_velocity
+      - upward_sea_water_velocity
+      vertical_levels: 10
+      vertical_resolution_max: 4.0
+      vertical_resolution_min: 4.0
+    output_instance: xarray:Dataset
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  adcp_mooring_HVNV2_ADCP_33m_20240815_20250116_temperature:
+    kwargs:
+      args:
+      - '{data(aa59fc4c5ee1cee0)}'
+      chunks: {}
+      decode_times: false
+      drop_variables:
+      - WECT
+      - WECT_flag
+      - NSCT
+      - NSCT_flag
+      - VCSP
+      - VCSP_flag
+      - TEMP
+      - TEMP_flag
+      - PRES
+      - PRES_QC
+      - PRES_flag
+      - DEPH_QC_flag
+      - WECT_QC
+      - NSCT_QC
+      - VCSP_QC
+      - DEPH
+      engine: h5netcdf
+    metadata:
+      axes:
+        T: TIME
+        X: LONGITUDE
+        Y: LATITUDE
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        datum_z_m: 0.0
+        origin: fixed
+        positive: down
+        units: m
+      doi: 10.17882/113246
+      duplicate_standard_names: {}
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.30816666666666
+      geospatial_lat_min: 64.30816666666666
+      geospatial_lon_max: -21.890666666666668
+      geospatial_lon_min: -21.890666666666668
+      geospatial_vertical_max: 33.51713812864938
+      geospatial_vertical_min: 33.51713812864938
+      lon_convention: -180-180
+      standard_names:
+        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
+        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
+        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
+        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
+        CMAGZZ_A: ADCP_correlation_magnitude_average raw
+        LERRAP01: error_velocity raw
+        LERRAP01_QC: error_velocity QC
+        PCGDAP01: Percent_good_beam_1 raw
+        PCGDAP02: Percent_good_beam_2 raw
+        PCGDAP03: Percent_good_beam_3 raw
+        PCGDAP04: Percent_good_beam_4 raw
+        POSITION_QC_flag: aggregate_quality_flag
+        PTCH01: platform_pitch
+        ROLL01: platform_roll
+        TEMP_QC: sea_water_temperature
+        TIME_QC_flag: aggregate_quality_flat
+        TNIHCE01: ADCP_echo_intensity_beam_1 raw
+        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
+        TNIHCE02: ADCP_echo_intensity_beam_2 raw
+        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
+        TNIHCE03: ADCP_echo_intensity_beam_3 raw
+        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
+        TNIHCE04: ADCP_echo_intensity_beam_4 raw
+        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
+        TNIHCEA: ADCP_echo_intensity_average raw
+        TNIHCEA_QC: ADCP_echo_intensity_average QC
+      time_coverage_end: '2025-01-16'
+      time_coverage_start: '2024-08-15'
+      time_resolution: PT3M
+      time_resolution_s: 160.0
+      variables:
+      - sea_water_temperature
+    output_instance: xarray:Dataset
+    reader: intake.readers.readers:XArrayDatasetReader
+    user_parameters: {}
+  adcp_mooring_HVNV3_ADCP_33m_20250217_20250428:
+    kwargs:
+      out_instances:
+      - xarray:Dataset
+      - xarray:Dataset
+      - xarray:Dataset
+      steps:
+      - - '{data(6a7d489878a9afb9)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - DEPH: depth
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - depth
+          method_name: set_coords
+    metadata:
+      axes:
+        T: TIME
+        X: LONGITUDE
+        Y: LATITUDE
+        Z: depth
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        datum_z_m: 0.0
+        inferred:
+          positive: down
+          reason: vertical coordinate 'depth'
+          units: m
+        origin: fixed
+        positive: down
+        units: m
+      doi: 10.17882/113246
+      duplicate_standard_names: {}
+      featureType: timeSeriesProfile
+      featureType_source: declared
+      geospatial_lat_max: 64.308
+      geospatial_lat_min: 64.308
+      geospatial_lon_max: -21.8905
+      geospatial_lon_min: -21.8905
+      geospatial_vertical_max: 26.625000114440915
+      geospatial_vertical_min: -9.374999885559085
+      lon_convention: -180-180
+      standard_names:
+        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
+        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
+        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
+        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
+        CMAGZZ_A: ADCP_correlation_magnitude_average raw
+        LERRAP01: error_velocity raw
+        LERRAP01_QC: error_velocity QC
+        NSCT_QC: northward_sea_water_velocity
+        PCGDAP01: Percent_good_beam_1 raw
+        PCGDAP02: Percent_good_beam_2 raw
+        PCGDAP03: Percent_good_beam_3 raw
+        PCGDAP04: Percent_good_beam_4 raw
+        POSITION_QC_flag: aggregate_quality_flag
+        PTCH01: platform_pitch
+        ROLL01: platform_roll
+        TIME_QC_flag: aggregate_quality_flat
+        TNIHCE01: ADCP_echo_intensity_beam_1 raw
+        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
+        TNIHCE02: ADCP_echo_intensity_beam_2 raw
+        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
+        TNIHCE03: ADCP_echo_intensity_beam_3 raw
+        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
+        TNIHCE04: ADCP_echo_intensity_beam_4 raw
+        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
+        TNIHCEA: ADCP_echo_intensity_average raw
+        TNIHCEA_QC: ADCP_echo_intensity_average QC
+        VCSP_QC: upward_sea_water_velocity
+        WECT_QC: eastward_sea_water_velocity
+      time_coverage_end: '2025-04-28'
+      time_coverage_start: '2025-02-17'
+      time_resolution: PT3M
+      time_resolution_s: 160.0
+      variables:
+      - eastward_sea_water_velocity
+      - northward_sea_water_velocity
+      - upward_sea_water_velocity
+      vertical_levels: 10
+      vertical_resolution_max: 4.0
+      vertical_resolution_min: 4.0
+    output_instance: xarray:Dataset
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  adcp_mooring_HVNV3_ADCP_33m_20250217_20250428_temperature:
+    kwargs:
+      args:
+      - '{data(32ebe626dc1d0014)}'
+      chunks: {}
+      decode_times: false
+      drop_variables:
+      - WECT
+      - WECT_flag
+      - NSCT
+      - NSCT_flag
+      - VCSP
+      - VCSP_flag
+      - TEMP
+      - TEMP_flag
+      - PRES
+      - PRES_QC
+      - PRES_flag
+      - DEPH_QC_flag
+      - WECT_QC
+      - NSCT_QC
+      - VCSP_QC
+      - DEPH
+      engine: h5netcdf
+    metadata:
+      axes:
+        T: TIME
+        X: LONGITUDE
+        Y: LATITUDE
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        datum_z_m: 0.0
+        origin: fixed
+        positive: down
+        units: m
+      doi: 10.17882/113246
+      duplicate_standard_names: {}
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.308
+      geospatial_lat_min: 64.308
+      geospatial_lon_max: -21.8905
+      geospatial_lon_min: -21.8905
+      geospatial_vertical_max: 32.835165390303196
+      geospatial_vertical_min: 32.835165390303196
+      lon_convention: -180-180
+      standard_names:
+        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
+        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
+        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
+        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
+        CMAGZZ_A: ADCP_correlation_magnitude_average raw
+        LERRAP01: error_velocity raw
+        LERRAP01_QC: error_velocity QC
+        PCGDAP01: Percent_good_beam_1 raw
+        PCGDAP02: Percent_good_beam_2 raw
+        PCGDAP03: Percent_good_beam_3 raw
+        PCGDAP04: Percent_good_beam_4 raw
+        POSITION_QC_flag: aggregate_quality_flag
+        PTCH01: platform_pitch
+        ROLL01: platform_roll
+        TEMP_QC: sea_water_temperature
+        TIME_QC_flag: aggregate_quality_flat
+        TNIHCE01: ADCP_echo_intensity_beam_1 raw
+        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
+        TNIHCE02: ADCP_echo_intensity_beam_2 raw
+        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
+        TNIHCE03: ADCP_echo_intensity_beam_3 raw
+        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
+        TNIHCE04: ADCP_echo_intensity_beam_4 raw
+        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
+        TNIHCEA: ADCP_echo_intensity_average raw
+        TNIHCEA_QC: ADCP_echo_intensity_average QC
+      time_coverage_end: '2025-04-28'
+      time_coverage_start: '2025-02-17'
+      time_resolution: PT3M
+      time_resolution_s: 160.0
+      variables:
+      - sea_water_temperature
+    output_instance: xarray:Dataset
+    reader: intake.readers.readers:XArrayDatasetReader
+    user_parameters: {}
+  adcp_mooring_HVSA1_ADCP_29m_20240404_20240814:
+    kwargs:
+      out_instances:
+      - xarray:Dataset
+      - xarray:Dataset
+      - xarray:Dataset
+      steps:
+      - - '{data(15017db7c70acc6d)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - DEPH: depth
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - depth
+          method_name: set_coords
+    metadata:
+      axes:
+        T: TIME
+        X: LONGITUDE
+        Y: LATITUDE
+        Z: depth
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        datum_z_m: 0.0
+        inferred:
+          positive: down
+          reason: vertical coordinate 'depth'
+          units: m
+        origin: fixed
+        positive: down
+        units: m
+      doi: 10.17882/113246
+      duplicate_standard_names: {}
+      featureType: timeSeriesProfile
+      featureType_source: declared
+      geospatial_lat_max: 64.361
+      geospatial_lat_min: 64.361
+      geospatial_lon_max: -21.685333333333332
+      geospatial_lon_min: -21.685333333333332
+      geospatial_vertical_max: 23.482999866485596
+      geospatial_vertical_min: -8.517000133514404
+      lon_convention: -180-180
+      standard_names:
+        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
+        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
+        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
+        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
+        CMAGZZ_A: ADCP_correlation_magnitude_average raw
+        LERRAP01: error_velocity raw
+        LERRAP01_QC: error_velocity QC
+        NSCT_QC: northward_sea_water_velocity
+        PCGDAP01: Percent_good_beam_1 raw
+        PCGDAP02: Percent_good_beam_2 raw
+        PCGDAP03: Percent_good_beam_3 raw
+        PCGDAP04: Percent_good_beam_4 raw
+        POSITION_QC_flag: aggregate_quality_flag
+        PTCH01: platform_pitch
+        ROLL01: platform_roll
+        TIME_QC_flag: aggregate_quality_flat
+        TNIHCE01: ADCP_echo_intensity_beam_1 raw
+        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
+        TNIHCE02: ADCP_echo_intensity_beam_2 raw
+        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
+        TNIHCE03: ADCP_echo_intensity_beam_3 raw
+        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
+        TNIHCE04: ADCP_echo_intensity_beam_4 raw
+        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
+        TNIHCEA: ADCP_echo_intensity_average raw
+        TNIHCEA_QC: ADCP_echo_intensity_average QC
+        VCSP_QC: upward_sea_water_velocity
+        WECT_QC: eastward_sea_water_velocity
+      time_coverage_end: '2024-08-14'
+      time_coverage_start: '2024-04-04'
+      time_resolution: PT10M
+      time_resolution_s: 600.0
+      variables:
+      - eastward_sea_water_velocity
+      - northward_sea_water_velocity
+      - upward_sea_water_velocity
+      vertical_levels: 9
+      vertical_resolution_max: 4.0
+      vertical_resolution_min: 4.0
+    output_instance: xarray:Dataset
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  adcp_mooring_HVSA1_ADCP_29m_20240404_20240814_temperature:
+    kwargs:
+      args:
+      - '{data(1a6be721e8062715)}'
+      chunks: {}
+      decode_times: false
+      drop_variables:
+      - WECT
+      - WECT_flag
+      - NSCT
+      - NSCT_flag
+      - VCSP
+      - VCSP_flag
+      - TEMP
+      - TEMP_flag
+      - PRES
+      - PRES_QC
+      - PRES_flag
+      - DEPH_QC_flag
+      - WECT_QC
+      - NSCT_QC
+      - VCSP_QC
+      - DEPH
+      engine: h5netcdf
+    metadata:
+      axes:
+        T: TIME
+        X: LONGITUDE
+        Y: LATITUDE
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        datum_z_m: 0.0
+        origin: fixed
+        positive: down
+        units: m
+      doi: 10.17882/113246
+      duplicate_standard_names: {}
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.361
+      geospatial_lat_min: 64.361
+      geospatial_lon_max: -21.685333333333332
+      geospatial_lon_min: -21.685333333333332
+      geospatial_vertical_max: 29.579647463863342
+      geospatial_vertical_min: 29.579647463863342
+      lon_convention: -180-180
+      standard_names:
+        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
+        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
+        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
+        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
+        CMAGZZ_A: ADCP_correlation_magnitude_average raw
+        LERRAP01: error_velocity raw
+        LERRAP01_QC: error_velocity QC
+        PCGDAP01: Percent_good_beam_1 raw
+        PCGDAP02: Percent_good_beam_2 raw
+        PCGDAP03: Percent_good_beam_3 raw
+        PCGDAP04: Percent_good_beam_4 raw
+        POSITION_QC_flag: aggregate_quality_flag
+        PTCH01: platform_pitch
+        ROLL01: platform_roll
+        TEMP_QC: sea_water_temperature
+        TIME_QC_flag: aggregate_quality_flat
+        TNIHCE01: ADCP_echo_intensity_beam_1 raw
+        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
+        TNIHCE02: ADCP_echo_intensity_beam_2 raw
+        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
+        TNIHCE03: ADCP_echo_intensity_beam_3 raw
+        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
+        TNIHCE04: ADCP_echo_intensity_beam_4 raw
+        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
+        TNIHCEA: ADCP_echo_intensity_average raw
+        TNIHCEA_QC: ADCP_echo_intensity_average QC
+      time_coverage_end: '2024-08-14'
+      time_coverage_start: '2024-04-04'
+      time_resolution: PT10M
+      time_resolution_s: 600.0
+      variables:
+      - sea_water_temperature
+    output_instance: xarray:Dataset
+    reader: intake.readers.readers:XArrayDatasetReader
+    user_parameters: {}
+  adcp_mooring_HVSA2_ADCP_30m_20240814_20250217:
+    kwargs:
+      out_instances:
+      - xarray:Dataset
+      - xarray:Dataset
+      - xarray:Dataset
+      steps:
+      - - '{data(e1f0c76b838b1944)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - DEPH: depth
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - depth
+          method_name: set_coords
+    metadata:
+      axes:
+        T: TIME
+        X: LONGITUDE
+        Y: LATITUDE
+        Z: depth
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        datum_z_m: 0.0
+        inferred:
+          positive: down
+          reason: vertical coordinate 'depth'
+          units: m
+        origin: fixed
+        positive: down
+        units: m
+      doi: 10.17882/113246
+      duplicate_standard_names: {}
+      featureType: timeSeriesProfile
+      featureType_source: declared
+      geospatial_lat_max: 64.361
+      geospatial_lat_min: 64.361
+      geospatial_lon_max: -21.685333333333332
+      geospatial_lon_min: -21.685333333333332
+      geospatial_vertical_max: 23.87700015258789
+      geospatial_vertical_min: -8.12299984741211
+      lon_convention: -180-180
+      standard_names:
+        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
+        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
+        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
+        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
+        CMAGZZ_A: ADCP_correlation_magnitude_average raw
+        LERRAP01: error_velocity raw
+        LERRAP01_QC: error_velocity QC
+        NSCT_QC: northward_sea_water_velocity
+        PCGDAP01: Percent_good_beam_1 raw
+        PCGDAP02: Percent_good_beam_2 raw
+        PCGDAP03: Percent_good_beam_3 raw
+        PCGDAP04: Percent_good_beam_4 raw
+        POSITION_QC_flag: aggregate_quality_flag
+        PTCH01: platform_pitch
+        ROLL01: platform_roll
+        TIME_QC_flag: aggregate_quality_flat
+        TNIHCE01: ADCP_echo_intensity_beam_1 raw
+        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
+        TNIHCE02: ADCP_echo_intensity_beam_2 raw
+        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
+        TNIHCE03: ADCP_echo_intensity_beam_3 raw
+        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
+        TNIHCE04: ADCP_echo_intensity_beam_4 raw
+        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
+        TNIHCEA: ADCP_echo_intensity_average raw
+        TNIHCEA_QC: ADCP_echo_intensity_average QC
+        VCSP_QC: upward_sea_water_velocity
+        WECT_QC: eastward_sea_water_velocity
+      time_coverage_end: '2025-02-17'
+      time_coverage_start: '2024-08-14'
+      time_resolution: PT3M
+      time_resolution_s: 160.0
+      variables:
+      - eastward_sea_water_velocity
+      - northward_sea_water_velocity
+      - upward_sea_water_velocity
+      vertical_levels: 9
+      vertical_resolution_max: 4.0
+      vertical_resolution_min: 4.0
+    output_instance: xarray:Dataset
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  adcp_mooring_HVSA2_ADCP_30m_20240814_20250217_temperature:
+    kwargs:
+      args:
+      - '{data(2bc949cdcb335313)}'
+      chunks: {}
+      decode_times: false
+      drop_variables:
+      - WECT
+      - WECT_flag
+      - NSCT
+      - NSCT_flag
+      - VCSP
+      - VCSP_flag
+      - TEMP
+      - TEMP_flag
+      - PRES
+      - PRES_QC
+      - PRES_flag
+      - DEPH_QC_flag
+      - WECT_QC
+      - NSCT_QC
+      - VCSP_QC
+      - DEPH
+      engine: h5netcdf
+    metadata:
+      axes:
+        T: TIME
+        X: LONGITUDE
+        Y: LATITUDE
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        datum_z_m: 0.0
+        origin: fixed
+        positive: down
+        units: m
+      doi: 10.17882/113246
+      duplicate_standard_names: {}
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.361
+      geospatial_lat_min: 64.361
+      geospatial_lon_max: -21.685333333333332
+      geospatial_lon_min: -21.685333333333332
+      geospatial_vertical_max: 30.02182655057039
+      geospatial_vertical_min: 30.02182655057039
+      lon_convention: -180-180
+      standard_names:
+        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
+        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
+        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
+        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
+        CMAGZZ_A: ADCP_correlation_magnitude_average raw
+        LERRAP01: error_velocity raw
+        LERRAP01_QC: error_velocity QC
+        PCGDAP01: Percent_good_beam_1 raw
+        PCGDAP02: Percent_good_beam_2 raw
+        PCGDAP03: Percent_good_beam_3 raw
+        PCGDAP04: Percent_good_beam_4 raw
+        POSITION_QC_flag: aggregate_quality_flag
+        PTCH01: platform_pitch
+        ROLL01: platform_roll
+        TEMP_QC: sea_water_temperature
+        TIME_QC_flag: aggregate_quality_flat
+        TNIHCE01: ADCP_echo_intensity_beam_1 raw
+        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
+        TNIHCE02: ADCP_echo_intensity_beam_2 raw
+        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
+        TNIHCE03: ADCP_echo_intensity_beam_3 raw
+        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
+        TNIHCE04: ADCP_echo_intensity_beam_4 raw
+        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
+        TNIHCEA: ADCP_echo_intensity_average raw
+        TNIHCEA_QC: ADCP_echo_intensity_average QC
+      time_coverage_end: '2025-02-17'
+      time_coverage_start: '2024-08-14'
+      time_resolution: PT3M
+      time_resolution_s: 160.0
+      variables:
+      - sea_water_temperature
+    output_instance: xarray:Dataset
+    reader: intake.readers.readers:XArrayDatasetReader
+    user_parameters: {}
+  adcp_mooring_HVSA3_ADCP_30m_20250217_20250428:
+    kwargs:
+      out_instances:
+      - xarray:Dataset
+      - xarray:Dataset
+      - xarray:Dataset
+      steps:
+      - - '{data(594099de15e82b2c)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - DEPH: depth
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - depth
+          method_name: set_coords
+    metadata:
+      axes:
+        T: TIME
+        X: LONGITUDE
+        Y: LATITUDE
+        Z: depth
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        datum_z_m: 0.0
+        inferred:
+          positive: down
+          reason: vertical coordinate 'depth'
+          units: m
+        origin: fixed
+        positive: down
+        units: m
+      doi: 10.17882/113246
+      duplicate_standard_names: {}
+      featureType: timeSeriesProfile
+      featureType_source: declared
+      geospatial_lat_max: 64.361
+      geospatial_lat_min: 64.361
+      geospatial_lon_max: -21.685333333333332
+      geospatial_lon_min: -21.685333333333332
+      geospatial_vertical_max: 23.62800011444092
+      geospatial_vertical_min: -8.371999885559081
+      lon_convention: -180-180
+      standard_names:
+        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
+        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
+        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
+        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
+        CMAGZZ_A: ADCP_correlation_magnitude_average raw
+        LERRAP01: error_velocity raw
+        LERRAP01_QC: error_velocity QC
+        NSCT_QC: northward_sea_water_velocity
+        PCGDAP01: Percent_good_beam_1 raw
+        PCGDAP02: Percent_good_beam_2 raw
+        PCGDAP03: Percent_good_beam_3 raw
+        PCGDAP04: Percent_good_beam_4 raw
+        POSITION_QC_flag: aggregate_quality_flag
+        PTCH01: platform_pitch
+        ROLL01: platform_roll
+        TIME_QC_flag: aggregate_quality_flat
+        TNIHCE01: ADCP_echo_intensity_beam_1 raw
+        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
+        TNIHCE02: ADCP_echo_intensity_beam_2 raw
+        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
+        TNIHCE03: ADCP_echo_intensity_beam_3 raw
+        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
+        TNIHCE04: ADCP_echo_intensity_beam_4 raw
+        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
+        TNIHCEA: ADCP_echo_intensity_average raw
+        TNIHCEA_QC: ADCP_echo_intensity_average QC
+        VCSP_QC: upward_sea_water_velocity
+        WECT_QC: eastward_sea_water_velocity
+      time_coverage_end: '2025-04-28'
+      time_coverage_start: '2025-02-17'
+      time_resolution: PT3M
+      time_resolution_s: 160.0
+      variables:
+      - eastward_sea_water_velocity
+      - northward_sea_water_velocity
+      - upward_sea_water_velocity
+      vertical_levels: 9
+      vertical_resolution_max: 4.0
+      vertical_resolution_min: 4.0
+    output_instance: xarray:Dataset
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  adcp_mooring_HVSA3_ADCP_30m_20250217_20250428_temperature:
+    kwargs:
+      args:
+      - '{data(e8f71ee01a7f3789)}'
+      chunks: {}
+      decode_times: false
+      drop_variables:
+      - WECT
+      - WECT_flag
+      - NSCT
+      - NSCT_flag
+      - VCSP
+      - VCSP_flag
+      - TEMP
+      - TEMP_flag
+      - PRES
+      - PRES_QC
+      - PRES_flag
+      - DEPH_QC_flag
+      - WECT_QC
+      - NSCT_QC
+      - VCSP_QC
+      - DEPH
+      engine: h5netcdf
+    metadata:
+      axes:
+        T: TIME
+        X: LONGITUDE
+        Y: LATITUDE
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        datum_z_m: 0.0
+        origin: fixed
+        positive: down
+        units: m
+      doi: 10.17882/113246
+      duplicate_standard_names: {}
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.361
+      geospatial_lat_min: 64.361
+      geospatial_lon_max: -21.685333333333332
+      geospatial_lon_min: -21.685333333333332
+      geospatial_vertical_max: 29.765566085847833
+      geospatial_vertical_min: 29.765566085847833
+      lon_convention: -180-180
+      standard_names:
+        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
+        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
+        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
+        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
+        CMAGZZ_A: ADCP_correlation_magnitude_average raw
+        LERRAP01: error_velocity raw
+        LERRAP01_QC: error_velocity QC
+        PCGDAP01: Percent_good_beam_1 raw
+        PCGDAP02: Percent_good_beam_2 raw
+        PCGDAP03: Percent_good_beam_3 raw
+        PCGDAP04: Percent_good_beam_4 raw
+        POSITION_QC_flag: aggregate_quality_flag
+        PTCH01: platform_pitch
+        ROLL01: platform_roll
+        TEMP_QC: sea_water_temperature
+        TIME_QC_flag: aggregate_quality_flat
+        TNIHCE01: ADCP_echo_intensity_beam_1 raw
+        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
+        TNIHCE02: ADCP_echo_intensity_beam_2 raw
+        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
+        TNIHCE03: ADCP_echo_intensity_beam_3 raw
+        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
+        TNIHCE04: ADCP_echo_intensity_beam_4 raw
+        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
+        TNIHCEA: ADCP_echo_intensity_average raw
+        TNIHCEA_QC: ADCP_echo_intensity_average QC
+      time_coverage_end: '2025-04-28'
+      time_coverage_start: '2025-02-17'
+      time_resolution: PT3M
+      time_resolution_s: 160.0
+      variables:
+      - sea_water_temperature
+    output_instance: xarray:Dataset
+    reader: intake.readers.readers:XArrayDatasetReader
+    user_parameters: {}
+  adcp_mooring_HVSV1_ADCP_27m_20240404_20240814:
+    kwargs:
+      out_instances:
+      - xarray:Dataset
+      - xarray:Dataset
+      - xarray:Dataset
+      steps:
+      - - '{data(04f55911552b0b90)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - DEPH: depth
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - depth
+          method_name: set_coords
+    metadata:
+      axes:
+        T: TIME
+        X: LONGITUDE
+        Y: LATITUDE
+        Z: depth
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        datum_z_m: 0.0
+        inferred:
+          positive: down
+          reason: vertical coordinate 'depth'
+          units: m
+        origin: fixed
+        positive: down
+        units: m
+      doi: 10.17882/113246
+      duplicate_standard_names: {}
+      featureType: timeSeriesProfile
+      featureType_source: declared
+      geospatial_lat_max: 64.29916666666666
+      geospatial_lat_min: 64.29916666666666
+      geospatial_lon_max: -21.881333333333334
+      geospatial_lon_min: -21.881333333333334
+      geospatial_vertical_max: 20.634000095367433
+      geospatial_vertical_min: -7.365999904632567
+      lon_convention: -180-180
+      standard_names:
+        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
+        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
+        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
+        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
+        CMAGZZ_A: ADCP_correlation_magnitude_average raw
+        LERRAP01: error_velocity raw
+        LERRAP01_QC: error_velocity QC
+        NSCT_QC: northward_sea_water_velocity
+        PCGDAP01: Percent_good_beam_1 raw
+        PCGDAP02: Percent_good_beam_2 raw
+        PCGDAP03: Percent_good_beam_3 raw
+        PCGDAP04: Percent_good_beam_4 raw
+        POSITION_QC_flag: aggregate_quality_flag
+        PTCH01: platform_pitch
+        ROLL01: platform_roll
+        TIME_QC_flag: aggregate_quality_flat
+        TNIHCE01: ADCP_echo_intensity_beam_1 raw
+        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
+        TNIHCE02: ADCP_echo_intensity_beam_2 raw
+        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
+        TNIHCE03: ADCP_echo_intensity_beam_3 raw
+        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
+        TNIHCE04: ADCP_echo_intensity_beam_4 raw
+        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
+        TNIHCEA: ADCP_echo_intensity_average raw
+        TNIHCEA_QC: ADCP_echo_intensity_average QC
+        VCSP_QC: upward_sea_water_velocity
+        WECT_QC: eastward_sea_water_velocity
+      time_coverage_end: '2024-08-15'
+      time_coverage_start: '2024-04-04'
+      time_resolution: PT10M
+      time_resolution_s: 600.0
+      variables:
+      - eastward_sea_water_velocity
+      - northward_sea_water_velocity
+      - upward_sea_water_velocity
+      vertical_levels: 8
+      vertical_resolution_max: 4.0
+      vertical_resolution_min: 4.0
+    output_instance: xarray:Dataset
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  adcp_mooring_HVSV1_ADCP_27m_20240404_20240814_temperature:
+    kwargs:
+      args:
+      - '{data(157f0bbbf6112ee4)}'
+      chunks: {}
+      decode_times: false
+      drop_variables:
+      - WECT
+      - WECT_flag
+      - NSCT
+      - NSCT_flag
+      - VCSP
+      - VCSP_flag
+      - TEMP
+      - TEMP_flag
+      - PRES
+      - PRES_QC
+      - PRES_flag
+      - DEPH_QC_flag
+      - WECT_QC
+      - NSCT_QC
+      - VCSP_QC
+      - DEPH
+      engine: h5netcdf
+    metadata:
+      axes:
+        T: TIME
+        X: LONGITUDE
+        Y: LATITUDE
+      dataset_page: https://www.seanoe.org/data/01021/113246/
+      depth_convention:
+        datum_z_m: 0.0
+        origin: fixed
+        positive: down
+        units: m
+      doi: 10.17882/113246
+      duplicate_standard_names: {}
+      featureType: timeSeries
+      featureType_source: declared
+      geospatial_lat_max: 64.29916666666666
+      geospatial_lat_min: 64.29916666666666
+      geospatial_lon_max: -21.881333333333334
+      geospatial_lon_min: -21.881333333333334
+      geospatial_vertical_max: 26.729933123028403
+      geospatial_vertical_min: 26.729933123028403
+      lon_convention: -180-180
+      standard_names:
+        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
+        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
+        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
+        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
+        CMAGZZ_A: ADCP_correlation_magnitude_average raw
+        LERRAP01: error_velocity raw
+        LERRAP01_QC: error_velocity QC
+        PCGDAP01: Percent_good_beam_1 raw
+        PCGDAP02: Percent_good_beam_2 raw
+        PCGDAP03: Percent_good_beam_3 raw
+        PCGDAP04: Percent_good_beam_4 raw
+        POSITION_QC_flag: aggregate_quality_flag
+        PTCH01: platform_pitch
+        ROLL01: platform_roll
+        TEMP_QC: sea_water_temperature
+        TIME_QC_flag: aggregate_quality_flat
+        TNIHCE01: ADCP_echo_intensity_beam_1 raw
+        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
+        TNIHCE02: ADCP_echo_intensity_beam_2 raw
+        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
+        TNIHCE03: ADCP_echo_intensity_beam_3 raw
+        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
+        TNIHCE04: ADCP_echo_intensity_beam_4 raw
+        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
+        TNIHCEA: ADCP_echo_intensity_average raw
+        TNIHCEA_QC: ADCP_echo_intensity_average QC
+      time_coverage_end: '2024-08-15'
+      time_coverage_start: '2024-04-04'
+      time_resolution: PT10M
+      time_resolution_s: 600.0
+      variables:
+      - sea_water_temperature
+    output_instance: xarray:Dataset
+    reader: intake.readers.readers:XArrayDatasetReader
+    user_parameters: {}
+  e1f0c76b838b1944:
+    kwargs:
+      args:
+      - '{data(2bc949cdcb335313)}'
+      chunks: {}
+      decode_times: false
+      drop_variables:
+      - WECT
+      - WECT_flag
+      - NSCT
+      - NSCT_flag
+      - VCSP
+      - VCSP_flag
+      - TEMP
+      - TEMP_flag
+      - PRES
+      - PRES_QC
+      - PRES_flag
+      - DEPH_QC_flag
+      - TEMP_QC
+      engine: h5netcdf
+    metadata: {}
+    output_instance: xarray:Dataset
+    reader: intake.readers.readers:XArrayDatasetReader
+    user_parameters: {}
+metadata:
+  featureTypes:
+  - timeSeries
+  - timeSeriesProfile
+  geospatial_lat_max: 64.382
+  geospatial_lat_min: 64.29916666666666
+  geospatial_lon_max: -21.524833333333333
+  geospatial_lon_min: -21.890833333333333
+  geospatial_vertical_max: 64.12381751786455
+  geospatial_vertical_min: -9.969500133514401
+  standard_names:
+  - eastward_sea_water_velocity
+  - northward_sea_water_velocity
+  - sea_water_temperature
+  - upward_sea_water_velocity
+  time_coverage_end: '2025-11-05'
+  time_coverage_start: '2024-04-04'
+  title: Iceland ADCP moorings
+user_parameters: {}
+version: 2
