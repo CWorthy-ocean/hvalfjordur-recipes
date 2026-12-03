@@ -35,7 +35,7 @@ archive/    files from the old layout, kept locally and not tracked (see archive
 
 The notebooks run on Anvil and read model output and intermediate files from absolute paths there; adapt the paths in each notebook's configuration cell to run them elsewhere.
 
-`model_skill_metrics.ipynb` and `obs_catalogs.ipynb` need [ocean-metrics](https://ocean-metrics.readthedocs.io): `conda install -c conda-forge ocean-metrics`, or `pip install "ocean-metrics[all]" openpyxl`.
+`model_skill_metrics.ipynb` and `obs_catalogs.ipynb` need [ocean-metrics](https://ocean-metrics.readthedocs.io): `conda install -c conda-forge ocean-metrics`, or `pip install "ocean-metrics[all]"`.
 
 ## Documentation site
 

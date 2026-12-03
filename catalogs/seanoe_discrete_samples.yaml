@@ -12,17 +12,17 @@ aliases:
   discrete_sample_HV8: discrete_sample_HV8
   discrete_sample_HV9: discrete_sample_HV9
 data:
-  ff31bfad0cbe60f6:
-    datatype: intake.readers.datatypes:Excel
+  84e9f2f067bf80e7:
+    datatype: intake.readers.datatypes:CSV
     kwargs:
       storage_options:
         simplecache:
           same_names: true
-      url: simplecache://::https://www.seanoe.org/data/00992/110401/data/124314.xlsx
+      url: simplecache://::https://www.seanoe.org/data/00992/110401/data/133793.csv
     metadata: {}
     user_parameters: {}
 entries:
-  14ac0b763028f823:
+  32ff5111da69ebfc:
     kwargs:
       out_instances:
       - pandas:DataFrame
@@ -34,7 +34,98 @@ entries:
       - pandas:DataFrame
       - pandas:DataFrame
       steps:
-      - - '{data(59cbcfe65dfd314f)}'
+      - - '{data(e2ebab24c09bd87d)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Day_UTC: day
+            Month_UTC: month
+            Year_UTC: year
+          method_name: rename
+      - - '{func(intake.readers.transform:GetItem)}'
+        - - Start_time_UTC
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - '{func(builtins:str)}'
+          method_name: astype
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - method_name: str
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - ':'
+          expand: true
+          method_name: split
+      - - '{func(intake.readers.transform:GetItem)}'
+        - - 0
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - args:
+          - '{func(builtins:int)}'
+          method_name: astype
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  c11eede1a0add55c:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(e2ebab24c09bd87d)}'
+        - []
+        - {}
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
+            Day_UTC: day
+            Month_UTC: month
+            Year_UTC: year
+          method_name: rename
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - hour: '{data(32ff5111da69ebfc)}'
+          method_name: assign
+          minute: '{data(ecf177211eb0d19a)}'
+          second: '{data(c3da9e4dd8a3fa18)}'
+      - - '{func(intake.readers.transform:GetItem)}'
+        - - - year
+            - month
+            - day
+            - hour
+            - minute
+            - second
+        - {}
+      - - '{func(intake.readers.convert:GenericFunc)}'
+        - []
+        - func: '{func(pandas:to_datetime)}'
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.convert:Pipeline
+    user_parameters: {}
+  c3da9e4dd8a3fa18:
+    kwargs:
+      out_instances:
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      - pandas:DataFrame
+      steps:
+      - - '{data(e2ebab24c09bd87d)}'
         - []
         - {}
       - - '{func(intake.readers.transform:Method)}'
@@ -73,110 +164,6 @@ entries:
     output_instance: pandas:DataFrame
     reader: intake.readers.convert:Pipeline
     user_parameters: {}
-  4042cf0f7cd083ee:
-    kwargs:
-      out_instances:
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      steps:
-      - - '{data(59cbcfe65dfd314f)}'
-        - []
-        - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-            Day_UTC: day
-            Month_UTC: month
-            Year_UTC: year
-          method_name: rename
-      - - '{func(intake.readers.transform:GetItem)}'
-        - - Start_time_UTC
-        - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - '{func(builtins:str)}'
-          method_name: astype
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - method_name: str
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - ':'
-          expand: true
-          method_name: split
-      - - '{func(intake.readers.transform:GetItem)}'
-        - - 1
-        - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - '{func(builtins:int)}'
-          method_name: astype
-    metadata: {}
-    output_instance: pandas:DataFrame
-    reader: intake.readers.convert:Pipeline
-    user_parameters: {}
-  59cbcfe65dfd314f:
-    kwargs:
-      args:
-      - '{data(ff31bfad0cbe60f6)}'
-      header:
-      - 27
-      sheet_name: 0
-      skiprows:
-      - 28
-    metadata: {}
-    output_instance: pandas:DataFrame
-    reader: intake.readers.readers:PandasExcel
-    user_parameters: {}
-  839d5005df943b6d:
-    kwargs:
-      out_instances:
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      steps:
-      - - '{data(59cbcfe65dfd314f)}'
-        - []
-        - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-            Day_UTC: day
-            Month_UTC: month
-            Year_UTC: year
-          method_name: rename
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - hour: '{data(fa0a695ec9434d7a)}'
-          method_name: assign
-          minute: '{data(4042cf0f7cd083ee)}'
-          second: '{data(14ac0b763028f823)}'
-      - - '{func(intake.readers.transform:GetItem)}'
-        - - - year
-            - month
-            - day
-            - hour
-            - minute
-            - second
-        - {}
-      - - '{func(intake.readers.convert:GenericFunc)}'
-        - []
-        - func: '{func(pandas.core.tools.datetimes:to_datetime)}'
-    metadata: {}
-    output_instance: pandas:DataFrame
-    reader: intake.readers.convert:Pipeline
-    user_parameters: {}
   discrete_sample_HV1:
     kwargs:
       out_instances:
@@ -184,14 +171,15 @@ entries:
       - pandas:DataFrame
       - pandas:DataFrame
       - pandas:DataFrame
+      - pandas:DataFrame
       steps:
-      - - '{data(59cbcfe65dfd314f)}'
+      - - '{data(e2ebab24c09bd87d)}'
         - []
         - {}
       - - '{func(intake.readers.transform:Method)}'
         - []
         - method_name: assign
-          time: '{data(839d5005df943b6d)}'
+          time: '{data(c11eede1a0add55c)}'
       - - '{func(intake.readers.transform:Method)}'
         - []
         - columns:
@@ -199,6 +187,10 @@ entries:
           - Month_UTC
           - Day_UTC
           - Start_time_UTC
+          method_name: drop
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
           - Salinity
           - Salinity_flag
           - Oxygen
@@ -298,13 +290,14 @@ entries:
         Salinity: PSU
         Salinity_CTD: PSU
         Silicate: umol/L
-        Start_time_UTC: hh:mm
+        Start_time_UTC: hh:mm:ss
         TA: umol/kg
         TEMP_PH: deg_C
         Temperature_CTD: deg_C
         Total: cells/L
-        chl_a: mg/m3
+        chl_a: ug/L
         pH_T_measured: '1'
+        phaeo: ug/L
       variables:
       - CTDPRES
       - Ciliate
@@ -339,14 +332,15 @@ entries:
       - pandas:DataFrame
       - pandas:DataFrame
       - pandas:DataFrame
+      - pandas:DataFrame
       steps:
-      - - '{data(59cbcfe65dfd314f)}'
+      - - '{data(e2ebab24c09bd87d)}'
         - []
         - {}
       - - '{func(intake.readers.transform:Method)}'
         - []
         - method_name: assign
-          time: '{data(839d5005df943b6d)}'
+          time: '{data(c11eede1a0add55c)}'
       - - '{func(intake.readers.transform:Method)}'
         - []
         - columns:
@@ -354,6 +348,10 @@ entries:
           - Month_UTC
           - Day_UTC
           - Start_time_UTC
+          method_name: drop
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
           - Salinity
           - Salinity_flag
           - Oxygen
@@ -453,13 +451,14 @@ entries:
         Salinity: PSU
         Salinity_CTD: PSU
         Silicate: umol/L
-        Start_time_UTC: hh:mm
+        Start_time_UTC: hh:mm:ss
         TA: umol/kg
         TEMP_PH: deg_C
         Temperature_CTD: deg_C
         Total: cells/L
-        chl_a: mg/m3
+        chl_a: ug/L
         pH_T_measured: '1'
+        phaeo: ug/L
       variables:
       - CTDPRES
       - Ciliate
@@ -494,14 +493,15 @@ entries:
       - pandas:DataFrame
       - pandas:DataFrame
       - pandas:DataFrame
+      - pandas:DataFrame
       steps:
-      - - '{data(59cbcfe65dfd314f)}'
+      - - '{data(e2ebab24c09bd87d)}'
         - []
         - {}
       - - '{func(intake.readers.transform:Method)}'
         - []
         - method_name: assign
-          time: '{data(839d5005df943b6d)}'
+          time: '{data(c11eede1a0add55c)}'
       - - '{func(intake.readers.transform:Method)}'
         - []
         - columns:
@@ -509,6 +509,10 @@ entries:
           - Month_UTC
           - Day_UTC
           - Start_time_UTC
+          method_name: drop
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
           - Salinity
           - Salinity_flag
           - Oxygen
@@ -608,13 +612,14 @@ entries:
         Salinity: PSU
         Salinity_CTD: PSU
         Silicate: umol/L
-        Start_time_UTC: hh:mm
+        Start_time_UTC: hh:mm:ss
         TA: umol/kg
         TEMP_PH: deg_C
         Temperature_CTD: deg_C
         Total: cells/L
-        chl_a: mg/m3
+        chl_a: ug/L
         pH_T_measured: '1'
+        phaeo: ug/L
       variables:
       - CTDPRES
       - Ciliate
@@ -649,14 +654,15 @@ entries:
       - pandas:DataFrame
       - pandas:DataFrame
       - pandas:DataFrame
+      - pandas:DataFrame
       steps:
-      - - '{data(59cbcfe65dfd314f)}'
+      - - '{data(e2ebab24c09bd87d)}'
         - []
         - {}
       - - '{func(intake.readers.transform:Method)}'
         - []
         - method_name: assign
-          time: '{data(839d5005df943b6d)}'
+          time: '{data(c11eede1a0add55c)}'
       - - '{func(intake.readers.transform:Method)}'
         - []
         - columns:
@@ -664,6 +670,10 @@ entries:
           - Month_UTC
           - Day_UTC
           - Start_time_UTC
+          method_name: drop
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
           - Salinity
           - Salinity_flag
           - Oxygen
@@ -763,13 +773,14 @@ entries:
         Salinity: PSU
         Salinity_CTD: PSU
         Silicate: umol/L
-        Start_time_UTC: hh:mm
+        Start_time_UTC: hh:mm:ss
         TA: umol/kg
         TEMP_PH: deg_C
         Temperature_CTD: deg_C
         Total: cells/L
-        chl_a: mg/m3
+        chl_a: ug/L
         pH_T_measured: '1'
+        phaeo: ug/L
       variables:
       - CTDPRES
       - Ciliate
@@ -804,14 +815,15 @@ entries:
       - pandas:DataFrame
       - pandas:DataFrame
       - pandas:DataFrame
+      - pandas:DataFrame
       steps:
-      - - '{data(59cbcfe65dfd314f)}'
+      - - '{data(e2ebab24c09bd87d)}'
         - []
         - {}
       - - '{func(intake.readers.transform:Method)}'
         - []
         - method_name: assign
-          time: '{data(839d5005df943b6d)}'
+          time: '{data(c11eede1a0add55c)}'
       - - '{func(intake.readers.transform:Method)}'
         - []
         - columns:
@@ -819,6 +831,10 @@ entries:
           - Month_UTC
           - Day_UTC
           - Start_time_UTC
+          method_name: drop
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
           - Salinity
           - Salinity_flag
           - Oxygen
@@ -918,13 +934,14 @@ entries:
         Salinity: PSU
         Salinity_CTD: PSU
         Silicate: umol/L
-        Start_time_UTC: hh:mm
+        Start_time_UTC: hh:mm:ss
         TA: umol/kg
         TEMP_PH: deg_C
         Temperature_CTD: deg_C
         Total: cells/L
-        chl_a: mg/m3
+        chl_a: ug/L
         pH_T_measured: '1'
+        phaeo: ug/L
       variables:
       - CTDPRES
       - Ciliate
@@ -959,14 +976,15 @@ entries:
       - pandas:DataFrame
       - pandas:DataFrame
       - pandas:DataFrame
+      - pandas:DataFrame
       steps:
-      - - '{data(59cbcfe65dfd314f)}'
+      - - '{data(e2ebab24c09bd87d)}'
         - []
         - {}
       - - '{func(intake.readers.transform:Method)}'
         - []
         - method_name: assign
-          time: '{data(839d5005df943b6d)}'
+          time: '{data(c11eede1a0add55c)}'
       - - '{func(intake.readers.transform:Method)}'
         - []
         - columns:
@@ -974,6 +992,10 @@ entries:
           - Month_UTC
           - Day_UTC
           - Start_time_UTC
+          method_name: drop
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
           - Salinity
           - Salinity_flag
           - Oxygen
@@ -1073,13 +1095,14 @@ entries:
         Salinity: PSU
         Salinity_CTD: PSU
         Silicate: umol/L
-        Start_time_UTC: hh:mm
+        Start_time_UTC: hh:mm:ss
         TA: umol/kg
         TEMP_PH: deg_C
         Temperature_CTD: deg_C
         Total: cells/L
-        chl_a: mg/m3
+        chl_a: ug/L
         pH_T_measured: '1'
+        phaeo: ug/L
       variables:
       - CTDPRES
       - Ciliate
@@ -1114,14 +1137,15 @@ entries:
       - pandas:DataFrame
       - pandas:DataFrame
       - pandas:DataFrame
+      - pandas:DataFrame
       steps:
-      - - '{data(59cbcfe65dfd314f)}'
+      - - '{data(e2ebab24c09bd87d)}'
         - []
         - {}
       - - '{func(intake.readers.transform:Method)}'
         - []
         - method_name: assign
-          time: '{data(839d5005df943b6d)}'
+          time: '{data(c11eede1a0add55c)}'
       - - '{func(intake.readers.transform:Method)}'
         - []
         - columns:
@@ -1129,6 +1153,10 @@ entries:
           - Month_UTC
           - Day_UTC
           - Start_time_UTC
+          method_name: drop
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
           - Salinity
           - Salinity_flag
           - Oxygen
@@ -1228,13 +1256,14 @@ entries:
         Salinity: PSU
         Salinity_CTD: PSU
         Silicate: umol/L
-        Start_time_UTC: hh:mm
+        Start_time_UTC: hh:mm:ss
         TA: umol/kg
         TEMP_PH: deg_C
         Temperature_CTD: deg_C
         Total: cells/L
-        chl_a: mg/m3
+        chl_a: ug/L
         pH_T_measured: '1'
+        phaeo: ug/L
       variables:
       - CTDPRES
       - Ciliate
@@ -1269,14 +1298,15 @@ entries:
       - pandas:DataFrame
       - pandas:DataFrame
       - pandas:DataFrame
+      - pandas:DataFrame
       steps:
-      - - '{data(59cbcfe65dfd314f)}'
+      - - '{data(e2ebab24c09bd87d)}'
         - []
         - {}
       - - '{func(intake.readers.transform:Method)}'
         - []
         - method_name: assign
-          time: '{data(839d5005df943b6d)}'
+          time: '{data(c11eede1a0add55c)}'
       - - '{func(intake.readers.transform:Method)}'
         - []
         - columns:
@@ -1284,6 +1314,10 @@ entries:
           - Month_UTC
           - Day_UTC
           - Start_time_UTC
+          method_name: drop
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
           - Salinity
           - Salinity_flag
           - Oxygen
@@ -1383,13 +1417,14 @@ entries:
         Salinity: PSU
         Salinity_CTD: PSU
         Silicate: umol/L
-        Start_time_UTC: hh:mm
+        Start_time_UTC: hh:mm:ss
         TA: umol/kg
         TEMP_PH: deg_C
         Temperature_CTD: deg_C
         Total: cells/L
-        chl_a: mg/m3
+        chl_a: ug/L
         pH_T_measured: '1'
+        phaeo: ug/L
       variables:
       - CTDPRES
       - Ciliate
@@ -1424,14 +1459,15 @@ entries:
       - pandas:DataFrame
       - pandas:DataFrame
       - pandas:DataFrame
+      - pandas:DataFrame
       steps:
-      - - '{data(59cbcfe65dfd314f)}'
+      - - '{data(e2ebab24c09bd87d)}'
         - []
         - {}
       - - '{func(intake.readers.transform:Method)}'
         - []
         - method_name: assign
-          time: '{data(839d5005df943b6d)}'
+          time: '{data(c11eede1a0add55c)}'
       - - '{func(intake.readers.transform:Method)}'
         - []
         - columns:
@@ -1439,6 +1475,10 @@ entries:
           - Month_UTC
           - Day_UTC
           - Start_time_UTC
+          method_name: drop
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
           - Salinity
           - Salinity_flag
           - Oxygen
@@ -1538,13 +1578,14 @@ entries:
         Salinity: PSU
         Salinity_CTD: PSU
         Silicate: umol/L
-        Start_time_UTC: hh:mm
+        Start_time_UTC: hh:mm:ss
         TA: umol/kg
         TEMP_PH: deg_C
         Temperature_CTD: deg_C
         Total: cells/L
-        chl_a: mg/m3
+        chl_a: ug/L
         pH_T_measured: '1'
+        phaeo: ug/L
       variables:
       - CTDPRES
       - Ciliate
@@ -1579,14 +1620,15 @@ entries:
       - pandas:DataFrame
       - pandas:DataFrame
       - pandas:DataFrame
+      - pandas:DataFrame
       steps:
-      - - '{data(59cbcfe65dfd314f)}'
+      - - '{data(e2ebab24c09bd87d)}'
         - []
         - {}
       - - '{func(intake.readers.transform:Method)}'
         - []
         - method_name: assign
-          time: '{data(839d5005df943b6d)}'
+          time: '{data(c11eede1a0add55c)}'
       - - '{func(intake.readers.transform:Method)}'
         - []
         - columns:
@@ -1594,6 +1636,10 @@ entries:
           - Month_UTC
           - Day_UTC
           - Start_time_UTC
+          method_name: drop
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
           - Salinity
           - Salinity_flag
           - Oxygen
@@ -1693,13 +1739,14 @@ entries:
         Salinity: PSU
         Salinity_CTD: PSU
         Silicate: umol/L
-        Start_time_UTC: hh:mm
+        Start_time_UTC: hh:mm:ss
         TA: umol/kg
         TEMP_PH: deg_C
         Temperature_CTD: deg_C
         Total: cells/L
-        chl_a: mg/m3
+        chl_a: ug/L
         pH_T_measured: '1'
+        phaeo: ug/L
       variables:
       - CTDPRES
       - Ciliate
@@ -1734,14 +1781,15 @@ entries:
       - pandas:DataFrame
       - pandas:DataFrame
       - pandas:DataFrame
+      - pandas:DataFrame
       steps:
-      - - '{data(59cbcfe65dfd314f)}'
+      - - '{data(e2ebab24c09bd87d)}'
         - []
         - {}
       - - '{func(intake.readers.transform:Method)}'
         - []
         - method_name: assign
-          time: '{data(839d5005df943b6d)}'
+          time: '{data(c11eede1a0add55c)}'
       - - '{func(intake.readers.transform:Method)}'
         - []
         - columns:
@@ -1749,6 +1797,10 @@ entries:
           - Month_UTC
           - Day_UTC
           - Start_time_UTC
+          method_name: drop
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
           - Salinity
           - Salinity_flag
           - Oxygen
@@ -1848,13 +1900,14 @@ entries:
         Salinity: PSU
         Salinity_CTD: PSU
         Silicate: umol/L
-        Start_time_UTC: hh:mm
+        Start_time_UTC: hh:mm:ss
         TA: umol/kg
         TEMP_PH: deg_C
         Temperature_CTD: deg_C
         Total: cells/L
-        chl_a: mg/m3
+        chl_a: ug/L
         pH_T_measured: '1'
+        phaeo: ug/L
       variables:
       - CTDPRES
       - Ciliate
@@ -1889,14 +1942,15 @@ entries:
       - pandas:DataFrame
       - pandas:DataFrame
       - pandas:DataFrame
+      - pandas:DataFrame
       steps:
-      - - '{data(59cbcfe65dfd314f)}'
+      - - '{data(e2ebab24c09bd87d)}'
         - []
         - {}
       - - '{func(intake.readers.transform:Method)}'
         - []
         - method_name: assign
-          time: '{data(839d5005df943b6d)}'
+          time: '{data(c11eede1a0add55c)}'
       - - '{func(intake.readers.transform:Method)}'
         - []
         - columns:
@@ -1904,6 +1958,10 @@ entries:
           - Month_UTC
           - Day_UTC
           - Start_time_UTC
+          method_name: drop
+      - - '{func(intake.readers.transform:Method)}'
+        - []
+        - columns:
           - Salinity
           - Salinity_flag
           - Oxygen
@@ -2003,13 +2061,14 @@ entries:
         Salinity: PSU
         Salinity_CTD: PSU
         Silicate: umol/L
-        Start_time_UTC: hh:mm
+        Start_time_UTC: hh:mm:ss
         TA: umol/kg
         TEMP_PH: deg_C
         Temperature_CTD: deg_C
         Total: cells/L
-        chl_a: mg/m3
+        chl_a: ug/L
         pH_T_measured: '1'
+        phaeo: ug/L
       variables:
       - CTDPRES
       - Ciliate
@@ -2037,7 +2096,22 @@ entries:
     output_instance: pandas:DataFrame
     reader: intake.readers.convert:Pipeline
     user_parameters: {}
-  fa0a695ec9434d7a:
+  e2ebab24c09bd87d:
+    kwargs:
+      args:
+      - '{data(84e9f2f067bf80e7)}'
+      encoding: latin1
+      header: 27
+      skiprows:
+      - 28
+      storage_options:
+        simplecache:
+          same_names: true
+    metadata: {}
+    output_instance: pandas:DataFrame
+    reader: intake.readers.readers:PandasCSV
+    user_parameters: {}
+  ecf177211eb0d19a:
     kwargs:
       out_instances:
       - pandas:DataFrame
@@ -2049,7 +2123,7 @@ entries:
       - pandas:DataFrame
       - pandas:DataFrame
       steps:
-      - - '{data(59cbcfe65dfd314f)}'
+      - - '{data(e2ebab24c09bd87d)}'
         - []
         - {}
       - - '{func(intake.readers.transform:Method)}'
@@ -2077,7 +2151,7 @@ entries:
           expand: true
           method_name: split
       - - '{func(intake.readers.transform:GetItem)}'
-        - - 0
+        - - 1
         - {}
       - - '{func(intake.readers.transform:Method)}'
         - []
