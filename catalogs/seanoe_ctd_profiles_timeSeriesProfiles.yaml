@@ -24,7 +24,7 @@ data:
 entries:
   4bdef8e231e2c62c:
     kwargs:
-      out_instances:
+      out_instances: &id001
       - pandas:DataFrame
       - pandas:DataFrame
       - pandas:DataFrame
@@ -37,7 +37,8 @@ entries:
       - - '{data(8a71fada887f946d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
+      - &id002
+        - '{func(intake.readers.transform:Method)}'
         - []
         - columns:
             Day_UTC: day
@@ -47,7 +48,8 @@ entries:
       - - '{func(intake.readers.transform:GetItem)}'
         - - Start_time_UTC
         - {}
-      - - '{func(intake.readers.transform:Method)}'
+      - &id003
+        - '{func(intake.readers.transform:Method)}'
         - []
         - args:
           - '{func(builtins:str)}'
@@ -55,7 +57,8 @@ entries:
       - - '{func(intake.readers.transform:Method)}'
         - []
         - method_name: str
-      - - '{func(intake.readers.transform:Method)}'
+      - &id004
+        - '{func(intake.readers.transform:Method)}'
         - []
         - args:
           - ':'
@@ -64,7 +67,8 @@ entries:
       - - '{func(intake.readers.transform:GetItem)}'
         - - 2
         - {}
-      - - '{func(intake.readers.transform:Method)}'
+      - &id005
+        - '{func(intake.readers.transform:Method)}'
         - []
         - args:
           - '{func(builtins:int)}'
@@ -75,51 +79,24 @@ entries:
     user_parameters: {}
   4f659c6007630716:
     kwargs:
-      out_instances:
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
+      out_instances: *id001
       steps:
       - - '{data(8a71fada887f946d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-            Day_UTC: day
-            Month_UTC: month
-            Year_UTC: year
-          method_name: rename
+      - *id002
       - - '{func(intake.readers.transform:GetItem)}'
         - - Start_time_UTC
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - '{func(builtins:str)}'
-          method_name: astype
+      - *id003
       - - '{func(intake.readers.transform:Method)}'
         - []
         - method_name: str
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - ':'
-          expand: true
-          method_name: split
+      - *id004
       - - '{func(intake.readers.transform:GetItem)}'
         - - 0
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - '{func(builtins:int)}'
-          method_name: astype
+      - *id005
     metadata: {}
     output_instance: pandas:DataFrame
     reader: intake.readers.convert:Pipeline
@@ -152,13 +129,7 @@ entries:
       - - '{data(8a71fada887f946d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-            Day_UTC: day
-            Month_UTC: month
-            Year_UTC: year
-          method_name: rename
+      - *id002
       - - '{func(intake.readers.transform:Method)}'
         - []
         - hour: '{data(4f659c6007630716)}'
@@ -182,58 +153,31 @@ entries:
     user_parameters: {}
   aaadac3ee6eeb7b6:
     kwargs:
-      out_instances:
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
+      out_instances: *id001
       steps:
       - - '{data(8a71fada887f946d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-            Day_UTC: day
-            Month_UTC: month
-            Year_UTC: year
-          method_name: rename
+      - *id002
       - - '{func(intake.readers.transform:GetItem)}'
         - - Start_time_UTC
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - '{func(builtins:str)}'
-          method_name: astype
+      - *id003
       - - '{func(intake.readers.transform:Method)}'
         - []
         - method_name: str
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - ':'
-          expand: true
-          method_name: split
+      - *id004
       - - '{func(intake.readers.transform:GetItem)}'
         - - 1
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - '{func(builtins:int)}'
-          method_name: astype
+      - *id005
     metadata: {}
     output_instance: pandas:DataFrame
     reader: intake.readers.convert:Pipeline
     user_parameters: {}
   ctd_station_HV1:
     kwargs:
-      out_instances:
+      out_instances: &id006
       - pandas:DataFrame
       - pandas:DataFrame
       - pandas:DataFrame
@@ -242,11 +186,13 @@ entries:
       - - '{data(8a71fada887f946d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
+      - &id007
+        - '{func(intake.readers.transform:Method)}'
         - []
         - method_name: assign
           time: '{data(9e0be2c0d654aa60)}'
-      - - '{func(intake.readers.transform:Method)}'
+      - &id008
+        - '{func(intake.readers.transform:Method)}'
         - []
         - columns:
           - Year_UTC
@@ -260,7 +206,7 @@ entries:
           - Station_name == 'HV1'
           method_name: query
     metadata:
-      axes:
+      axes: &id009
         T: time
         X: Longitude
         Y: Latitude
@@ -279,7 +225,7 @@ entries:
       geospatial_vertical_min: 1.0
       lon_convention: -180-180
       period: point
-      qc:
+      qc: &id010
         flag_definitions:
           2: good
           3: questionable
@@ -303,7 +249,7 @@ entries:
         - GOOD
         scheme: woce_bottle
         scheme_source: file header comment row (row 24); doi:10.17882/110439
-      standard_names:
+      standard_names: &id011
         CTDPRES: CTDPRES
         Cruise_ID: Cruise_ID
         Depth_bottom: Depth_bottom
@@ -318,7 +264,7 @@ entries:
         Turbidity_CTD: Turbidity_CTD
       time_coverage_end: '2025-04-28'
       time_coverage_start: '2024-04-04'
-      units:
+      units: &id012
         CTDPRES: dbar
         Depth: m
         Depth_bottom: m
@@ -329,7 +275,7 @@ entries:
         Start_time_UTC: hh:mm
         Temperature_CTD: deg_C
         Turbidity_CTD: NTU
-      variables:
+      variables: &id013
       - CTDPRES
       - Cruise_ID
       - Depth_bottom
@@ -347,38 +293,20 @@ entries:
     user_parameters: {}
   ctd_station_HV10:
     kwargs:
-      out_instances:
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
+      out_instances: *id006
       steps:
       - - '{data(8a71fada887f946d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - method_name: assign
-          time: '{data(9e0be2c0d654aa60)}'
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Year_UTC
-          - Month_UTC
-          - Day_UTC
-          - Start_time_UTC
-          method_name: drop
+      - *id007
+      - *id008
       - - '{func(intake.readers.transform:Method)}'
         - []
         - args:
           - Station_name == 'HV10'
           method_name: query
     metadata:
-      axes:
-        T: time
-        X: Longitude
-        Y: Latitude
-        Z: Depth
+      axes: *id009
       dataset_page: https://www.seanoe.org/data/00993/110439/
       depth_convention:
         origin: surface
@@ -393,106 +321,31 @@ entries:
       geospatial_vertical_min: 1.0
       lon_convention: -180-180
       period: point
-      qc:
-        flag_definitions:
-          2: good
-          3: questionable
-          4: bad
-          6: replicates
-          9: missing
-        flag_to_qartod:
-          2: GOOD
-          3: SUSPECT
-          4: FAIL
-          6: GOOD
-          9: MISSING
-        flags:
-          Fluor_CTD_flag: Fluor_CTD
-          Oxygen_CTD_flag: Oxygen_CTD
-          PAR_CTD_flag: PAR_CTD
-          Salinity_CTD_flag: Salinity_CTD
-          TEMP_flag: Temperature_CTD
-          Turbidity_CTD_flag: Turbidity_CTD
-        keep:
-        - GOOD
-        scheme: woce_bottle
-        scheme_source: file header comment row (row 24); doi:10.17882/110439
-      standard_names:
-        CTDPRES: CTDPRES
-        Cruise_ID: Cruise_ID
-        Depth_bottom: Depth_bottom
-        Exp_ID: Exp_ID
-        Fluor_CTD: Fluor_CTD
-        Oxygen_CTD: Oxygen_CTD
-        PAR_CTD: PAR_CTD
-        Salinity_CTD: sea_water_practical_salinity
-        Station_ID: Station_ID
-        Station_name: Station_name
-        Temperature_CTD: sea_water_temperature
-        Turbidity_CTD: Turbidity_CTD
+      qc: *id010
+      standard_names: *id011
       time_coverage_end: '2025-04-28'
       time_coverage_start: '2024-04-04'
-      units:
-        CTDPRES: dbar
-        Depth: m
-        Depth_bottom: m
-        Fluor_CTD: mg/m^3
-        Oxygen_CTD: mL/L
-        PAR_CTD: umol photons/m^2/sec
-        Salinity_CTD: PSU
-        Start_time_UTC: hh:mm
-        Temperature_CTD: deg_C
-        Turbidity_CTD: NTU
-      variables:
-      - CTDPRES
-      - Cruise_ID
-      - Depth_bottom
-      - Exp_ID
-      - Fluor_CTD
-      - Oxygen_CTD
-      - PAR_CTD
-      - Station_ID
-      - Station_name
-      - Turbidity_CTD
-      - sea_water_practical_salinity
-      - sea_water_temperature
+      units: *id012
+      variables: *id013
     output_instance: pandas:DataFrame
     reader: intake.readers.convert:Pipeline
     user_parameters: {}
   ctd_station_HV11:
     kwargs:
-      out_instances:
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
+      out_instances: *id006
       steps:
       - - '{data(8a71fada887f946d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - method_name: assign
-          time: '{data(9e0be2c0d654aa60)}'
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Year_UTC
-          - Month_UTC
-          - Day_UTC
-          - Start_time_UTC
-          method_name: drop
+      - *id007
+      - *id008
       - - '{func(intake.readers.transform:Method)}'
         - []
         - args:
           - Station_name == 'HV11'
           method_name: query
     metadata:
-      axes:
-        T: time
-        X: Longitude
-        Y: Latitude
-        Z: Depth
+      axes: *id009
       dataset_page: https://www.seanoe.org/data/00993/110439/
       depth_convention:
         origin: surface
@@ -507,106 +360,31 @@ entries:
       geospatial_vertical_min: 1.0
       lon_convention: -180-180
       period: point
-      qc:
-        flag_definitions:
-          2: good
-          3: questionable
-          4: bad
-          6: replicates
-          9: missing
-        flag_to_qartod:
-          2: GOOD
-          3: SUSPECT
-          4: FAIL
-          6: GOOD
-          9: MISSING
-        flags:
-          Fluor_CTD_flag: Fluor_CTD
-          Oxygen_CTD_flag: Oxygen_CTD
-          PAR_CTD_flag: PAR_CTD
-          Salinity_CTD_flag: Salinity_CTD
-          TEMP_flag: Temperature_CTD
-          Turbidity_CTD_flag: Turbidity_CTD
-        keep:
-        - GOOD
-        scheme: woce_bottle
-        scheme_source: file header comment row (row 24); doi:10.17882/110439
-      standard_names:
-        CTDPRES: CTDPRES
-        Cruise_ID: Cruise_ID
-        Depth_bottom: Depth_bottom
-        Exp_ID: Exp_ID
-        Fluor_CTD: Fluor_CTD
-        Oxygen_CTD: Oxygen_CTD
-        PAR_CTD: PAR_CTD
-        Salinity_CTD: sea_water_practical_salinity
-        Station_ID: Station_ID
-        Station_name: Station_name
-        Temperature_CTD: sea_water_temperature
-        Turbidity_CTD: Turbidity_CTD
+      qc: *id010
+      standard_names: *id011
       time_coverage_end: '2024-05-13'
       time_coverage_start: '2024-04-04'
-      units:
-        CTDPRES: dbar
-        Depth: m
-        Depth_bottom: m
-        Fluor_CTD: mg/m^3
-        Oxygen_CTD: mL/L
-        PAR_CTD: umol photons/m^2/sec
-        Salinity_CTD: PSU
-        Start_time_UTC: hh:mm
-        Temperature_CTD: deg_C
-        Turbidity_CTD: NTU
-      variables:
-      - CTDPRES
-      - Cruise_ID
-      - Depth_bottom
-      - Exp_ID
-      - Fluor_CTD
-      - Oxygen_CTD
-      - PAR_CTD
-      - Station_ID
-      - Station_name
-      - Turbidity_CTD
-      - sea_water_practical_salinity
-      - sea_water_temperature
+      units: *id012
+      variables: *id013
     output_instance: pandas:DataFrame
     reader: intake.readers.convert:Pipeline
     user_parameters: {}
   ctd_station_HV12:
     kwargs:
-      out_instances:
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
+      out_instances: *id006
       steps:
       - - '{data(8a71fada887f946d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - method_name: assign
-          time: '{data(9e0be2c0d654aa60)}'
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Year_UTC
-          - Month_UTC
-          - Day_UTC
-          - Start_time_UTC
-          method_name: drop
+      - *id007
+      - *id008
       - - '{func(intake.readers.transform:Method)}'
         - []
         - args:
           - Station_name == 'HV12'
           method_name: query
     metadata:
-      axes:
-        T: time
-        X: Longitude
-        Y: Latitude
-        Z: Depth
+      axes: *id009
       dataset_page: https://www.seanoe.org/data/00993/110439/
       depth_convention:
         origin: surface
@@ -621,106 +399,31 @@ entries:
       geospatial_vertical_min: 1.0
       lon_convention: -180-180
       period: point
-      qc:
-        flag_definitions:
-          2: good
-          3: questionable
-          4: bad
-          6: replicates
-          9: missing
-        flag_to_qartod:
-          2: GOOD
-          3: SUSPECT
-          4: FAIL
-          6: GOOD
-          9: MISSING
-        flags:
-          Fluor_CTD_flag: Fluor_CTD
-          Oxygen_CTD_flag: Oxygen_CTD
-          PAR_CTD_flag: PAR_CTD
-          Salinity_CTD_flag: Salinity_CTD
-          TEMP_flag: Temperature_CTD
-          Turbidity_CTD_flag: Turbidity_CTD
-        keep:
-        - GOOD
-        scheme: woce_bottle
-        scheme_source: file header comment row (row 24); doi:10.17882/110439
-      standard_names:
-        CTDPRES: CTDPRES
-        Cruise_ID: Cruise_ID
-        Depth_bottom: Depth_bottom
-        Exp_ID: Exp_ID
-        Fluor_CTD: Fluor_CTD
-        Oxygen_CTD: Oxygen_CTD
-        PAR_CTD: PAR_CTD
-        Salinity_CTD: sea_water_practical_salinity
-        Station_ID: Station_ID
-        Station_name: Station_name
-        Temperature_CTD: sea_water_temperature
-        Turbidity_CTD: Turbidity_CTD
+      qc: *id010
+      standard_names: *id011
       time_coverage_end: '2025-04-28'
       time_coverage_start: '2024-04-04'
-      units:
-        CTDPRES: dbar
-        Depth: m
-        Depth_bottom: m
-        Fluor_CTD: mg/m^3
-        Oxygen_CTD: mL/L
-        PAR_CTD: umol photons/m^2/sec
-        Salinity_CTD: PSU
-        Start_time_UTC: hh:mm
-        Temperature_CTD: deg_C
-        Turbidity_CTD: NTU
-      variables:
-      - CTDPRES
-      - Cruise_ID
-      - Depth_bottom
-      - Exp_ID
-      - Fluor_CTD
-      - Oxygen_CTD
-      - PAR_CTD
-      - Station_ID
-      - Station_name
-      - Turbidity_CTD
-      - sea_water_practical_salinity
-      - sea_water_temperature
+      units: *id012
+      variables: *id013
     output_instance: pandas:DataFrame
     reader: intake.readers.convert:Pipeline
     user_parameters: {}
   ctd_station_HV2:
     kwargs:
-      out_instances:
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
+      out_instances: *id006
       steps:
       - - '{data(8a71fada887f946d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - method_name: assign
-          time: '{data(9e0be2c0d654aa60)}'
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Year_UTC
-          - Month_UTC
-          - Day_UTC
-          - Start_time_UTC
-          method_name: drop
+      - *id007
+      - *id008
       - - '{func(intake.readers.transform:Method)}'
         - []
         - args:
           - Station_name == 'HV2'
           method_name: query
     metadata:
-      axes:
-        T: time
-        X: Longitude
-        Y: Latitude
-        Z: Depth
+      axes: *id009
       dataset_page: https://www.seanoe.org/data/00993/110439/
       depth_convention:
         origin: surface
@@ -735,106 +438,31 @@ entries:
       geospatial_vertical_min: 1.0
       lon_convention: -180-180
       period: point
-      qc:
-        flag_definitions:
-          2: good
-          3: questionable
-          4: bad
-          6: replicates
-          9: missing
-        flag_to_qartod:
-          2: GOOD
-          3: SUSPECT
-          4: FAIL
-          6: GOOD
-          9: MISSING
-        flags:
-          Fluor_CTD_flag: Fluor_CTD
-          Oxygen_CTD_flag: Oxygen_CTD
-          PAR_CTD_flag: PAR_CTD
-          Salinity_CTD_flag: Salinity_CTD
-          TEMP_flag: Temperature_CTD
-          Turbidity_CTD_flag: Turbidity_CTD
-        keep:
-        - GOOD
-        scheme: woce_bottle
-        scheme_source: file header comment row (row 24); doi:10.17882/110439
-      standard_names:
-        CTDPRES: CTDPRES
-        Cruise_ID: Cruise_ID
-        Depth_bottom: Depth_bottom
-        Exp_ID: Exp_ID
-        Fluor_CTD: Fluor_CTD
-        Oxygen_CTD: Oxygen_CTD
-        PAR_CTD: PAR_CTD
-        Salinity_CTD: sea_water_practical_salinity
-        Station_ID: Station_ID
-        Station_name: Station_name
-        Temperature_CTD: sea_water_temperature
-        Turbidity_CTD: Turbidity_CTD
+      qc: *id010
+      standard_names: *id011
       time_coverage_end: '2024-04-16'
       time_coverage_start: '2024-04-04'
-      units:
-        CTDPRES: dbar
-        Depth: m
-        Depth_bottom: m
-        Fluor_CTD: mg/m^3
-        Oxygen_CTD: mL/L
-        PAR_CTD: umol photons/m^2/sec
-        Salinity_CTD: PSU
-        Start_time_UTC: hh:mm
-        Temperature_CTD: deg_C
-        Turbidity_CTD: NTU
-      variables:
-      - CTDPRES
-      - Cruise_ID
-      - Depth_bottom
-      - Exp_ID
-      - Fluor_CTD
-      - Oxygen_CTD
-      - PAR_CTD
-      - Station_ID
-      - Station_name
-      - Turbidity_CTD
-      - sea_water_practical_salinity
-      - sea_water_temperature
+      units: *id012
+      variables: *id013
     output_instance: pandas:DataFrame
     reader: intake.readers.convert:Pipeline
     user_parameters: {}
   ctd_station_HV3:
     kwargs:
-      out_instances:
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
+      out_instances: *id006
       steps:
       - - '{data(8a71fada887f946d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - method_name: assign
-          time: '{data(9e0be2c0d654aa60)}'
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Year_UTC
-          - Month_UTC
-          - Day_UTC
-          - Start_time_UTC
-          method_name: drop
+      - *id007
+      - *id008
       - - '{func(intake.readers.transform:Method)}'
         - []
         - args:
           - Station_name == 'HV3'
           method_name: query
     metadata:
-      axes:
-        T: time
-        X: Longitude
-        Y: Latitude
-        Z: Depth
+      axes: *id009
       dataset_page: https://www.seanoe.org/data/00993/110439/
       depth_convention:
         origin: surface
@@ -849,106 +477,31 @@ entries:
       geospatial_vertical_min: 1.0
       lon_convention: -180-180
       period: point
-      qc:
-        flag_definitions:
-          2: good
-          3: questionable
-          4: bad
-          6: replicates
-          9: missing
-        flag_to_qartod:
-          2: GOOD
-          3: SUSPECT
-          4: FAIL
-          6: GOOD
-          9: MISSING
-        flags:
-          Fluor_CTD_flag: Fluor_CTD
-          Oxygen_CTD_flag: Oxygen_CTD
-          PAR_CTD_flag: PAR_CTD
-          Salinity_CTD_flag: Salinity_CTD
-          TEMP_flag: Temperature_CTD
-          Turbidity_CTD_flag: Turbidity_CTD
-        keep:
-        - GOOD
-        scheme: woce_bottle
-        scheme_source: file header comment row (row 24); doi:10.17882/110439
-      standard_names:
-        CTDPRES: CTDPRES
-        Cruise_ID: Cruise_ID
-        Depth_bottom: Depth_bottom
-        Exp_ID: Exp_ID
-        Fluor_CTD: Fluor_CTD
-        Oxygen_CTD: Oxygen_CTD
-        PAR_CTD: PAR_CTD
-        Salinity_CTD: sea_water_practical_salinity
-        Station_ID: Station_ID
-        Station_name: Station_name
-        Temperature_CTD: sea_water_temperature
-        Turbidity_CTD: Turbidity_CTD
+      qc: *id010
+      standard_names: *id011
       time_coverage_end: '2025-04-28'
       time_coverage_start: '2024-04-04'
-      units:
-        CTDPRES: dbar
-        Depth: m
-        Depth_bottom: m
-        Fluor_CTD: mg/m^3
-        Oxygen_CTD: mL/L
-        PAR_CTD: umol photons/m^2/sec
-        Salinity_CTD: PSU
-        Start_time_UTC: hh:mm
-        Temperature_CTD: deg_C
-        Turbidity_CTD: NTU
-      variables:
-      - CTDPRES
-      - Cruise_ID
-      - Depth_bottom
-      - Exp_ID
-      - Fluor_CTD
-      - Oxygen_CTD
-      - PAR_CTD
-      - Station_ID
-      - Station_name
-      - Turbidity_CTD
-      - sea_water_practical_salinity
-      - sea_water_temperature
+      units: *id012
+      variables: *id013
     output_instance: pandas:DataFrame
     reader: intake.readers.convert:Pipeline
     user_parameters: {}
   ctd_station_HV4:
     kwargs:
-      out_instances:
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
+      out_instances: *id006
       steps:
       - - '{data(8a71fada887f946d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - method_name: assign
-          time: '{data(9e0be2c0d654aa60)}'
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Year_UTC
-          - Month_UTC
-          - Day_UTC
-          - Start_time_UTC
-          method_name: drop
+      - *id007
+      - *id008
       - - '{func(intake.readers.transform:Method)}'
         - []
         - args:
           - Station_name == 'HV4'
           method_name: query
     metadata:
-      axes:
-        T: time
-        X: Longitude
-        Y: Latitude
-        Z: Depth
+      axes: *id009
       dataset_page: https://www.seanoe.org/data/00993/110439/
       depth_convention:
         origin: surface
@@ -963,106 +516,31 @@ entries:
       geospatial_vertical_min: 1.0
       lon_convention: -180-180
       period: point
-      qc:
-        flag_definitions:
-          2: good
-          3: questionable
-          4: bad
-          6: replicates
-          9: missing
-        flag_to_qartod:
-          2: GOOD
-          3: SUSPECT
-          4: FAIL
-          6: GOOD
-          9: MISSING
-        flags:
-          Fluor_CTD_flag: Fluor_CTD
-          Oxygen_CTD_flag: Oxygen_CTD
-          PAR_CTD_flag: PAR_CTD
-          Salinity_CTD_flag: Salinity_CTD
-          TEMP_flag: Temperature_CTD
-          Turbidity_CTD_flag: Turbidity_CTD
-        keep:
-        - GOOD
-        scheme: woce_bottle
-        scheme_source: file header comment row (row 24); doi:10.17882/110439
-      standard_names:
-        CTDPRES: CTDPRES
-        Cruise_ID: Cruise_ID
-        Depth_bottom: Depth_bottom
-        Exp_ID: Exp_ID
-        Fluor_CTD: Fluor_CTD
-        Oxygen_CTD: Oxygen_CTD
-        PAR_CTD: PAR_CTD
-        Salinity_CTD: sea_water_practical_salinity
-        Station_ID: Station_ID
-        Station_name: Station_name
-        Temperature_CTD: sea_water_temperature
-        Turbidity_CTD: Turbidity_CTD
+      qc: *id010
+      standard_names: *id011
       time_coverage_end: '2025-04-28'
       time_coverage_start: '2024-04-04'
-      units:
-        CTDPRES: dbar
-        Depth: m
-        Depth_bottom: m
-        Fluor_CTD: mg/m^3
-        Oxygen_CTD: mL/L
-        PAR_CTD: umol photons/m^2/sec
-        Salinity_CTD: PSU
-        Start_time_UTC: hh:mm
-        Temperature_CTD: deg_C
-        Turbidity_CTD: NTU
-      variables:
-      - CTDPRES
-      - Cruise_ID
-      - Depth_bottom
-      - Exp_ID
-      - Fluor_CTD
-      - Oxygen_CTD
-      - PAR_CTD
-      - Station_ID
-      - Station_name
-      - Turbidity_CTD
-      - sea_water_practical_salinity
-      - sea_water_temperature
+      units: *id012
+      variables: *id013
     output_instance: pandas:DataFrame
     reader: intake.readers.convert:Pipeline
     user_parameters: {}
   ctd_station_HV5:
     kwargs:
-      out_instances:
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
+      out_instances: *id006
       steps:
       - - '{data(8a71fada887f946d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - method_name: assign
-          time: '{data(9e0be2c0d654aa60)}'
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Year_UTC
-          - Month_UTC
-          - Day_UTC
-          - Start_time_UTC
-          method_name: drop
+      - *id007
+      - *id008
       - - '{func(intake.readers.transform:Method)}'
         - []
         - args:
           - Station_name == 'HV5'
           method_name: query
     metadata:
-      axes:
-        T: time
-        X: Longitude
-        Y: Latitude
-        Z: Depth
+      axes: *id009
       dataset_page: https://www.seanoe.org/data/00993/110439/
       depth_convention:
         origin: surface
@@ -1077,106 +555,31 @@ entries:
       geospatial_vertical_min: 1.0
       lon_convention: -180-180
       period: point
-      qc:
-        flag_definitions:
-          2: good
-          3: questionable
-          4: bad
-          6: replicates
-          9: missing
-        flag_to_qartod:
-          2: GOOD
-          3: SUSPECT
-          4: FAIL
-          6: GOOD
-          9: MISSING
-        flags:
-          Fluor_CTD_flag: Fluor_CTD
-          Oxygen_CTD_flag: Oxygen_CTD
-          PAR_CTD_flag: PAR_CTD
-          Salinity_CTD_flag: Salinity_CTD
-          TEMP_flag: Temperature_CTD
-          Turbidity_CTD_flag: Turbidity_CTD
-        keep:
-        - GOOD
-        scheme: woce_bottle
-        scheme_source: file header comment row (row 24); doi:10.17882/110439
-      standard_names:
-        CTDPRES: CTDPRES
-        Cruise_ID: Cruise_ID
-        Depth_bottom: Depth_bottom
-        Exp_ID: Exp_ID
-        Fluor_CTD: Fluor_CTD
-        Oxygen_CTD: Oxygen_CTD
-        PAR_CTD: PAR_CTD
-        Salinity_CTD: sea_water_practical_salinity
-        Station_ID: Station_ID
-        Station_name: Station_name
-        Temperature_CTD: sea_water_temperature
-        Turbidity_CTD: Turbidity_CTD
+      qc: *id010
+      standard_names: *id011
       time_coverage_end: '2025-04-28'
       time_coverage_start: '2024-04-04'
-      units:
-        CTDPRES: dbar
-        Depth: m
-        Depth_bottom: m
-        Fluor_CTD: mg/m^3
-        Oxygen_CTD: mL/L
-        PAR_CTD: umol photons/m^2/sec
-        Salinity_CTD: PSU
-        Start_time_UTC: hh:mm
-        Temperature_CTD: deg_C
-        Turbidity_CTD: NTU
-      variables:
-      - CTDPRES
-      - Cruise_ID
-      - Depth_bottom
-      - Exp_ID
-      - Fluor_CTD
-      - Oxygen_CTD
-      - PAR_CTD
-      - Station_ID
-      - Station_name
-      - Turbidity_CTD
-      - sea_water_practical_salinity
-      - sea_water_temperature
+      units: *id012
+      variables: *id013
     output_instance: pandas:DataFrame
     reader: intake.readers.convert:Pipeline
     user_parameters: {}
   ctd_station_HV6:
     kwargs:
-      out_instances:
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
+      out_instances: *id006
       steps:
       - - '{data(8a71fada887f946d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - method_name: assign
-          time: '{data(9e0be2c0d654aa60)}'
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Year_UTC
-          - Month_UTC
-          - Day_UTC
-          - Start_time_UTC
-          method_name: drop
+      - *id007
+      - *id008
       - - '{func(intake.readers.transform:Method)}'
         - []
         - args:
           - Station_name == 'HV6'
           method_name: query
     metadata:
-      axes:
-        T: time
-        X: Longitude
-        Y: Latitude
-        Z: Depth
+      axes: *id009
       dataset_page: https://www.seanoe.org/data/00993/110439/
       depth_convention:
         origin: surface
@@ -1191,106 +594,31 @@ entries:
       geospatial_vertical_min: 1.0
       lon_convention: -180-180
       period: point
-      qc:
-        flag_definitions:
-          2: good
-          3: questionable
-          4: bad
-          6: replicates
-          9: missing
-        flag_to_qartod:
-          2: GOOD
-          3: SUSPECT
-          4: FAIL
-          6: GOOD
-          9: MISSING
-        flags:
-          Fluor_CTD_flag: Fluor_CTD
-          Oxygen_CTD_flag: Oxygen_CTD
-          PAR_CTD_flag: PAR_CTD
-          Salinity_CTD_flag: Salinity_CTD
-          TEMP_flag: Temperature_CTD
-          Turbidity_CTD_flag: Turbidity_CTD
-        keep:
-        - GOOD
-        scheme: woce_bottle
-        scheme_source: file header comment row (row 24); doi:10.17882/110439
-      standard_names:
-        CTDPRES: CTDPRES
-        Cruise_ID: Cruise_ID
-        Depth_bottom: Depth_bottom
-        Exp_ID: Exp_ID
-        Fluor_CTD: Fluor_CTD
-        Oxygen_CTD: Oxygen_CTD
-        PAR_CTD: PAR_CTD
-        Salinity_CTD: sea_water_practical_salinity
-        Station_ID: Station_ID
-        Station_name: Station_name
-        Temperature_CTD: sea_water_temperature
-        Turbidity_CTD: Turbidity_CTD
+      qc: *id010
+      standard_names: *id011
       time_coverage_end: '2025-04-28'
       time_coverage_start: '2024-04-04'
-      units:
-        CTDPRES: dbar
-        Depth: m
-        Depth_bottom: m
-        Fluor_CTD: mg/m^3
-        Oxygen_CTD: mL/L
-        PAR_CTD: umol photons/m^2/sec
-        Salinity_CTD: PSU
-        Start_time_UTC: hh:mm
-        Temperature_CTD: deg_C
-        Turbidity_CTD: NTU
-      variables:
-      - CTDPRES
-      - Cruise_ID
-      - Depth_bottom
-      - Exp_ID
-      - Fluor_CTD
-      - Oxygen_CTD
-      - PAR_CTD
-      - Station_ID
-      - Station_name
-      - Turbidity_CTD
-      - sea_water_practical_salinity
-      - sea_water_temperature
+      units: *id012
+      variables: *id013
     output_instance: pandas:DataFrame
     reader: intake.readers.convert:Pipeline
     user_parameters: {}
   ctd_station_HV7:
     kwargs:
-      out_instances:
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
+      out_instances: *id006
       steps:
       - - '{data(8a71fada887f946d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - method_name: assign
-          time: '{data(9e0be2c0d654aa60)}'
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Year_UTC
-          - Month_UTC
-          - Day_UTC
-          - Start_time_UTC
-          method_name: drop
+      - *id007
+      - *id008
       - - '{func(intake.readers.transform:Method)}'
         - []
         - args:
           - Station_name == 'HV7'
           method_name: query
     metadata:
-      axes:
-        T: time
-        X: Longitude
-        Y: Latitude
-        Z: Depth
+      axes: *id009
       dataset_page: https://www.seanoe.org/data/00993/110439/
       depth_convention:
         origin: surface
@@ -1305,106 +633,31 @@ entries:
       geospatial_vertical_min: 1.0
       lon_convention: -180-180
       period: point
-      qc:
-        flag_definitions:
-          2: good
-          3: questionable
-          4: bad
-          6: replicates
-          9: missing
-        flag_to_qartod:
-          2: GOOD
-          3: SUSPECT
-          4: FAIL
-          6: GOOD
-          9: MISSING
-        flags:
-          Fluor_CTD_flag: Fluor_CTD
-          Oxygen_CTD_flag: Oxygen_CTD
-          PAR_CTD_flag: PAR_CTD
-          Salinity_CTD_flag: Salinity_CTD
-          TEMP_flag: Temperature_CTD
-          Turbidity_CTD_flag: Turbidity_CTD
-        keep:
-        - GOOD
-        scheme: woce_bottle
-        scheme_source: file header comment row (row 24); doi:10.17882/110439
-      standard_names:
-        CTDPRES: CTDPRES
-        Cruise_ID: Cruise_ID
-        Depth_bottom: Depth_bottom
-        Exp_ID: Exp_ID
-        Fluor_CTD: Fluor_CTD
-        Oxygen_CTD: Oxygen_CTD
-        PAR_CTD: PAR_CTD
-        Salinity_CTD: sea_water_practical_salinity
-        Station_ID: Station_ID
-        Station_name: Station_name
-        Temperature_CTD: sea_water_temperature
-        Turbidity_CTD: Turbidity_CTD
+      qc: *id010
+      standard_names: *id011
       time_coverage_end: '2025-04-28'
       time_coverage_start: '2024-04-04'
-      units:
-        CTDPRES: dbar
-        Depth: m
-        Depth_bottom: m
-        Fluor_CTD: mg/m^3
-        Oxygen_CTD: mL/L
-        PAR_CTD: umol photons/m^2/sec
-        Salinity_CTD: PSU
-        Start_time_UTC: hh:mm
-        Temperature_CTD: deg_C
-        Turbidity_CTD: NTU
-      variables:
-      - CTDPRES
-      - Cruise_ID
-      - Depth_bottom
-      - Exp_ID
-      - Fluor_CTD
-      - Oxygen_CTD
-      - PAR_CTD
-      - Station_ID
-      - Station_name
-      - Turbidity_CTD
-      - sea_water_practical_salinity
-      - sea_water_temperature
+      units: *id012
+      variables: *id013
     output_instance: pandas:DataFrame
     reader: intake.readers.convert:Pipeline
     user_parameters: {}
   ctd_station_HV8:
     kwargs:
-      out_instances:
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
+      out_instances: *id006
       steps:
       - - '{data(8a71fada887f946d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - method_name: assign
-          time: '{data(9e0be2c0d654aa60)}'
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Year_UTC
-          - Month_UTC
-          - Day_UTC
-          - Start_time_UTC
-          method_name: drop
+      - *id007
+      - *id008
       - - '{func(intake.readers.transform:Method)}'
         - []
         - args:
           - Station_name == 'HV8'
           method_name: query
     metadata:
-      axes:
-        T: time
-        X: Longitude
-        Y: Latitude
-        Z: Depth
+      axes: *id009
       dataset_page: https://www.seanoe.org/data/00993/110439/
       depth_convention:
         origin: surface
@@ -1419,106 +672,31 @@ entries:
       geospatial_vertical_min: 1.0
       lon_convention: -180-180
       period: point
-      qc:
-        flag_definitions:
-          2: good
-          3: questionable
-          4: bad
-          6: replicates
-          9: missing
-        flag_to_qartod:
-          2: GOOD
-          3: SUSPECT
-          4: FAIL
-          6: GOOD
-          9: MISSING
-        flags:
-          Fluor_CTD_flag: Fluor_CTD
-          Oxygen_CTD_flag: Oxygen_CTD
-          PAR_CTD_flag: PAR_CTD
-          Salinity_CTD_flag: Salinity_CTD
-          TEMP_flag: Temperature_CTD
-          Turbidity_CTD_flag: Turbidity_CTD
-        keep:
-        - GOOD
-        scheme: woce_bottle
-        scheme_source: file header comment row (row 24); doi:10.17882/110439
-      standard_names:
-        CTDPRES: CTDPRES
-        Cruise_ID: Cruise_ID
-        Depth_bottom: Depth_bottom
-        Exp_ID: Exp_ID
-        Fluor_CTD: Fluor_CTD
-        Oxygen_CTD: Oxygen_CTD
-        PAR_CTD: PAR_CTD
-        Salinity_CTD: sea_water_practical_salinity
-        Station_ID: Station_ID
-        Station_name: Station_name
-        Temperature_CTD: sea_water_temperature
-        Turbidity_CTD: Turbidity_CTD
+      qc: *id010
+      standard_names: *id011
       time_coverage_end: '2025-04-28'
       time_coverage_start: '2024-04-04'
-      units:
-        CTDPRES: dbar
-        Depth: m
-        Depth_bottom: m
-        Fluor_CTD: mg/m^3
-        Oxygen_CTD: mL/L
-        PAR_CTD: umol photons/m^2/sec
-        Salinity_CTD: PSU
-        Start_time_UTC: hh:mm
-        Temperature_CTD: deg_C
-        Turbidity_CTD: NTU
-      variables:
-      - CTDPRES
-      - Cruise_ID
-      - Depth_bottom
-      - Exp_ID
-      - Fluor_CTD
-      - Oxygen_CTD
-      - PAR_CTD
-      - Station_ID
-      - Station_name
-      - Turbidity_CTD
-      - sea_water_practical_salinity
-      - sea_water_temperature
+      units: *id012
+      variables: *id013
     output_instance: pandas:DataFrame
     reader: intake.readers.convert:Pipeline
     user_parameters: {}
   ctd_station_HV9:
     kwargs:
-      out_instances:
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
+      out_instances: *id006
       steps:
       - - '{data(8a71fada887f946d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - method_name: assign
-          time: '{data(9e0be2c0d654aa60)}'
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Year_UTC
-          - Month_UTC
-          - Day_UTC
-          - Start_time_UTC
-          method_name: drop
+      - *id007
+      - *id008
       - - '{func(intake.readers.transform:Method)}'
         - []
         - args:
           - Station_name == 'HV9'
           method_name: query
     metadata:
-      axes:
-        T: time
-        X: Longitude
-        Y: Latitude
-        Z: Depth
+      axes: *id009
       dataset_page: https://www.seanoe.org/data/00993/110439/
       depth_convention:
         origin: surface
@@ -1533,69 +711,12 @@ entries:
       geospatial_vertical_min: 1.0
       lon_convention: -180-180
       period: point
-      qc:
-        flag_definitions:
-          2: good
-          3: questionable
-          4: bad
-          6: replicates
-          9: missing
-        flag_to_qartod:
-          2: GOOD
-          3: SUSPECT
-          4: FAIL
-          6: GOOD
-          9: MISSING
-        flags:
-          Fluor_CTD_flag: Fluor_CTD
-          Oxygen_CTD_flag: Oxygen_CTD
-          PAR_CTD_flag: PAR_CTD
-          Salinity_CTD_flag: Salinity_CTD
-          TEMP_flag: Temperature_CTD
-          Turbidity_CTD_flag: Turbidity_CTD
-        keep:
-        - GOOD
-        scheme: woce_bottle
-        scheme_source: file header comment row (row 24); doi:10.17882/110439
-      standard_names:
-        CTDPRES: CTDPRES
-        Cruise_ID: Cruise_ID
-        Depth_bottom: Depth_bottom
-        Exp_ID: Exp_ID
-        Fluor_CTD: Fluor_CTD
-        Oxygen_CTD: Oxygen_CTD
-        PAR_CTD: PAR_CTD
-        Salinity_CTD: sea_water_practical_salinity
-        Station_ID: Station_ID
-        Station_name: Station_name
-        Temperature_CTD: sea_water_temperature
-        Turbidity_CTD: Turbidity_CTD
+      qc: *id010
+      standard_names: *id011
       time_coverage_end: '2025-04-28'
       time_coverage_start: '2024-04-04'
-      units:
-        CTDPRES: dbar
-        Depth: m
-        Depth_bottom: m
-        Fluor_CTD: mg/m^3
-        Oxygen_CTD: mL/L
-        PAR_CTD: umol photons/m^2/sec
-        Salinity_CTD: PSU
-        Start_time_UTC: hh:mm
-        Temperature_CTD: deg_C
-        Turbidity_CTD: NTU
-      variables:
-      - CTDPRES
-      - Cruise_ID
-      - Depth_bottom
-      - Exp_ID
-      - Fluor_CTD
-      - Oxygen_CTD
-      - PAR_CTD
-      - Station_ID
-      - Station_name
-      - Turbidity_CTD
-      - sea_water_practical_salinity
-      - sea_water_temperature
+      units: *id012
+      variables: *id013
     output_instance: pandas:DataFrame
     reader: intake.readers.convert:Pipeline
     user_parameters: {}
@@ -1608,19 +729,7 @@ metadata:
   geospatial_lon_min: -21.9895
   geospatial_vertical_max: 82.0
   geospatial_vertical_min: 1.0
-  standard_names:
-  - CTDPRES
-  - Cruise_ID
-  - Depth_bottom
-  - Exp_ID
-  - Fluor_CTD
-  - Oxygen_CTD
-  - PAR_CTD
-  - Station_ID
-  - Station_name
-  - Turbidity_CTD
-  - sea_water_practical_salinity
-  - sea_water_temperature
+  standard_names: *id013
   time_coverage_end: '2025-04-28'
   time_coverage_start: '2024-04-04'
   title: Iceland CTD repeat-visit stations

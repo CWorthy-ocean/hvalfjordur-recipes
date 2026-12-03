@@ -24,7 +24,7 @@ data:
 entries:
   32ff5111da69ebfc:
     kwargs:
-      out_instances:
+      out_instances: &id002
       - pandas:DataFrame
       - pandas:DataFrame
       - pandas:DataFrame
@@ -37,7 +37,8 @@ entries:
       - - '{data(e2ebab24c09bd87d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
+      - &id001
+        - '{func(intake.readers.transform:Method)}'
         - []
         - columns:
             Day_UTC: day
@@ -47,7 +48,8 @@ entries:
       - - '{func(intake.readers.transform:GetItem)}'
         - - Start_time_UTC
         - {}
-      - - '{func(intake.readers.transform:Method)}'
+      - &id003
+        - '{func(intake.readers.transform:Method)}'
         - []
         - args:
           - '{func(builtins:str)}'
@@ -55,7 +57,8 @@ entries:
       - - '{func(intake.readers.transform:Method)}'
         - []
         - method_name: str
-      - - '{func(intake.readers.transform:Method)}'
+      - &id004
+        - '{func(intake.readers.transform:Method)}'
         - []
         - args:
           - ':'
@@ -64,7 +67,8 @@ entries:
       - - '{func(intake.readers.transform:GetItem)}'
         - - 0
         - {}
-      - - '{func(intake.readers.transform:Method)}'
+      - &id005
+        - '{func(intake.readers.transform:Method)}'
         - []
         - args:
           - '{func(builtins:int)}'
@@ -75,7 +79,7 @@ entries:
     user_parameters: {}
   c11eede1a0add55c:
     kwargs:
-      out_instances:
+      out_instances: &id006
       - pandas:DataFrame
       - pandas:DataFrame
       - pandas:DataFrame
@@ -85,13 +89,7 @@ entries:
       - - '{data(e2ebab24c09bd87d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-            Day_UTC: day
-            Month_UTC: month
-            Year_UTC: year
-          method_name: rename
+      - *id001
       - - '{func(intake.readers.transform:Method)}'
         - []
         - hour: '{data(32ff5111da69ebfc)}'
@@ -115,72 +113,42 @@ entries:
     user_parameters: {}
   c3da9e4dd8a3fa18:
     kwargs:
-      out_instances:
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
+      out_instances: *id002
       steps:
       - - '{data(e2ebab24c09bd87d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-            Day_UTC: day
-            Month_UTC: month
-            Year_UTC: year
-          method_name: rename
+      - *id001
       - - '{func(intake.readers.transform:GetItem)}'
         - - Start_time_UTC
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - '{func(builtins:str)}'
-          method_name: astype
+      - *id003
       - - '{func(intake.readers.transform:Method)}'
         - []
         - method_name: str
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - ':'
-          expand: true
-          method_name: split
+      - *id004
       - - '{func(intake.readers.transform:GetItem)}'
         - - 2
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - '{func(builtins:int)}'
-          method_name: astype
+      - *id005
     metadata: {}
     output_instance: pandas:DataFrame
     reader: intake.readers.convert:Pipeline
     user_parameters: {}
   discrete_sample_HV1:
     kwargs:
-      out_instances:
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
+      out_instances: *id006
       steps:
       - - '{data(e2ebab24c09bd87d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
+      - &id007
+        - '{func(intake.readers.transform:Method)}'
         - []
         - method_name: assign
           time: '{data(c11eede1a0add55c)}'
-      - - '{func(intake.readers.transform:Method)}'
+      - &id008
+        - '{func(intake.readers.transform:Method)}'
         - []
         - columns:
           - Year_UTC
@@ -188,7 +156,8 @@ entries:
           - Day_UTC
           - Start_time_UTC
           method_name: drop
-      - - '{func(intake.readers.transform:Method)}'
+      - &id009
+        - '{func(intake.readers.transform:Method)}'
         - []
         - columns:
           - Salinity
@@ -202,7 +171,7 @@ entries:
           - Station_name == 'HV1'
           method_name: query
     metadata:
-      axes:
+      axes: &id010
         T: time
         X: Longitude
         Y: Latitude
@@ -221,7 +190,7 @@ entries:
       geospatial_vertical_min: 1.0
       lon_convention: -180-180
       period: point
-      qc:
+      qc: &id011
         flag_definitions:
           2: good
           3: questionable
@@ -248,7 +217,7 @@ entries:
         keep:
         - GOOD
         scheme: woce_bottle
-      standard_names:
+      standard_names: &id012
         Ammonium: mole_concentration_of_ammonium_in_sea_water
         CTDPRES: CTDPRES
         Ciliate: Ciliate
@@ -274,7 +243,7 @@ entries:
         phaeo: phaeo
       time_coverage_end: '2025-04-28'
       time_coverage_start: '2024-04-04'
-      units:
+      units: &id013
         Ammonium: umol/L
         CTDPRES: dbar
         Ciliate: cells/L
@@ -298,7 +267,7 @@ entries:
         chl_a: ug/L
         pH_T_measured: '1'
         phaeo: ug/L
-      variables:
+      variables: &id014
       - CTDPRES
       - Ciliate
       - Cruise_ID
@@ -327,47 +296,21 @@ entries:
     user_parameters: {}
   discrete_sample_HV10:
     kwargs:
-      out_instances:
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
+      out_instances: *id006
       steps:
       - - '{data(e2ebab24c09bd87d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - method_name: assign
-          time: '{data(c11eede1a0add55c)}'
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Year_UTC
-          - Month_UTC
-          - Day_UTC
-          - Start_time_UTC
-          method_name: drop
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Salinity
-          - Salinity_flag
-          - Oxygen
-          - Oxygen_flag
-          method_name: drop
+      - *id007
+      - *id008
+      - *id009
       - - '{func(intake.readers.transform:Method)}'
         - []
         - args:
           - Station_name == 'HV10'
           method_name: query
     metadata:
-      axes:
-        T: time
-        X: Longitude
-        Y: Latitude
-        Z: Depth
+      axes: *id010
       dataset_page: https://www.seanoe.org/data/00992/110401/
       depth_convention:
         origin: surface
@@ -382,153 +325,32 @@ entries:
       geospatial_vertical_min: 1.0
       lon_convention: -180-180
       period: point
-      qc:
-        flag_definitions:
-          2: good
-          3: questionable
-          4: bad
-          6: replicates
-          9: missing
-        flag_to_qartod:
-          2: GOOD
-          3: SUSPECT
-          4: FAIL
-          6: GOOD
-          9: MISSING
-        flags:
-          Ammonium_flag: Ammonium
-          DIC_flag: DIC
-          Nitrate_and_Nitrite_flag: Nitrate_and_Nitrite
-          Oxygen_CTD_flag: Oxygen_CTD
-          Phosphate_flag: Phosphate
-          Salinity_CTD_flag: Salinity_CTD
-          Silicate_flag: Silicate
-          TA_flag: TA
-          TEMP_flag: Temperature_CTD
-          pH_flag: pH_T_measured
-        keep:
-        - GOOD
-        scheme: woce_bottle
-      standard_names:
-        Ammonium: mole_concentration_of_ammonium_in_sea_water
-        CTDPRES: CTDPRES
-        Ciliate: Ciliate
-        Cruise_ID: Cruise_ID
-        DIC: mole_concentration_of_dissolved_inorganic_carbon_in_sea_water
-        Depth_bottom: Depth_bottom
-        Diatom: Diatom
-        Dinoflagellate: Dinoflagellate
-        Exp_ID: Exp_ID
-        Nitrate_and_Nitrite: mole_concentration_of_nitrate_and_nitrite_in_sea_water
-        Oxygen_CTD: Oxygen_CTD
-        Phosphate: mole_concentration_of_phosphate_in_sea_water
-        Salinity_CTD: sea_water_practical_salinity
-        Silicate: mole_concentration_of_silicate_in_sea_water
-        Station_ID: Station_ID
-        Station_name: Station_name
-        TA: sea_water_alkalinity_expressed_as_mole_equivalent
-        TEMP_PH: TEMP_PH
-        Temperature_CTD: sea_water_temperature
-        Total: Total
-        chl_a: chl_a
-        pH_T_measured: pH_T_measured
-        phaeo: phaeo
+      qc: *id011
+      standard_names: *id012
       time_coverage_end: '2025-04-28'
       time_coverage_start: '2024-04-04'
-      units:
-        Ammonium: umol/L
-        CTDPRES: dbar
-        Ciliate: cells/L
-        DIC: umol/kg
-        Depth: m
-        Depth_bottom: m
-        Diatom: cells/L
-        Dinoflagellate: cells/L
-        Nitrate_and_Nitrite: umol/L
-        Oxygen: mL/L
-        Oxygen_CTD: mL/L
-        Phosphate: umol/L
-        Salinity: PSU
-        Salinity_CTD: PSU
-        Silicate: umol/L
-        Start_time_UTC: hh:mm:ss
-        TA: umol/kg
-        TEMP_PH: deg_C
-        Temperature_CTD: deg_C
-        Total: cells/L
-        chl_a: ug/L
-        pH_T_measured: '1'
-        phaeo: ug/L
-      variables:
-      - CTDPRES
-      - Ciliate
-      - Cruise_ID
-      - Depth_bottom
-      - Diatom
-      - Dinoflagellate
-      - Exp_ID
-      - Oxygen_CTD
-      - Station_ID
-      - Station_name
-      - TEMP_PH
-      - Total
-      - chl_a
-      - mole_concentration_of_ammonium_in_sea_water
-      - mole_concentration_of_dissolved_inorganic_carbon_in_sea_water
-      - mole_concentration_of_nitrate_and_nitrite_in_sea_water
-      - mole_concentration_of_phosphate_in_sea_water
-      - mole_concentration_of_silicate_in_sea_water
-      - pH_T_measured
-      - phaeo
-      - sea_water_alkalinity_expressed_as_mole_equivalent
-      - sea_water_practical_salinity
-      - sea_water_temperature
+      units: *id013
+      variables: *id014
     output_instance: pandas:DataFrame
     reader: intake.readers.convert:Pipeline
     user_parameters: {}
   discrete_sample_HV11:
     kwargs:
-      out_instances:
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
+      out_instances: *id006
       steps:
       - - '{data(e2ebab24c09bd87d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - method_name: assign
-          time: '{data(c11eede1a0add55c)}'
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Year_UTC
-          - Month_UTC
-          - Day_UTC
-          - Start_time_UTC
-          method_name: drop
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Salinity
-          - Salinity_flag
-          - Oxygen
-          - Oxygen_flag
-          method_name: drop
+      - *id007
+      - *id008
+      - *id009
       - - '{func(intake.readers.transform:Method)}'
         - []
         - args:
           - Station_name == 'HV11'
           method_name: query
     metadata:
-      axes:
-        T: time
-        X: Longitude
-        Y: Latitude
-        Z: Depth
+      axes: *id010
       dataset_page: https://www.seanoe.org/data/00992/110401/
       depth_convention:
         origin: surface
@@ -543,153 +365,32 @@ entries:
       geospatial_vertical_min: 15.0
       lon_convention: -180-180
       period: point
-      qc:
-        flag_definitions:
-          2: good
-          3: questionable
-          4: bad
-          6: replicates
-          9: missing
-        flag_to_qartod:
-          2: GOOD
-          3: SUSPECT
-          4: FAIL
-          6: GOOD
-          9: MISSING
-        flags:
-          Ammonium_flag: Ammonium
-          DIC_flag: DIC
-          Nitrate_and_Nitrite_flag: Nitrate_and_Nitrite
-          Oxygen_CTD_flag: Oxygen_CTD
-          Phosphate_flag: Phosphate
-          Salinity_CTD_flag: Salinity_CTD
-          Silicate_flag: Silicate
-          TA_flag: TA
-          TEMP_flag: Temperature_CTD
-          pH_flag: pH_T_measured
-        keep:
-        - GOOD
-        scheme: woce_bottle
-      standard_names:
-        Ammonium: mole_concentration_of_ammonium_in_sea_water
-        CTDPRES: CTDPRES
-        Ciliate: Ciliate
-        Cruise_ID: Cruise_ID
-        DIC: mole_concentration_of_dissolved_inorganic_carbon_in_sea_water
-        Depth_bottom: Depth_bottom
-        Diatom: Diatom
-        Dinoflagellate: Dinoflagellate
-        Exp_ID: Exp_ID
-        Nitrate_and_Nitrite: mole_concentration_of_nitrate_and_nitrite_in_sea_water
-        Oxygen_CTD: Oxygen_CTD
-        Phosphate: mole_concentration_of_phosphate_in_sea_water
-        Salinity_CTD: sea_water_practical_salinity
-        Silicate: mole_concentration_of_silicate_in_sea_water
-        Station_ID: Station_ID
-        Station_name: Station_name
-        TA: sea_water_alkalinity_expressed_as_mole_equivalent
-        TEMP_PH: TEMP_PH
-        Temperature_CTD: sea_water_temperature
-        Total: Total
-        chl_a: chl_a
-        pH_T_measured: pH_T_measured
-        phaeo: phaeo
+      qc: *id011
+      standard_names: *id012
       time_coverage_end: '2024-05-13'
       time_coverage_start: '2024-04-04'
-      units:
-        Ammonium: umol/L
-        CTDPRES: dbar
-        Ciliate: cells/L
-        DIC: umol/kg
-        Depth: m
-        Depth_bottom: m
-        Diatom: cells/L
-        Dinoflagellate: cells/L
-        Nitrate_and_Nitrite: umol/L
-        Oxygen: mL/L
-        Oxygen_CTD: mL/L
-        Phosphate: umol/L
-        Salinity: PSU
-        Salinity_CTD: PSU
-        Silicate: umol/L
-        Start_time_UTC: hh:mm:ss
-        TA: umol/kg
-        TEMP_PH: deg_C
-        Temperature_CTD: deg_C
-        Total: cells/L
-        chl_a: ug/L
-        pH_T_measured: '1'
-        phaeo: ug/L
-      variables:
-      - CTDPRES
-      - Ciliate
-      - Cruise_ID
-      - Depth_bottom
-      - Diatom
-      - Dinoflagellate
-      - Exp_ID
-      - Oxygen_CTD
-      - Station_ID
-      - Station_name
-      - TEMP_PH
-      - Total
-      - chl_a
-      - mole_concentration_of_ammonium_in_sea_water
-      - mole_concentration_of_dissolved_inorganic_carbon_in_sea_water
-      - mole_concentration_of_nitrate_and_nitrite_in_sea_water
-      - mole_concentration_of_phosphate_in_sea_water
-      - mole_concentration_of_silicate_in_sea_water
-      - pH_T_measured
-      - phaeo
-      - sea_water_alkalinity_expressed_as_mole_equivalent
-      - sea_water_practical_salinity
-      - sea_water_temperature
+      units: *id013
+      variables: *id014
     output_instance: pandas:DataFrame
     reader: intake.readers.convert:Pipeline
     user_parameters: {}
   discrete_sample_HV12:
     kwargs:
-      out_instances:
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
+      out_instances: *id006
       steps:
       - - '{data(e2ebab24c09bd87d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - method_name: assign
-          time: '{data(c11eede1a0add55c)}'
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Year_UTC
-          - Month_UTC
-          - Day_UTC
-          - Start_time_UTC
-          method_name: drop
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Salinity
-          - Salinity_flag
-          - Oxygen
-          - Oxygen_flag
-          method_name: drop
+      - *id007
+      - *id008
+      - *id009
       - - '{func(intake.readers.transform:Method)}'
         - []
         - args:
           - Station_name == 'HV12'
           method_name: query
     metadata:
-      axes:
-        T: time
-        X: Longitude
-        Y: Latitude
-        Z: Depth
+      axes: *id010
       dataset_page: https://www.seanoe.org/data/00992/110401/
       depth_convention:
         origin: surface
@@ -704,153 +405,32 @@ entries:
       geospatial_vertical_min: 1.0
       lon_convention: -180-180
       period: point
-      qc:
-        flag_definitions:
-          2: good
-          3: questionable
-          4: bad
-          6: replicates
-          9: missing
-        flag_to_qartod:
-          2: GOOD
-          3: SUSPECT
-          4: FAIL
-          6: GOOD
-          9: MISSING
-        flags:
-          Ammonium_flag: Ammonium
-          DIC_flag: DIC
-          Nitrate_and_Nitrite_flag: Nitrate_and_Nitrite
-          Oxygen_CTD_flag: Oxygen_CTD
-          Phosphate_flag: Phosphate
-          Salinity_CTD_flag: Salinity_CTD
-          Silicate_flag: Silicate
-          TA_flag: TA
-          TEMP_flag: Temperature_CTD
-          pH_flag: pH_T_measured
-        keep:
-        - GOOD
-        scheme: woce_bottle
-      standard_names:
-        Ammonium: mole_concentration_of_ammonium_in_sea_water
-        CTDPRES: CTDPRES
-        Ciliate: Ciliate
-        Cruise_ID: Cruise_ID
-        DIC: mole_concentration_of_dissolved_inorganic_carbon_in_sea_water
-        Depth_bottom: Depth_bottom
-        Diatom: Diatom
-        Dinoflagellate: Dinoflagellate
-        Exp_ID: Exp_ID
-        Nitrate_and_Nitrite: mole_concentration_of_nitrate_and_nitrite_in_sea_water
-        Oxygen_CTD: Oxygen_CTD
-        Phosphate: mole_concentration_of_phosphate_in_sea_water
-        Salinity_CTD: sea_water_practical_salinity
-        Silicate: mole_concentration_of_silicate_in_sea_water
-        Station_ID: Station_ID
-        Station_name: Station_name
-        TA: sea_water_alkalinity_expressed_as_mole_equivalent
-        TEMP_PH: TEMP_PH
-        Temperature_CTD: sea_water_temperature
-        Total: Total
-        chl_a: chl_a
-        pH_T_measured: pH_T_measured
-        phaeo: phaeo
+      qc: *id011
+      standard_names: *id012
       time_coverage_end: '2025-04-28'
       time_coverage_start: '2024-04-04'
-      units:
-        Ammonium: umol/L
-        CTDPRES: dbar
-        Ciliate: cells/L
-        DIC: umol/kg
-        Depth: m
-        Depth_bottom: m
-        Diatom: cells/L
-        Dinoflagellate: cells/L
-        Nitrate_and_Nitrite: umol/L
-        Oxygen: mL/L
-        Oxygen_CTD: mL/L
-        Phosphate: umol/L
-        Salinity: PSU
-        Salinity_CTD: PSU
-        Silicate: umol/L
-        Start_time_UTC: hh:mm:ss
-        TA: umol/kg
-        TEMP_PH: deg_C
-        Temperature_CTD: deg_C
-        Total: cells/L
-        chl_a: ug/L
-        pH_T_measured: '1'
-        phaeo: ug/L
-      variables:
-      - CTDPRES
-      - Ciliate
-      - Cruise_ID
-      - Depth_bottom
-      - Diatom
-      - Dinoflagellate
-      - Exp_ID
-      - Oxygen_CTD
-      - Station_ID
-      - Station_name
-      - TEMP_PH
-      - Total
-      - chl_a
-      - mole_concentration_of_ammonium_in_sea_water
-      - mole_concentration_of_dissolved_inorganic_carbon_in_sea_water
-      - mole_concentration_of_nitrate_and_nitrite_in_sea_water
-      - mole_concentration_of_phosphate_in_sea_water
-      - mole_concentration_of_silicate_in_sea_water
-      - pH_T_measured
-      - phaeo
-      - sea_water_alkalinity_expressed_as_mole_equivalent
-      - sea_water_practical_salinity
-      - sea_water_temperature
+      units: *id013
+      variables: *id014
     output_instance: pandas:DataFrame
     reader: intake.readers.convert:Pipeline
     user_parameters: {}
   discrete_sample_HV2:
     kwargs:
-      out_instances:
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
+      out_instances: *id006
       steps:
       - - '{data(e2ebab24c09bd87d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - method_name: assign
-          time: '{data(c11eede1a0add55c)}'
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Year_UTC
-          - Month_UTC
-          - Day_UTC
-          - Start_time_UTC
-          method_name: drop
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Salinity
-          - Salinity_flag
-          - Oxygen
-          - Oxygen_flag
-          method_name: drop
+      - *id007
+      - *id008
+      - *id009
       - - '{func(intake.readers.transform:Method)}'
         - []
         - args:
           - Station_name == 'HV2'
           method_name: query
     metadata:
-      axes:
-        T: time
-        X: Longitude
-        Y: Latitude
-        Z: Depth
+      axes: *id010
       dataset_page: https://www.seanoe.org/data/00992/110401/
       depth_convention:
         origin: surface
@@ -865,153 +445,32 @@ entries:
       geospatial_vertical_min: 8.0
       lon_convention: -180-180
       period: point
-      qc:
-        flag_definitions:
-          2: good
-          3: questionable
-          4: bad
-          6: replicates
-          9: missing
-        flag_to_qartod:
-          2: GOOD
-          3: SUSPECT
-          4: FAIL
-          6: GOOD
-          9: MISSING
-        flags:
-          Ammonium_flag: Ammonium
-          DIC_flag: DIC
-          Nitrate_and_Nitrite_flag: Nitrate_and_Nitrite
-          Oxygen_CTD_flag: Oxygen_CTD
-          Phosphate_flag: Phosphate
-          Salinity_CTD_flag: Salinity_CTD
-          Silicate_flag: Silicate
-          TA_flag: TA
-          TEMP_flag: Temperature_CTD
-          pH_flag: pH_T_measured
-        keep:
-        - GOOD
-        scheme: woce_bottle
-      standard_names:
-        Ammonium: mole_concentration_of_ammonium_in_sea_water
-        CTDPRES: CTDPRES
-        Ciliate: Ciliate
-        Cruise_ID: Cruise_ID
-        DIC: mole_concentration_of_dissolved_inorganic_carbon_in_sea_water
-        Depth_bottom: Depth_bottom
-        Diatom: Diatom
-        Dinoflagellate: Dinoflagellate
-        Exp_ID: Exp_ID
-        Nitrate_and_Nitrite: mole_concentration_of_nitrate_and_nitrite_in_sea_water
-        Oxygen_CTD: Oxygen_CTD
-        Phosphate: mole_concentration_of_phosphate_in_sea_water
-        Salinity_CTD: sea_water_practical_salinity
-        Silicate: mole_concentration_of_silicate_in_sea_water
-        Station_ID: Station_ID
-        Station_name: Station_name
-        TA: sea_water_alkalinity_expressed_as_mole_equivalent
-        TEMP_PH: TEMP_PH
-        Temperature_CTD: sea_water_temperature
-        Total: Total
-        chl_a: chl_a
-        pH_T_measured: pH_T_measured
-        phaeo: phaeo
+      qc: *id011
+      standard_names: *id012
       time_coverage_end: '2024-04-16'
       time_coverage_start: '2024-04-04'
-      units:
-        Ammonium: umol/L
-        CTDPRES: dbar
-        Ciliate: cells/L
-        DIC: umol/kg
-        Depth: m
-        Depth_bottom: m
-        Diatom: cells/L
-        Dinoflagellate: cells/L
-        Nitrate_and_Nitrite: umol/L
-        Oxygen: mL/L
-        Oxygen_CTD: mL/L
-        Phosphate: umol/L
-        Salinity: PSU
-        Salinity_CTD: PSU
-        Silicate: umol/L
-        Start_time_UTC: hh:mm:ss
-        TA: umol/kg
-        TEMP_PH: deg_C
-        Temperature_CTD: deg_C
-        Total: cells/L
-        chl_a: ug/L
-        pH_T_measured: '1'
-        phaeo: ug/L
-      variables:
-      - CTDPRES
-      - Ciliate
-      - Cruise_ID
-      - Depth_bottom
-      - Diatom
-      - Dinoflagellate
-      - Exp_ID
-      - Oxygen_CTD
-      - Station_ID
-      - Station_name
-      - TEMP_PH
-      - Total
-      - chl_a
-      - mole_concentration_of_ammonium_in_sea_water
-      - mole_concentration_of_dissolved_inorganic_carbon_in_sea_water
-      - mole_concentration_of_nitrate_and_nitrite_in_sea_water
-      - mole_concentration_of_phosphate_in_sea_water
-      - mole_concentration_of_silicate_in_sea_water
-      - pH_T_measured
-      - phaeo
-      - sea_water_alkalinity_expressed_as_mole_equivalent
-      - sea_water_practical_salinity
-      - sea_water_temperature
+      units: *id013
+      variables: *id014
     output_instance: pandas:DataFrame
     reader: intake.readers.convert:Pipeline
     user_parameters: {}
   discrete_sample_HV3:
     kwargs:
-      out_instances:
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
+      out_instances: *id006
       steps:
       - - '{data(e2ebab24c09bd87d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - method_name: assign
-          time: '{data(c11eede1a0add55c)}'
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Year_UTC
-          - Month_UTC
-          - Day_UTC
-          - Start_time_UTC
-          method_name: drop
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Salinity
-          - Salinity_flag
-          - Oxygen
-          - Oxygen_flag
-          method_name: drop
+      - *id007
+      - *id008
+      - *id009
       - - '{func(intake.readers.transform:Method)}'
         - []
         - args:
           - Station_name == 'HV3'
           method_name: query
     metadata:
-      axes:
-        T: time
-        X: Longitude
-        Y: Latitude
-        Z: Depth
+      axes: *id010
       dataset_page: https://www.seanoe.org/data/00992/110401/
       depth_convention:
         origin: surface
@@ -1026,153 +485,32 @@ entries:
       geospatial_vertical_min: 0.0
       lon_convention: -180-180
       period: point
-      qc:
-        flag_definitions:
-          2: good
-          3: questionable
-          4: bad
-          6: replicates
-          9: missing
-        flag_to_qartod:
-          2: GOOD
-          3: SUSPECT
-          4: FAIL
-          6: GOOD
-          9: MISSING
-        flags:
-          Ammonium_flag: Ammonium
-          DIC_flag: DIC
-          Nitrate_and_Nitrite_flag: Nitrate_and_Nitrite
-          Oxygen_CTD_flag: Oxygen_CTD
-          Phosphate_flag: Phosphate
-          Salinity_CTD_flag: Salinity_CTD
-          Silicate_flag: Silicate
-          TA_flag: TA
-          TEMP_flag: Temperature_CTD
-          pH_flag: pH_T_measured
-        keep:
-        - GOOD
-        scheme: woce_bottle
-      standard_names:
-        Ammonium: mole_concentration_of_ammonium_in_sea_water
-        CTDPRES: CTDPRES
-        Ciliate: Ciliate
-        Cruise_ID: Cruise_ID
-        DIC: mole_concentration_of_dissolved_inorganic_carbon_in_sea_water
-        Depth_bottom: Depth_bottom
-        Diatom: Diatom
-        Dinoflagellate: Dinoflagellate
-        Exp_ID: Exp_ID
-        Nitrate_and_Nitrite: mole_concentration_of_nitrate_and_nitrite_in_sea_water
-        Oxygen_CTD: Oxygen_CTD
-        Phosphate: mole_concentration_of_phosphate_in_sea_water
-        Salinity_CTD: sea_water_practical_salinity
-        Silicate: mole_concentration_of_silicate_in_sea_water
-        Station_ID: Station_ID
-        Station_name: Station_name
-        TA: sea_water_alkalinity_expressed_as_mole_equivalent
-        TEMP_PH: TEMP_PH
-        Temperature_CTD: sea_water_temperature
-        Total: Total
-        chl_a: chl_a
-        pH_T_measured: pH_T_measured
-        phaeo: phaeo
+      qc: *id011
+      standard_names: *id012
       time_coverage_end: '2025-04-28'
       time_coverage_start: '2024-04-04'
-      units:
-        Ammonium: umol/L
-        CTDPRES: dbar
-        Ciliate: cells/L
-        DIC: umol/kg
-        Depth: m
-        Depth_bottom: m
-        Diatom: cells/L
-        Dinoflagellate: cells/L
-        Nitrate_and_Nitrite: umol/L
-        Oxygen: mL/L
-        Oxygen_CTD: mL/L
-        Phosphate: umol/L
-        Salinity: PSU
-        Salinity_CTD: PSU
-        Silicate: umol/L
-        Start_time_UTC: hh:mm:ss
-        TA: umol/kg
-        TEMP_PH: deg_C
-        Temperature_CTD: deg_C
-        Total: cells/L
-        chl_a: ug/L
-        pH_T_measured: '1'
-        phaeo: ug/L
-      variables:
-      - CTDPRES
-      - Ciliate
-      - Cruise_ID
-      - Depth_bottom
-      - Diatom
-      - Dinoflagellate
-      - Exp_ID
-      - Oxygen_CTD
-      - Station_ID
-      - Station_name
-      - TEMP_PH
-      - Total
-      - chl_a
-      - mole_concentration_of_ammonium_in_sea_water
-      - mole_concentration_of_dissolved_inorganic_carbon_in_sea_water
-      - mole_concentration_of_nitrate_and_nitrite_in_sea_water
-      - mole_concentration_of_phosphate_in_sea_water
-      - mole_concentration_of_silicate_in_sea_water
-      - pH_T_measured
-      - phaeo
-      - sea_water_alkalinity_expressed_as_mole_equivalent
-      - sea_water_practical_salinity
-      - sea_water_temperature
+      units: *id013
+      variables: *id014
     output_instance: pandas:DataFrame
     reader: intake.readers.convert:Pipeline
     user_parameters: {}
   discrete_sample_HV4:
     kwargs:
-      out_instances:
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
+      out_instances: *id006
       steps:
       - - '{data(e2ebab24c09bd87d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - method_name: assign
-          time: '{data(c11eede1a0add55c)}'
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Year_UTC
-          - Month_UTC
-          - Day_UTC
-          - Start_time_UTC
-          method_name: drop
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Salinity
-          - Salinity_flag
-          - Oxygen
-          - Oxygen_flag
-          method_name: drop
+      - *id007
+      - *id008
+      - *id009
       - - '{func(intake.readers.transform:Method)}'
         - []
         - args:
           - Station_name == 'HV4'
           method_name: query
     metadata:
-      axes:
-        T: time
-        X: Longitude
-        Y: Latitude
-        Z: Depth
+      axes: *id010
       dataset_page: https://www.seanoe.org/data/00992/110401/
       depth_convention:
         origin: surface
@@ -1187,153 +525,32 @@ entries:
       geospatial_vertical_min: 2.0
       lon_convention: -180-180
       period: point
-      qc:
-        flag_definitions:
-          2: good
-          3: questionable
-          4: bad
-          6: replicates
-          9: missing
-        flag_to_qartod:
-          2: GOOD
-          3: SUSPECT
-          4: FAIL
-          6: GOOD
-          9: MISSING
-        flags:
-          Ammonium_flag: Ammonium
-          DIC_flag: DIC
-          Nitrate_and_Nitrite_flag: Nitrate_and_Nitrite
-          Oxygen_CTD_flag: Oxygen_CTD
-          Phosphate_flag: Phosphate
-          Salinity_CTD_flag: Salinity_CTD
-          Silicate_flag: Silicate
-          TA_flag: TA
-          TEMP_flag: Temperature_CTD
-          pH_flag: pH_T_measured
-        keep:
-        - GOOD
-        scheme: woce_bottle
-      standard_names:
-        Ammonium: mole_concentration_of_ammonium_in_sea_water
-        CTDPRES: CTDPRES
-        Ciliate: Ciliate
-        Cruise_ID: Cruise_ID
-        DIC: mole_concentration_of_dissolved_inorganic_carbon_in_sea_water
-        Depth_bottom: Depth_bottom
-        Diatom: Diatom
-        Dinoflagellate: Dinoflagellate
-        Exp_ID: Exp_ID
-        Nitrate_and_Nitrite: mole_concentration_of_nitrate_and_nitrite_in_sea_water
-        Oxygen_CTD: Oxygen_CTD
-        Phosphate: mole_concentration_of_phosphate_in_sea_water
-        Salinity_CTD: sea_water_practical_salinity
-        Silicate: mole_concentration_of_silicate_in_sea_water
-        Station_ID: Station_ID
-        Station_name: Station_name
-        TA: sea_water_alkalinity_expressed_as_mole_equivalent
-        TEMP_PH: TEMP_PH
-        Temperature_CTD: sea_water_temperature
-        Total: Total
-        chl_a: chl_a
-        pH_T_measured: pH_T_measured
-        phaeo: phaeo
+      qc: *id011
+      standard_names: *id012
       time_coverage_end: '2025-04-28'
       time_coverage_start: '2024-04-04'
-      units:
-        Ammonium: umol/L
-        CTDPRES: dbar
-        Ciliate: cells/L
-        DIC: umol/kg
-        Depth: m
-        Depth_bottom: m
-        Diatom: cells/L
-        Dinoflagellate: cells/L
-        Nitrate_and_Nitrite: umol/L
-        Oxygen: mL/L
-        Oxygen_CTD: mL/L
-        Phosphate: umol/L
-        Salinity: PSU
-        Salinity_CTD: PSU
-        Silicate: umol/L
-        Start_time_UTC: hh:mm:ss
-        TA: umol/kg
-        TEMP_PH: deg_C
-        Temperature_CTD: deg_C
-        Total: cells/L
-        chl_a: ug/L
-        pH_T_measured: '1'
-        phaeo: ug/L
-      variables:
-      - CTDPRES
-      - Ciliate
-      - Cruise_ID
-      - Depth_bottom
-      - Diatom
-      - Dinoflagellate
-      - Exp_ID
-      - Oxygen_CTD
-      - Station_ID
-      - Station_name
-      - TEMP_PH
-      - Total
-      - chl_a
-      - mole_concentration_of_ammonium_in_sea_water
-      - mole_concentration_of_dissolved_inorganic_carbon_in_sea_water
-      - mole_concentration_of_nitrate_and_nitrite_in_sea_water
-      - mole_concentration_of_phosphate_in_sea_water
-      - mole_concentration_of_silicate_in_sea_water
-      - pH_T_measured
-      - phaeo
-      - sea_water_alkalinity_expressed_as_mole_equivalent
-      - sea_water_practical_salinity
-      - sea_water_temperature
+      units: *id013
+      variables: *id014
     output_instance: pandas:DataFrame
     reader: intake.readers.convert:Pipeline
     user_parameters: {}
   discrete_sample_HV5:
     kwargs:
-      out_instances:
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
+      out_instances: *id006
       steps:
       - - '{data(e2ebab24c09bd87d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - method_name: assign
-          time: '{data(c11eede1a0add55c)}'
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Year_UTC
-          - Month_UTC
-          - Day_UTC
-          - Start_time_UTC
-          method_name: drop
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Salinity
-          - Salinity_flag
-          - Oxygen
-          - Oxygen_flag
-          method_name: drop
+      - *id007
+      - *id008
+      - *id009
       - - '{func(intake.readers.transform:Method)}'
         - []
         - args:
           - Station_name == 'HV5'
           method_name: query
     metadata:
-      axes:
-        T: time
-        X: Longitude
-        Y: Latitude
-        Z: Depth
+      axes: *id010
       dataset_page: https://www.seanoe.org/data/00992/110401/
       depth_convention:
         origin: surface
@@ -1348,153 +565,32 @@ entries:
       geospatial_vertical_min: 0.0
       lon_convention: -180-180
       period: point
-      qc:
-        flag_definitions:
-          2: good
-          3: questionable
-          4: bad
-          6: replicates
-          9: missing
-        flag_to_qartod:
-          2: GOOD
-          3: SUSPECT
-          4: FAIL
-          6: GOOD
-          9: MISSING
-        flags:
-          Ammonium_flag: Ammonium
-          DIC_flag: DIC
-          Nitrate_and_Nitrite_flag: Nitrate_and_Nitrite
-          Oxygen_CTD_flag: Oxygen_CTD
-          Phosphate_flag: Phosphate
-          Salinity_CTD_flag: Salinity_CTD
-          Silicate_flag: Silicate
-          TA_flag: TA
-          TEMP_flag: Temperature_CTD
-          pH_flag: pH_T_measured
-        keep:
-        - GOOD
-        scheme: woce_bottle
-      standard_names:
-        Ammonium: mole_concentration_of_ammonium_in_sea_water
-        CTDPRES: CTDPRES
-        Ciliate: Ciliate
-        Cruise_ID: Cruise_ID
-        DIC: mole_concentration_of_dissolved_inorganic_carbon_in_sea_water
-        Depth_bottom: Depth_bottom
-        Diatom: Diatom
-        Dinoflagellate: Dinoflagellate
-        Exp_ID: Exp_ID
-        Nitrate_and_Nitrite: mole_concentration_of_nitrate_and_nitrite_in_sea_water
-        Oxygen_CTD: Oxygen_CTD
-        Phosphate: mole_concentration_of_phosphate_in_sea_water
-        Salinity_CTD: sea_water_practical_salinity
-        Silicate: mole_concentration_of_silicate_in_sea_water
-        Station_ID: Station_ID
-        Station_name: Station_name
-        TA: sea_water_alkalinity_expressed_as_mole_equivalent
-        TEMP_PH: TEMP_PH
-        Temperature_CTD: sea_water_temperature
-        Total: Total
-        chl_a: chl_a
-        pH_T_measured: pH_T_measured
-        phaeo: phaeo
+      qc: *id011
+      standard_names: *id012
       time_coverage_end: '2025-04-28'
       time_coverage_start: '2024-04-04'
-      units:
-        Ammonium: umol/L
-        CTDPRES: dbar
-        Ciliate: cells/L
-        DIC: umol/kg
-        Depth: m
-        Depth_bottom: m
-        Diatom: cells/L
-        Dinoflagellate: cells/L
-        Nitrate_and_Nitrite: umol/L
-        Oxygen: mL/L
-        Oxygen_CTD: mL/L
-        Phosphate: umol/L
-        Salinity: PSU
-        Salinity_CTD: PSU
-        Silicate: umol/L
-        Start_time_UTC: hh:mm:ss
-        TA: umol/kg
-        TEMP_PH: deg_C
-        Temperature_CTD: deg_C
-        Total: cells/L
-        chl_a: ug/L
-        pH_T_measured: '1'
-        phaeo: ug/L
-      variables:
-      - CTDPRES
-      - Ciliate
-      - Cruise_ID
-      - Depth_bottom
-      - Diatom
-      - Dinoflagellate
-      - Exp_ID
-      - Oxygen_CTD
-      - Station_ID
-      - Station_name
-      - TEMP_PH
-      - Total
-      - chl_a
-      - mole_concentration_of_ammonium_in_sea_water
-      - mole_concentration_of_dissolved_inorganic_carbon_in_sea_water
-      - mole_concentration_of_nitrate_and_nitrite_in_sea_water
-      - mole_concentration_of_phosphate_in_sea_water
-      - mole_concentration_of_silicate_in_sea_water
-      - pH_T_measured
-      - phaeo
-      - sea_water_alkalinity_expressed_as_mole_equivalent
-      - sea_water_practical_salinity
-      - sea_water_temperature
+      units: *id013
+      variables: *id014
     output_instance: pandas:DataFrame
     reader: intake.readers.convert:Pipeline
     user_parameters: {}
   discrete_sample_HV6:
     kwargs:
-      out_instances:
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
+      out_instances: *id006
       steps:
       - - '{data(e2ebab24c09bd87d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - method_name: assign
-          time: '{data(c11eede1a0add55c)}'
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Year_UTC
-          - Month_UTC
-          - Day_UTC
-          - Start_time_UTC
-          method_name: drop
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Salinity
-          - Salinity_flag
-          - Oxygen
-          - Oxygen_flag
-          method_name: drop
+      - *id007
+      - *id008
+      - *id009
       - - '{func(intake.readers.transform:Method)}'
         - []
         - args:
           - Station_name == 'HV6'
           method_name: query
     metadata:
-      axes:
-        T: time
-        X: Longitude
-        Y: Latitude
-        Z: Depth
+      axes: *id010
       dataset_page: https://www.seanoe.org/data/00992/110401/
       depth_convention:
         origin: surface
@@ -1509,153 +605,32 @@ entries:
       geospatial_vertical_min: 1.0
       lon_convention: -180-180
       period: point
-      qc:
-        flag_definitions:
-          2: good
-          3: questionable
-          4: bad
-          6: replicates
-          9: missing
-        flag_to_qartod:
-          2: GOOD
-          3: SUSPECT
-          4: FAIL
-          6: GOOD
-          9: MISSING
-        flags:
-          Ammonium_flag: Ammonium
-          DIC_flag: DIC
-          Nitrate_and_Nitrite_flag: Nitrate_and_Nitrite
-          Oxygen_CTD_flag: Oxygen_CTD
-          Phosphate_flag: Phosphate
-          Salinity_CTD_flag: Salinity_CTD
-          Silicate_flag: Silicate
-          TA_flag: TA
-          TEMP_flag: Temperature_CTD
-          pH_flag: pH_T_measured
-        keep:
-        - GOOD
-        scheme: woce_bottle
-      standard_names:
-        Ammonium: mole_concentration_of_ammonium_in_sea_water
-        CTDPRES: CTDPRES
-        Ciliate: Ciliate
-        Cruise_ID: Cruise_ID
-        DIC: mole_concentration_of_dissolved_inorganic_carbon_in_sea_water
-        Depth_bottom: Depth_bottom
-        Diatom: Diatom
-        Dinoflagellate: Dinoflagellate
-        Exp_ID: Exp_ID
-        Nitrate_and_Nitrite: mole_concentration_of_nitrate_and_nitrite_in_sea_water
-        Oxygen_CTD: Oxygen_CTD
-        Phosphate: mole_concentration_of_phosphate_in_sea_water
-        Salinity_CTD: sea_water_practical_salinity
-        Silicate: mole_concentration_of_silicate_in_sea_water
-        Station_ID: Station_ID
-        Station_name: Station_name
-        TA: sea_water_alkalinity_expressed_as_mole_equivalent
-        TEMP_PH: TEMP_PH
-        Temperature_CTD: sea_water_temperature
-        Total: Total
-        chl_a: chl_a
-        pH_T_measured: pH_T_measured
-        phaeo: phaeo
+      qc: *id011
+      standard_names: *id012
       time_coverage_end: '2025-04-28'
       time_coverage_start: '2024-04-04'
-      units:
-        Ammonium: umol/L
-        CTDPRES: dbar
-        Ciliate: cells/L
-        DIC: umol/kg
-        Depth: m
-        Depth_bottom: m
-        Diatom: cells/L
-        Dinoflagellate: cells/L
-        Nitrate_and_Nitrite: umol/L
-        Oxygen: mL/L
-        Oxygen_CTD: mL/L
-        Phosphate: umol/L
-        Salinity: PSU
-        Salinity_CTD: PSU
-        Silicate: umol/L
-        Start_time_UTC: hh:mm:ss
-        TA: umol/kg
-        TEMP_PH: deg_C
-        Temperature_CTD: deg_C
-        Total: cells/L
-        chl_a: ug/L
-        pH_T_measured: '1'
-        phaeo: ug/L
-      variables:
-      - CTDPRES
-      - Ciliate
-      - Cruise_ID
-      - Depth_bottom
-      - Diatom
-      - Dinoflagellate
-      - Exp_ID
-      - Oxygen_CTD
-      - Station_ID
-      - Station_name
-      - TEMP_PH
-      - Total
-      - chl_a
-      - mole_concentration_of_ammonium_in_sea_water
-      - mole_concentration_of_dissolved_inorganic_carbon_in_sea_water
-      - mole_concentration_of_nitrate_and_nitrite_in_sea_water
-      - mole_concentration_of_phosphate_in_sea_water
-      - mole_concentration_of_silicate_in_sea_water
-      - pH_T_measured
-      - phaeo
-      - sea_water_alkalinity_expressed_as_mole_equivalent
-      - sea_water_practical_salinity
-      - sea_water_temperature
+      units: *id013
+      variables: *id014
     output_instance: pandas:DataFrame
     reader: intake.readers.convert:Pipeline
     user_parameters: {}
   discrete_sample_HV7:
     kwargs:
-      out_instances:
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
+      out_instances: *id006
       steps:
       - - '{data(e2ebab24c09bd87d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - method_name: assign
-          time: '{data(c11eede1a0add55c)}'
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Year_UTC
-          - Month_UTC
-          - Day_UTC
-          - Start_time_UTC
-          method_name: drop
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Salinity
-          - Salinity_flag
-          - Oxygen
-          - Oxygen_flag
-          method_name: drop
+      - *id007
+      - *id008
+      - *id009
       - - '{func(intake.readers.transform:Method)}'
         - []
         - args:
           - Station_name == 'HV7'
           method_name: query
     metadata:
-      axes:
-        T: time
-        X: Longitude
-        Y: Latitude
-        Z: Depth
+      axes: *id010
       dataset_page: https://www.seanoe.org/data/00992/110401/
       depth_convention:
         origin: surface
@@ -1670,153 +645,32 @@ entries:
       geospatial_vertical_min: 1.0
       lon_convention: -180-180
       period: point
-      qc:
-        flag_definitions:
-          2: good
-          3: questionable
-          4: bad
-          6: replicates
-          9: missing
-        flag_to_qartod:
-          2: GOOD
-          3: SUSPECT
-          4: FAIL
-          6: GOOD
-          9: MISSING
-        flags:
-          Ammonium_flag: Ammonium
-          DIC_flag: DIC
-          Nitrate_and_Nitrite_flag: Nitrate_and_Nitrite
-          Oxygen_CTD_flag: Oxygen_CTD
-          Phosphate_flag: Phosphate
-          Salinity_CTD_flag: Salinity_CTD
-          Silicate_flag: Silicate
-          TA_flag: TA
-          TEMP_flag: Temperature_CTD
-          pH_flag: pH_T_measured
-        keep:
-        - GOOD
-        scheme: woce_bottle
-      standard_names:
-        Ammonium: mole_concentration_of_ammonium_in_sea_water
-        CTDPRES: CTDPRES
-        Ciliate: Ciliate
-        Cruise_ID: Cruise_ID
-        DIC: mole_concentration_of_dissolved_inorganic_carbon_in_sea_water
-        Depth_bottom: Depth_bottom
-        Diatom: Diatom
-        Dinoflagellate: Dinoflagellate
-        Exp_ID: Exp_ID
-        Nitrate_and_Nitrite: mole_concentration_of_nitrate_and_nitrite_in_sea_water
-        Oxygen_CTD: Oxygen_CTD
-        Phosphate: mole_concentration_of_phosphate_in_sea_water
-        Salinity_CTD: sea_water_practical_salinity
-        Silicate: mole_concentration_of_silicate_in_sea_water
-        Station_ID: Station_ID
-        Station_name: Station_name
-        TA: sea_water_alkalinity_expressed_as_mole_equivalent
-        TEMP_PH: TEMP_PH
-        Temperature_CTD: sea_water_temperature
-        Total: Total
-        chl_a: chl_a
-        pH_T_measured: pH_T_measured
-        phaeo: phaeo
+      qc: *id011
+      standard_names: *id012
       time_coverage_end: '2025-04-28'
       time_coverage_start: '2024-04-04'
-      units:
-        Ammonium: umol/L
-        CTDPRES: dbar
-        Ciliate: cells/L
-        DIC: umol/kg
-        Depth: m
-        Depth_bottom: m
-        Diatom: cells/L
-        Dinoflagellate: cells/L
-        Nitrate_and_Nitrite: umol/L
-        Oxygen: mL/L
-        Oxygen_CTD: mL/L
-        Phosphate: umol/L
-        Salinity: PSU
-        Salinity_CTD: PSU
-        Silicate: umol/L
-        Start_time_UTC: hh:mm:ss
-        TA: umol/kg
-        TEMP_PH: deg_C
-        Temperature_CTD: deg_C
-        Total: cells/L
-        chl_a: ug/L
-        pH_T_measured: '1'
-        phaeo: ug/L
-      variables:
-      - CTDPRES
-      - Ciliate
-      - Cruise_ID
-      - Depth_bottom
-      - Diatom
-      - Dinoflagellate
-      - Exp_ID
-      - Oxygen_CTD
-      - Station_ID
-      - Station_name
-      - TEMP_PH
-      - Total
-      - chl_a
-      - mole_concentration_of_ammonium_in_sea_water
-      - mole_concentration_of_dissolved_inorganic_carbon_in_sea_water
-      - mole_concentration_of_nitrate_and_nitrite_in_sea_water
-      - mole_concentration_of_phosphate_in_sea_water
-      - mole_concentration_of_silicate_in_sea_water
-      - pH_T_measured
-      - phaeo
-      - sea_water_alkalinity_expressed_as_mole_equivalent
-      - sea_water_practical_salinity
-      - sea_water_temperature
+      units: *id013
+      variables: *id014
     output_instance: pandas:DataFrame
     reader: intake.readers.convert:Pipeline
     user_parameters: {}
   discrete_sample_HV8:
     kwargs:
-      out_instances:
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
+      out_instances: *id006
       steps:
       - - '{data(e2ebab24c09bd87d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - method_name: assign
-          time: '{data(c11eede1a0add55c)}'
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Year_UTC
-          - Month_UTC
-          - Day_UTC
-          - Start_time_UTC
-          method_name: drop
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Salinity
-          - Salinity_flag
-          - Oxygen
-          - Oxygen_flag
-          method_name: drop
+      - *id007
+      - *id008
+      - *id009
       - - '{func(intake.readers.transform:Method)}'
         - []
         - args:
           - Station_name == 'HV8'
           method_name: query
     metadata:
-      axes:
-        T: time
-        X: Longitude
-        Y: Latitude
-        Z: Depth
+      axes: *id010
       dataset_page: https://www.seanoe.org/data/00992/110401/
       depth_convention:
         origin: surface
@@ -1831,153 +685,32 @@ entries:
       geospatial_vertical_min: 2.0
       lon_convention: -180-180
       period: point
-      qc:
-        flag_definitions:
-          2: good
-          3: questionable
-          4: bad
-          6: replicates
-          9: missing
-        flag_to_qartod:
-          2: GOOD
-          3: SUSPECT
-          4: FAIL
-          6: GOOD
-          9: MISSING
-        flags:
-          Ammonium_flag: Ammonium
-          DIC_flag: DIC
-          Nitrate_and_Nitrite_flag: Nitrate_and_Nitrite
-          Oxygen_CTD_flag: Oxygen_CTD
-          Phosphate_flag: Phosphate
-          Salinity_CTD_flag: Salinity_CTD
-          Silicate_flag: Silicate
-          TA_flag: TA
-          TEMP_flag: Temperature_CTD
-          pH_flag: pH_T_measured
-        keep:
-        - GOOD
-        scheme: woce_bottle
-      standard_names:
-        Ammonium: mole_concentration_of_ammonium_in_sea_water
-        CTDPRES: CTDPRES
-        Ciliate: Ciliate
-        Cruise_ID: Cruise_ID
-        DIC: mole_concentration_of_dissolved_inorganic_carbon_in_sea_water
-        Depth_bottom: Depth_bottom
-        Diatom: Diatom
-        Dinoflagellate: Dinoflagellate
-        Exp_ID: Exp_ID
-        Nitrate_and_Nitrite: mole_concentration_of_nitrate_and_nitrite_in_sea_water
-        Oxygen_CTD: Oxygen_CTD
-        Phosphate: mole_concentration_of_phosphate_in_sea_water
-        Salinity_CTD: sea_water_practical_salinity
-        Silicate: mole_concentration_of_silicate_in_sea_water
-        Station_ID: Station_ID
-        Station_name: Station_name
-        TA: sea_water_alkalinity_expressed_as_mole_equivalent
-        TEMP_PH: TEMP_PH
-        Temperature_CTD: sea_water_temperature
-        Total: Total
-        chl_a: chl_a
-        pH_T_measured: pH_T_measured
-        phaeo: phaeo
+      qc: *id011
+      standard_names: *id012
       time_coverage_end: '2025-04-28'
       time_coverage_start: '2024-04-04'
-      units:
-        Ammonium: umol/L
-        CTDPRES: dbar
-        Ciliate: cells/L
-        DIC: umol/kg
-        Depth: m
-        Depth_bottom: m
-        Diatom: cells/L
-        Dinoflagellate: cells/L
-        Nitrate_and_Nitrite: umol/L
-        Oxygen: mL/L
-        Oxygen_CTD: mL/L
-        Phosphate: umol/L
-        Salinity: PSU
-        Salinity_CTD: PSU
-        Silicate: umol/L
-        Start_time_UTC: hh:mm:ss
-        TA: umol/kg
-        TEMP_PH: deg_C
-        Temperature_CTD: deg_C
-        Total: cells/L
-        chl_a: ug/L
-        pH_T_measured: '1'
-        phaeo: ug/L
-      variables:
-      - CTDPRES
-      - Ciliate
-      - Cruise_ID
-      - Depth_bottom
-      - Diatom
-      - Dinoflagellate
-      - Exp_ID
-      - Oxygen_CTD
-      - Station_ID
-      - Station_name
-      - TEMP_PH
-      - Total
-      - chl_a
-      - mole_concentration_of_ammonium_in_sea_water
-      - mole_concentration_of_dissolved_inorganic_carbon_in_sea_water
-      - mole_concentration_of_nitrate_and_nitrite_in_sea_water
-      - mole_concentration_of_phosphate_in_sea_water
-      - mole_concentration_of_silicate_in_sea_water
-      - pH_T_measured
-      - phaeo
-      - sea_water_alkalinity_expressed_as_mole_equivalent
-      - sea_water_practical_salinity
-      - sea_water_temperature
+      units: *id013
+      variables: *id014
     output_instance: pandas:DataFrame
     reader: intake.readers.convert:Pipeline
     user_parameters: {}
   discrete_sample_HV9:
     kwargs:
-      out_instances:
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
+      out_instances: *id006
       steps:
       - - '{data(e2ebab24c09bd87d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - method_name: assign
-          time: '{data(c11eede1a0add55c)}'
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Year_UTC
-          - Month_UTC
-          - Day_UTC
-          - Start_time_UTC
-          method_name: drop
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-          - Salinity
-          - Salinity_flag
-          - Oxygen
-          - Oxygen_flag
-          method_name: drop
+      - *id007
+      - *id008
+      - *id009
       - - '{func(intake.readers.transform:Method)}'
         - []
         - args:
           - Station_name == 'HV9'
           method_name: query
     metadata:
-      axes:
-        T: time
-        X: Longitude
-        Y: Latitude
-        Z: Depth
+      axes: *id010
       dataset_page: https://www.seanoe.org/data/00992/110401/
       depth_convention:
         origin: surface
@@ -1992,107 +725,12 @@ entries:
       geospatial_vertical_min: 1.0
       lon_convention: -180-180
       period: point
-      qc:
-        flag_definitions:
-          2: good
-          3: questionable
-          4: bad
-          6: replicates
-          9: missing
-        flag_to_qartod:
-          2: GOOD
-          3: SUSPECT
-          4: FAIL
-          6: GOOD
-          9: MISSING
-        flags:
-          Ammonium_flag: Ammonium
-          DIC_flag: DIC
-          Nitrate_and_Nitrite_flag: Nitrate_and_Nitrite
-          Oxygen_CTD_flag: Oxygen_CTD
-          Phosphate_flag: Phosphate
-          Salinity_CTD_flag: Salinity_CTD
-          Silicate_flag: Silicate
-          TA_flag: TA
-          TEMP_flag: Temperature_CTD
-          pH_flag: pH_T_measured
-        keep:
-        - GOOD
-        scheme: woce_bottle
-      standard_names:
-        Ammonium: mole_concentration_of_ammonium_in_sea_water
-        CTDPRES: CTDPRES
-        Ciliate: Ciliate
-        Cruise_ID: Cruise_ID
-        DIC: mole_concentration_of_dissolved_inorganic_carbon_in_sea_water
-        Depth_bottom: Depth_bottom
-        Diatom: Diatom
-        Dinoflagellate: Dinoflagellate
-        Exp_ID: Exp_ID
-        Nitrate_and_Nitrite: mole_concentration_of_nitrate_and_nitrite_in_sea_water
-        Oxygen_CTD: Oxygen_CTD
-        Phosphate: mole_concentration_of_phosphate_in_sea_water
-        Salinity_CTD: sea_water_practical_salinity
-        Silicate: mole_concentration_of_silicate_in_sea_water
-        Station_ID: Station_ID
-        Station_name: Station_name
-        TA: sea_water_alkalinity_expressed_as_mole_equivalent
-        TEMP_PH: TEMP_PH
-        Temperature_CTD: sea_water_temperature
-        Total: Total
-        chl_a: chl_a
-        pH_T_measured: pH_T_measured
-        phaeo: phaeo
+      qc: *id011
+      standard_names: *id012
       time_coverage_end: '2025-04-28'
       time_coverage_start: '2024-04-04'
-      units:
-        Ammonium: umol/L
-        CTDPRES: dbar
-        Ciliate: cells/L
-        DIC: umol/kg
-        Depth: m
-        Depth_bottom: m
-        Diatom: cells/L
-        Dinoflagellate: cells/L
-        Nitrate_and_Nitrite: umol/L
-        Oxygen: mL/L
-        Oxygen_CTD: mL/L
-        Phosphate: umol/L
-        Salinity: PSU
-        Salinity_CTD: PSU
-        Silicate: umol/L
-        Start_time_UTC: hh:mm:ss
-        TA: umol/kg
-        TEMP_PH: deg_C
-        Temperature_CTD: deg_C
-        Total: cells/L
-        chl_a: ug/L
-        pH_T_measured: '1'
-        phaeo: ug/L
-      variables:
-      - CTDPRES
-      - Ciliate
-      - Cruise_ID
-      - Depth_bottom
-      - Diatom
-      - Dinoflagellate
-      - Exp_ID
-      - Oxygen_CTD
-      - Station_ID
-      - Station_name
-      - TEMP_PH
-      - Total
-      - chl_a
-      - mole_concentration_of_ammonium_in_sea_water
-      - mole_concentration_of_dissolved_inorganic_carbon_in_sea_water
-      - mole_concentration_of_nitrate_and_nitrite_in_sea_water
-      - mole_concentration_of_phosphate_in_sea_water
-      - mole_concentration_of_silicate_in_sea_water
-      - pH_T_measured
-      - phaeo
-      - sea_water_alkalinity_expressed_as_mole_equivalent
-      - sea_water_practical_salinity
-      - sea_water_temperature
+      units: *id013
+      variables: *id014
     output_instance: pandas:DataFrame
     reader: intake.readers.convert:Pipeline
     user_parameters: {}
@@ -2113,51 +751,24 @@ entries:
     user_parameters: {}
   ecf177211eb0d19a:
     kwargs:
-      out_instances:
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
-      - pandas:DataFrame
+      out_instances: *id002
       steps:
       - - '{data(e2ebab24c09bd87d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - columns:
-            Day_UTC: day
-            Month_UTC: month
-            Year_UTC: year
-          method_name: rename
+      - *id001
       - - '{func(intake.readers.transform:GetItem)}'
         - - Start_time_UTC
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - '{func(builtins:str)}'
-          method_name: astype
+      - *id003
       - - '{func(intake.readers.transform:Method)}'
         - []
         - method_name: str
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - ':'
-          expand: true
-          method_name: split
+      - *id004
       - - '{func(intake.readers.transform:GetItem)}'
         - - 1
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - '{func(builtins:int)}'
-          method_name: astype
+      - *id005
     metadata: {}
     output_instance: pandas:DataFrame
     reader: intake.readers.convert:Pipeline
@@ -2171,30 +782,7 @@ metadata:
   geospatial_lon_min: -21.9895
   geospatial_vertical_max: 81.0
   geospatial_vertical_min: 0.0
-  standard_names:
-  - CTDPRES
-  - Ciliate
-  - Cruise_ID
-  - Depth_bottom
-  - Diatom
-  - Dinoflagellate
-  - Exp_ID
-  - Oxygen_CTD
-  - Station_ID
-  - Station_name
-  - TEMP_PH
-  - Total
-  - chl_a
-  - mole_concentration_of_ammonium_in_sea_water
-  - mole_concentration_of_dissolved_inorganic_carbon_in_sea_water
-  - mole_concentration_of_nitrate_and_nitrite_in_sea_water
-  - mole_concentration_of_phosphate_in_sea_water
-  - mole_concentration_of_silicate_in_sea_water
-  - pH_T_measured
-  - phaeo
-  - sea_water_alkalinity_expressed_as_mole_equivalent
-  - sea_water_practical_salinity
-  - sea_water_temperature
+  standard_names: *id014
   time_coverage_end: '2025-04-28'
   time_coverage_start: '2024-04-04'
   title: Iceland discrete water samples

@@ -175,7 +175,7 @@ entries:
       - '{data(157f0bbbf6112ee4)}'
       chunks: {}
       decode_times: false
-      drop_variables:
+      drop_variables: &id001
       - WECT
       - WECT_flag
       - NSCT
@@ -200,20 +200,7 @@ entries:
       - '{data(1a6be721e8062715)}'
       chunks: {}
       decode_times: false
-      drop_variables:
-      - WECT
-      - WECT_flag
-      - NSCT
-      - NSCT_flag
-      - VCSP
-      - VCSP_flag
-      - TEMP
-      - TEMP_flag
-      - PRES
-      - PRES_QC
-      - PRES_flag
-      - DEPH_QC_flag
-      - TEMP_QC
+      drop_variables: *id001
       engine: h5netcdf
     metadata: {}
     output_instance: xarray:Dataset
@@ -225,20 +212,7 @@ entries:
       - '{data(e4d03afb7add7ff0)}'
       chunks: {}
       decode_times: false
-      drop_variables:
-      - WECT
-      - WECT_flag
-      - NSCT
-      - NSCT_flag
-      - VCSP
-      - VCSP_flag
-      - TEMP
-      - TEMP_flag
-      - PRES
-      - PRES_QC
-      - PRES_flag
-      - DEPH_QC_flag
-      - TEMP_QC
+      drop_variables: *id001
       engine: h5netcdf
     metadata: {}
     output_instance: xarray:Dataset
@@ -250,20 +224,7 @@ entries:
       - '{data(a44c5a7f81e27612)}'
       chunks: {}
       decode_times: false
-      drop_variables:
-      - WECT
-      - WECT_flag
-      - NSCT
-      - NSCT_flag
-      - VCSP
-      - VCSP_flag
-      - TEMP
-      - TEMP_flag
-      - PRES
-      - PRES_QC
-      - PRES_flag
-      - DEPH_QC_flag
-      - TEMP_QC
+      drop_variables: *id001
       engine: h5netcdf
     metadata: {}
     output_instance: xarray:Dataset
@@ -275,20 +236,7 @@ entries:
       - '{data(e8f71ee01a7f3789)}'
       chunks: {}
       decode_times: false
-      drop_variables:
-      - WECT
-      - WECT_flag
-      - NSCT
-      - NSCT_flag
-      - VCSP
-      - VCSP_flag
-      - TEMP
-      - TEMP_flag
-      - PRES
-      - PRES_QC
-      - PRES_flag
-      - DEPH_QC_flag
-      - TEMP_QC
+      drop_variables: *id001
       engine: h5netcdf
     metadata: {}
     output_instance: xarray:Dataset
@@ -300,20 +248,7 @@ entries:
       - '{data(0a3e0433c89ffaa0)}'
       chunks: {}
       decode_times: false
-      drop_variables:
-      - WECT
-      - WECT_flag
-      - NSCT
-      - NSCT_flag
-      - VCSP
-      - VCSP_flag
-      - TEMP
-      - TEMP_flag
-      - PRES
-      - PRES_QC
-      - PRES_flag
-      - DEPH_QC_flag
-      - TEMP_QC
+      drop_variables: *id001
       engine: h5netcdf
     metadata: {}
     output_instance: xarray:Dataset
@@ -325,20 +260,7 @@ entries:
       - '{data(32ebe626dc1d0014)}'
       chunks: {}
       decode_times: false
-      drop_variables:
-      - WECT
-      - WECT_flag
-      - NSCT
-      - NSCT_flag
-      - VCSP
-      - VCSP_flag
-      - TEMP
-      - TEMP_flag
-      - PRES
-      - PRES_QC
-      - PRES_flag
-      - DEPH_QC_flag
-      - TEMP_QC
+      drop_variables: *id001
       engine: h5netcdf
     metadata: {}
     output_instance: xarray:Dataset
@@ -350,20 +272,7 @@ entries:
       - '{data(2846c6ff5cefdce5)}'
       chunks: {}
       decode_times: false
-      drop_variables:
-      - WECT
-      - WECT_flag
-      - NSCT
-      - NSCT_flag
-      - VCSP
-      - VCSP_flag
-      - TEMP
-      - TEMP_flag
-      - PRES
-      - PRES_QC
-      - PRES_flag
-      - DEPH_QC_flag
-      - TEMP_QC
+      drop_variables: *id001
       engine: h5netcdf
     metadata: {}
     output_instance: xarray:Dataset
@@ -375,20 +284,7 @@ entries:
       - '{data(36a803a6c0ebe04a)}'
       chunks: {}
       decode_times: false
-      drop_variables:
-      - WECT
-      - WECT_flag
-      - NSCT
-      - NSCT_flag
-      - VCSP
-      - VCSP_flag
-      - TEMP
-      - TEMP_flag
-      - PRES
-      - PRES_QC
-      - PRES_flag
-      - DEPH_QC_flag
-      - TEMP_QC
+      drop_variables: *id001
       engine: h5netcdf
     metadata: {}
     output_instance: xarray:Dataset
@@ -400,20 +296,7 @@ entries:
       - '{data(e758916783f2ad1d)}'
       chunks: {}
       decode_times: false
-      drop_variables:
-      - WECT
-      - WECT_flag
-      - NSCT
-      - NSCT_flag
-      - VCSP
-      - VCSP_flag
-      - TEMP
-      - TEMP_flag
-      - PRES
-      - PRES_QC
-      - PRES_flag
-      - DEPH_QC_flag
-      - TEMP_QC
+      drop_variables: *id001
       engine: h5netcdf
     metadata: {}
     output_instance: xarray:Dataset
@@ -425,20 +308,7 @@ entries:
       - '{data(61135f37195c2700)}'
       chunks: {}
       decode_times: false
-      drop_variables:
-      - WECT
-      - WECT_flag
-      - NSCT
-      - NSCT_flag
-      - VCSP
-      - VCSP_flag
-      - TEMP
-      - TEMP_flag
-      - PRES
-      - PRES_QC
-      - PRES_flag
-      - DEPH_QC_flag
-      - TEMP_QC
+      drop_variables: *id001
       engine: h5netcdf
     metadata: {}
     output_instance: xarray:Dataset
@@ -450,20 +320,7 @@ entries:
       - '{data(aa59fc4c5ee1cee0)}'
       chunks: {}
       decode_times: false
-      drop_variables:
-      - WECT
-      - WECT_flag
-      - NSCT
-      - NSCT_flag
-      - VCSP
-      - VCSP_flag
-      - TEMP
-      - TEMP_flag
-      - PRES
-      - PRES_QC
-      - PRES_flag
-      - DEPH_QC_flag
-      - TEMP_QC
+      drop_variables: *id001
       engine: h5netcdf
     metadata: {}
     output_instance: xarray:Dataset
@@ -475,20 +332,7 @@ entries:
       - '{data(7e785f5ca1102630)}'
       chunks: {}
       decode_times: false
-      drop_variables:
-      - WECT
-      - WECT_flag
-      - NSCT
-      - NSCT_flag
-      - VCSP
-      - VCSP_flag
-      - TEMP
-      - TEMP_flag
-      - PRES
-      - PRES_QC
-      - PRES_flag
-      - DEPH_QC_flag
-      - TEMP_QC
+      drop_variables: *id001
       engine: h5netcdf
     metadata: {}
     output_instance: xarray:Dataset
@@ -504,24 +348,26 @@ entries:
       - - '{data(7a1ccf205dfd2dae)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
+      - &id002
+        - '{func(intake.readers.transform:Method)}'
         - []
         - args:
           - DEPH: depth
           method_name: rename
-      - - '{func(intake.readers.transform:Method)}'
+      - &id003
+        - '{func(intake.readers.transform:Method)}'
         - []
         - args:
           - depth
           method_name: set_coords
     metadata:
-      axes:
+      axes: &id004
         T: TIME
         X: LONGITUDE
         Y: LATITUDE
         Z: depth
       dataset_page: https://www.seanoe.org/data/01021/113246/
-      depth_convention:
+      depth_convention: &id005
         datum_z_m: 0.0
         inferred:
           positive: down
@@ -541,7 +387,7 @@ entries:
       geospatial_vertical_max: 58.0304998664856
       geospatial_vertical_min: -9.969500133514401
       lon_convention: -180-180
-      standard_names:
+      standard_names: &id006
         CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
         CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
         CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
@@ -590,7 +436,7 @@ entries:
       - '{data(36a803a6c0ebe04a)}'
       chunks: {}
       decode_times: false
-      drop_variables:
+      drop_variables: &id007
       - WECT
       - WECT_flag
       - NSCT
@@ -614,7 +460,7 @@ entries:
         X: LONGITUDE
         Y: LATITUDE
       dataset_page: https://www.seanoe.org/data/01021/113246/
-      depth_convention:
+      depth_convention: &id008
         datum_z_m: 0.0
         origin: fixed
         positive: down
@@ -630,7 +476,7 @@ entries:
       geospatial_vertical_max: 64.12381751786455
       geospatial_vertical_min: 64.12381751786455
       lon_convention: -180-180
-      standard_names:
+      standard_names: &id009
         CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
         CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
         CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
@@ -676,32 +522,12 @@ entries:
       - - '{data(2445fbcf4cd232e2)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - DEPH: depth
-          method_name: rename
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - depth
-          method_name: set_coords
+      - *id002
+      - *id003
     metadata:
-      axes:
-        T: TIME
-        X: LONGITUDE
-        Y: LATITUDE
-        Z: depth
+      axes: *id004
       dataset_page: https://www.seanoe.org/data/01021/113246/
-      depth_convention:
-        datum_z_m: 0.0
-        inferred:
-          positive: down
-          reason: vertical coordinate 'depth'
-          units: m
-        origin: fixed
-        positive: down
-        units: m
+      depth_convention: *id005
       doi: 10.17882/113246
       duplicate_standard_names: {}
       featureType: timeSeriesProfile
@@ -713,35 +539,7 @@ entries:
       geospatial_vertical_max: 53.54799992370606
       geospatial_vertical_min: -6.452000076293942
       lon_convention: -180-180
-      standard_names:
-        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
-        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
-        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
-        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
-        CMAGZZ_A: ADCP_correlation_magnitude_average raw
-        LERRAP01: error_velocity raw
-        LERRAP01_QC: error_velocity QC
-        NSCT_QC: northward_sea_water_velocity
-        PCGDAP01: Percent_good_beam_1 raw
-        PCGDAP02: Percent_good_beam_2 raw
-        PCGDAP03: Percent_good_beam_3 raw
-        PCGDAP04: Percent_good_beam_4 raw
-        POSITION_QC_flag: aggregate_quality_flag
-        PTCH01: platform_pitch
-        ROLL01: platform_roll
-        TIME_QC_flag: aggregate_quality_flat
-        TNIHCE01: ADCP_echo_intensity_beam_1 raw
-        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
-        TNIHCE02: ADCP_echo_intensity_beam_2 raw
-        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
-        TNIHCE03: ADCP_echo_intensity_beam_3 raw
-        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
-        TNIHCE04: ADCP_echo_intensity_beam_4 raw
-        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
-        TNIHCEA: ADCP_echo_intensity_average raw
-        TNIHCEA_QC: ADCP_echo_intensity_average QC
-        VCSP_QC: upward_sea_water_velocity
-        WECT_QC: eastward_sea_water_velocity
+      standard_names: *id006
       time_coverage_end: '2025-02-17'
       time_coverage_start: '2024-08-14'
       time_resolution: PT3M
@@ -762,23 +560,7 @@ entries:
       - '{data(e4d03afb7add7ff0)}'
       chunks: {}
       decode_times: false
-      drop_variables:
-      - WECT
-      - WECT_flag
-      - NSCT
-      - NSCT_flag
-      - VCSP
-      - VCSP_flag
-      - TEMP
-      - TEMP_flag
-      - PRES
-      - PRES_QC
-      - PRES_flag
-      - DEPH_QC_flag
-      - WECT_QC
-      - NSCT_QC
-      - VCSP_QC
-      - DEPH
+      drop_variables: *id007
       engine: h5netcdf
     metadata:
       axes:
@@ -786,11 +568,7 @@ entries:
         X: LONGITUDE
         Y: LATITUDE
       dataset_page: https://www.seanoe.org/data/01021/113246/
-      depth_convention:
-        datum_z_m: 0.0
-        origin: fixed
-        positive: down
-        units: m
+      depth_convention: *id008
       doi: 10.17882/113246
       duplicate_standard_names: {}
       featureType: timeSeries
@@ -802,33 +580,7 @@ entries:
       geospatial_vertical_max: 59.712008185335854
       geospatial_vertical_min: 59.712008185335854
       lon_convention: -180-180
-      standard_names:
-        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
-        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
-        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
-        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
-        CMAGZZ_A: ADCP_correlation_magnitude_average raw
-        LERRAP01: error_velocity raw
-        LERRAP01_QC: error_velocity QC
-        PCGDAP01: Percent_good_beam_1 raw
-        PCGDAP02: Percent_good_beam_2 raw
-        PCGDAP03: Percent_good_beam_3 raw
-        PCGDAP04: Percent_good_beam_4 raw
-        POSITION_QC_flag: aggregate_quality_flag
-        PTCH01: platform_pitch
-        ROLL01: platform_roll
-        TEMP_QC: sea_water_temperature
-        TIME_QC_flag: aggregate_quality_flat
-        TNIHCE01: ADCP_echo_intensity_beam_1 raw
-        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
-        TNIHCE02: ADCP_echo_intensity_beam_2 raw
-        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
-        TNIHCE03: ADCP_echo_intensity_beam_3 raw
-        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
-        TNIHCE04: ADCP_echo_intensity_beam_4 raw
-        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
-        TNIHCEA: ADCP_echo_intensity_average raw
-        TNIHCEA_QC: ADCP_echo_intensity_average QC
+      standard_names: *id009
       time_coverage_end: '2025-02-17'
       time_coverage_start: '2024-08-14'
       time_resolution: PT3M
@@ -848,32 +600,12 @@ entries:
       - - '{data(ada5ba794b99d498)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - DEPH: depth
-          method_name: rename
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - depth
-          method_name: set_coords
+      - *id002
+      - *id003
     metadata:
-      axes:
-        T: TIME
-        X: LONGITUDE
-        Y: LATITUDE
-        Z: depth
+      axes: *id004
       dataset_page: https://www.seanoe.org/data/01021/113246/
-      depth_convention:
-        datum_z_m: 0.0
-        inferred:
-          positive: down
-          reason: vertical coordinate 'depth'
-          units: m
-        origin: fixed
-        positive: down
-        units: m
+      depth_convention: *id005
       doi: 10.17882/113246
       duplicate_standard_names: {}
       featureType: timeSeriesProfile
@@ -885,35 +617,7 @@ entries:
       geospatial_vertical_max: 56.167999866485594
       geospatial_vertical_min: -7.832000133514406
       lon_convention: -180-180
-      standard_names:
-        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
-        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
-        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
-        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
-        CMAGZZ_A: ADCP_correlation_magnitude_average raw
-        LERRAP01: error_velocity raw
-        LERRAP01_QC: error_velocity QC
-        NSCT_QC: northward_sea_water_velocity
-        PCGDAP01: Percent_good_beam_1 raw
-        PCGDAP02: Percent_good_beam_2 raw
-        PCGDAP03: Percent_good_beam_3 raw
-        PCGDAP04: Percent_good_beam_4 raw
-        POSITION_QC_flag: aggregate_quality_flag
-        PTCH01: platform_pitch
-        ROLL01: platform_roll
-        TIME_QC_flag: aggregate_quality_flat
-        TNIHCE01: ADCP_echo_intensity_beam_1 raw
-        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
-        TNIHCE02: ADCP_echo_intensity_beam_2 raw
-        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
-        TNIHCE03: ADCP_echo_intensity_beam_3 raw
-        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
-        TNIHCE04: ADCP_echo_intensity_beam_4 raw
-        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
-        TNIHCEA: ADCP_echo_intensity_average raw
-        TNIHCEA_QC: ADCP_echo_intensity_average QC
-        VCSP_QC: upward_sea_water_velocity
-        WECT_QC: eastward_sea_water_velocity
+      standard_names: *id006
       time_coverage_end: '2025-04-28'
       time_coverage_start: '2025-02-17'
       time_resolution: PT3M
@@ -934,23 +638,7 @@ entries:
       - '{data(7e785f5ca1102630)}'
       chunks: {}
       decode_times: false
-      drop_variables:
-      - WECT
-      - WECT_flag
-      - NSCT
-      - NSCT_flag
-      - VCSP
-      - VCSP_flag
-      - TEMP
-      - TEMP_flag
-      - PRES
-      - PRES_QC
-      - PRES_flag
-      - DEPH_QC_flag
-      - WECT_QC
-      - NSCT_QC
-      - VCSP_QC
-      - DEPH
+      drop_variables: *id007
       engine: h5netcdf
     metadata:
       axes:
@@ -958,11 +646,7 @@ entries:
         X: LONGITUDE
         Y: LATITUDE
       dataset_page: https://www.seanoe.org/data/01021/113246/
-      depth_convention:
-        datum_z_m: 0.0
-        origin: fixed
-        positive: down
-        units: m
+      depth_convention: *id008
       doi: 10.17882/113246
       duplicate_standard_names: {}
       featureType: timeSeries
@@ -974,33 +658,7 @@ entries:
       geospatial_vertical_max: 62.31592378097302
       geospatial_vertical_min: 62.31592378097302
       lon_convention: -180-180
-      standard_names:
-        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
-        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
-        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
-        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
-        CMAGZZ_A: ADCP_correlation_magnitude_average raw
-        LERRAP01: error_velocity raw
-        LERRAP01_QC: error_velocity QC
-        PCGDAP01: Percent_good_beam_1 raw
-        PCGDAP02: Percent_good_beam_2 raw
-        PCGDAP03: Percent_good_beam_3 raw
-        PCGDAP04: Percent_good_beam_4 raw
-        POSITION_QC_flag: aggregate_quality_flag
-        PTCH01: platform_pitch
-        ROLL01: platform_roll
-        TEMP_QC: sea_water_temperature
-        TIME_QC_flag: aggregate_quality_flat
-        TNIHCE01: ADCP_echo_intensity_beam_1 raw
-        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
-        TNIHCE02: ADCP_echo_intensity_beam_2 raw
-        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
-        TNIHCE03: ADCP_echo_intensity_beam_3 raw
-        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
-        TNIHCE04: ADCP_echo_intensity_beam_4 raw
-        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
-        TNIHCEA: ADCP_echo_intensity_average raw
-        TNIHCEA_QC: ADCP_echo_intensity_average QC
+      standard_names: *id009
       time_coverage_end: '2025-04-28'
       time_coverage_start: '2025-02-17'
       time_resolution: PT3M
@@ -1020,32 +678,12 @@ entries:
       - - '{data(347cc58e4e06d88e)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - DEPH: depth
-          method_name: rename
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - depth
-          method_name: set_coords
+      - *id002
+      - *id003
     metadata:
-      axes:
-        T: TIME
-        X: LONGITUDE
-        Y: LATITUDE
-        Z: depth
+      axes: *id004
       dataset_page: https://www.seanoe.org/data/01021/113246/
-      depth_convention:
-        datum_z_m: 0.0
-        inferred:
-          positive: down
-          reason: vertical coordinate 'depth'
-          units: m
-        origin: fixed
-        positive: down
-        units: m
+      depth_convention: *id005
       doi: 10.17882/113246
       duplicate_standard_names: {}
       featureType: timeSeriesProfile
@@ -1057,35 +695,7 @@ entries:
       geospatial_vertical_max: 20.8
       geospatial_vertical_min: -6.2
       lon_convention: -180-180
-      standard_names:
-        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
-        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
-        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
-        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
-        CMAGZZ_A: ADCP_correlation_magnitude_average raw
-        LERRAP01: error_velocity raw
-        LERRAP01_QC: error_velocity QC
-        NSCT_QC: northward_sea_water_velocity
-        PCGDAP01: Percent_good_beam_1 raw
-        PCGDAP02: Percent_good_beam_2 raw
-        PCGDAP03: Percent_good_beam_3 raw
-        PCGDAP04: Percent_good_beam_4 raw
-        POSITION_QC_flag: aggregate_quality_flag
-        PTCH01: platform_pitch
-        ROLL01: platform_roll
-        TIME_QC_flag: aggregate_quality_flat
-        TNIHCE01: ADCP_echo_intensity_beam_1 raw
-        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
-        TNIHCE02: ADCP_echo_intensity_beam_2 raw
-        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
-        TNIHCE03: ADCP_echo_intensity_beam_3 raw
-        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
-        TNIHCE04: ADCP_echo_intensity_beam_4 raw
-        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
-        TNIHCEA: ADCP_echo_intensity_average raw
-        TNIHCEA_QC: ADCP_echo_intensity_average QC
-        VCSP_QC: upward_sea_water_velocity
-        WECT_QC: eastward_sea_water_velocity
+      standard_names: *id006
       time_coverage_end: '2025-11-05'
       time_coverage_start: '2025-04-28'
       time_resolution: PT5M
@@ -1106,23 +716,7 @@ entries:
       - '{data(a44c5a7f81e27612)}'
       chunks: {}
       decode_times: false
-      drop_variables:
-      - WECT
-      - WECT_flag
-      - NSCT
-      - NSCT_flag
-      - VCSP
-      - VCSP_flag
-      - TEMP
-      - TEMP_flag
-      - PRES
-      - PRES_QC
-      - PRES_flag
-      - DEPH_QC_flag
-      - WECT_QC
-      - NSCT_QC
-      - VCSP_QC
-      - DEPH
+      drop_variables: *id007
       engine: h5netcdf
     metadata:
       axes:
@@ -1130,11 +724,7 @@ entries:
         X: LONGITUDE
         Y: LATITUDE
       dataset_page: https://www.seanoe.org/data/01021/113246/
-      depth_convention:
-        datum_z_m: 0.0
-        origin: fixed
-        positive: down
-        units: m
+      depth_convention: *id008
       doi: 10.17882/113246
       duplicate_standard_names: {}
       featureType: timeSeries
@@ -1146,33 +736,7 @@ entries:
       geospatial_vertical_max: 22.400000023836057
       geospatial_vertical_min: 22.400000023836057
       lon_convention: -180-180
-      standard_names:
-        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
-        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
-        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
-        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
-        CMAGZZ_A: ADCP_correlation_magnitude_average raw
-        LERRAP01: error_velocity raw
-        LERRAP01_QC: error_velocity QC
-        PCGDAP01: Percent_good_beam_1 raw
-        PCGDAP02: Percent_good_beam_2 raw
-        PCGDAP03: Percent_good_beam_3 raw
-        PCGDAP04: Percent_good_beam_4 raw
-        POSITION_QC_flag: aggregate_quality_flag
-        PTCH01: platform_pitch
-        ROLL01: platform_roll
-        TEMP_QC: sea_water_temperature
-        TIME_QC_flag: aggregate_quality_flat
-        TNIHCE01: ADCP_echo_intensity_beam_1 raw
-        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
-        TNIHCE02: ADCP_echo_intensity_beam_2 raw
-        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
-        TNIHCE03: ADCP_echo_intensity_beam_3 raw
-        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
-        TNIHCE04: ADCP_echo_intensity_beam_4 raw
-        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
-        TNIHCEA: ADCP_echo_intensity_average raw
-        TNIHCEA_QC: ADCP_echo_intensity_average QC
+      standard_names: *id009
       time_coverage_end: '2025-11-05'
       time_coverage_start: '2025-04-28'
       time_resolution: PT5M
@@ -1192,32 +756,12 @@ entries:
       - - '{data(71efa3cb8af726de)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - DEPH: depth
-          method_name: rename
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - depth
-          method_name: set_coords
+      - *id002
+      - *id003
     metadata:
-      axes:
-        T: TIME
-        X: LONGITUDE
-        Y: LATITUDE
-        Z: depth
+      axes: *id004
       dataset_page: https://www.seanoe.org/data/01021/113246/
-      depth_convention:
-        datum_z_m: 0.0
-        inferred:
-          positive: down
-          reason: vertical coordinate 'depth'
-          units: m
-        origin: fixed
-        positive: down
-        units: m
+      depth_convention: *id005
       doi: 10.17882/113246
       duplicate_standard_names: {}
       featureType: timeSeriesProfile
@@ -1229,35 +773,7 @@ entries:
       geospatial_vertical_max: 20.1
       geospatial_vertical_min: -7.899999999999999
       lon_convention: -180-180
-      standard_names:
-        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
-        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
-        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
-        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
-        CMAGZZ_A: ADCP_correlation_magnitude_average raw
-        LERRAP01: error_velocity raw
-        LERRAP01_QC: error_velocity QC
-        NSCT_QC: northward_sea_water_velocity
-        PCGDAP01: Percent_good_beam_1 raw
-        PCGDAP02: Percent_good_beam_2 raw
-        PCGDAP03: Percent_good_beam_3 raw
-        PCGDAP04: Percent_good_beam_4 raw
-        POSITION_QC_flag: aggregate_quality_flag
-        PTCH01: platform_pitch
-        ROLL01: platform_roll
-        TIME_QC_flag: aggregate_quality_flat
-        TNIHCE01: ADCP_echo_intensity_beam_1 raw
-        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
-        TNIHCE02: ADCP_echo_intensity_beam_2 raw
-        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
-        TNIHCE03: ADCP_echo_intensity_beam_3 raw
-        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
-        TNIHCE04: ADCP_echo_intensity_beam_4 raw
-        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
-        TNIHCEA: ADCP_echo_intensity_average raw
-        TNIHCEA_QC: ADCP_echo_intensity_average QC
-        VCSP_QC: upward_sea_water_velocity
-        WECT_QC: eastward_sea_water_velocity
+      standard_names: *id006
       time_coverage_end: '2024-08-14'
       time_coverage_start: '2024-04-04'
       time_resolution: PT10M
@@ -1278,23 +794,7 @@ entries:
       - '{data(2846c6ff5cefdce5)}'
       chunks: {}
       decode_times: false
-      drop_variables:
-      - WECT
-      - WECT_flag
-      - NSCT
-      - NSCT_flag
-      - VCSP
-      - VCSP_flag
-      - TEMP
-      - TEMP_flag
-      - PRES
-      - PRES_QC
-      - PRES_flag
-      - DEPH_QC_flag
-      - WECT_QC
-      - NSCT_QC
-      - VCSP_QC
-      - DEPH
+      drop_variables: *id007
       engine: h5netcdf
     metadata:
       axes:
@@ -1302,11 +802,7 @@ entries:
         X: LONGITUDE
         Y: LATITUDE
       dataset_page: https://www.seanoe.org/data/01021/113246/
-      depth_convention:
-        datum_z_m: 0.0
-        origin: fixed
-        positive: down
-        units: m
+      depth_convention: *id008
       doi: 10.17882/113246
       duplicate_standard_names: {}
       featureType: timeSeries
@@ -1318,33 +814,7 @@ entries:
       geospatial_vertical_max: 26.210000133516626
       geospatial_vertical_min: 26.210000133516626
       lon_convention: -180-180
-      standard_names:
-        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
-        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
-        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
-        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
-        CMAGZZ_A: ADCP_correlation_magnitude_average raw
-        LERRAP01: error_velocity raw
-        LERRAP01_QC: error_velocity QC
-        PCGDAP01: Percent_good_beam_1 raw
-        PCGDAP02: Percent_good_beam_2 raw
-        PCGDAP03: Percent_good_beam_3 raw
-        PCGDAP04: Percent_good_beam_4 raw
-        POSITION_QC_flag: aggregate_quality_flag
-        PTCH01: platform_pitch
-        ROLL01: platform_roll
-        TEMP_QC: sea_water_temperature
-        TIME_QC_flag: aggregate_quality_flat
-        TNIHCE01: ADCP_echo_intensity_beam_1 raw
-        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
-        TNIHCE02: ADCP_echo_intensity_beam_2 raw
-        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
-        TNIHCE03: ADCP_echo_intensity_beam_3 raw
-        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
-        TNIHCE04: ADCP_echo_intensity_beam_4 raw
-        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
-        TNIHCEA: ADCP_echo_intensity_average raw
-        TNIHCEA_QC: ADCP_echo_intensity_average QC
+      standard_names: *id009
       time_coverage_end: '2024-08-14'
       time_coverage_start: '2024-04-04'
       time_resolution: PT10M
@@ -1364,32 +834,12 @@ entries:
       - - '{data(6837b5dae25522c3)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - DEPH: depth
-          method_name: rename
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - depth
-          method_name: set_coords
+      - *id002
+      - *id003
     metadata:
-      axes:
-        T: TIME
-        X: LONGITUDE
-        Y: LATITUDE
-        Z: depth
+      axes: *id004
       dataset_page: https://www.seanoe.org/data/01021/113246/
-      depth_convention:
-        datum_z_m: 0.0
-        inferred:
-          positive: down
-          reason: vertical coordinate 'depth'
-          units: m
-        origin: fixed
-        positive: down
-        units: m
+      depth_convention: *id005
       doi: 10.17882/113246
       duplicate_standard_names: {}
       featureType: timeSeriesProfile
@@ -1401,35 +851,7 @@ entries:
       geospatial_vertical_max: 19.799999999999997
       geospatial_vertical_min: -8.200000000000003
       lon_convention: -180-180
-      standard_names:
-        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
-        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
-        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
-        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
-        CMAGZZ_A: ADCP_correlation_magnitude_average raw
-        LERRAP01: error_velocity raw
-        LERRAP01_QC: error_velocity QC
-        NSCT_QC: northward_sea_water_velocity
-        PCGDAP01: Percent_good_beam_1 raw
-        PCGDAP02: Percent_good_beam_2 raw
-        PCGDAP03: Percent_good_beam_3 raw
-        PCGDAP04: Percent_good_beam_4 raw
-        POSITION_QC_flag: aggregate_quality_flag
-        PTCH01: platform_pitch
-        ROLL01: platform_roll
-        TIME_QC_flag: aggregate_quality_flat
-        TNIHCE01: ADCP_echo_intensity_beam_1 raw
-        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
-        TNIHCE02: ADCP_echo_intensity_beam_2 raw
-        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
-        TNIHCE03: ADCP_echo_intensity_beam_3 raw
-        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
-        TNIHCE04: ADCP_echo_intensity_beam_4 raw
-        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
-        TNIHCEA: ADCP_echo_intensity_average raw
-        TNIHCEA_QC: ADCP_echo_intensity_average QC
-        VCSP_QC: upward_sea_water_velocity
-        WECT_QC: eastward_sea_water_velocity
+      standard_names: *id006
       time_coverage_end: '2025-02-17'
       time_coverage_start: '2024-08-21'
       time_resolution: PT3M
@@ -1450,23 +872,7 @@ entries:
       - '{data(0a3e0433c89ffaa0)}'
       chunks: {}
       decode_times: false
-      drop_variables:
-      - WECT
-      - WECT_flag
-      - NSCT
-      - NSCT_flag
-      - VCSP
-      - VCSP_flag
-      - TEMP
-      - TEMP_flag
-      - PRES
-      - PRES_QC
-      - PRES_flag
-      - DEPH_QC_flag
-      - WECT_QC
-      - NSCT_QC
-      - VCSP_QC
-      - DEPH
+      drop_variables: *id007
       engine: h5netcdf
     metadata:
       axes:
@@ -1474,11 +880,7 @@ entries:
         X: LONGITUDE
         Y: LATITUDE
       dataset_page: https://www.seanoe.org/data/01021/113246/
-      depth_convention:
-        datum_z_m: 0.0
-        origin: fixed
-        positive: down
-        units: m
+      depth_convention: *id008
       doi: 10.17882/113246
       duplicate_standard_names: {}
       featureType: timeSeries
@@ -1490,33 +892,7 @@ entries:
       geospatial_vertical_max: 25.95999984741165
       geospatial_vertical_min: 25.95999984741165
       lon_convention: -180-180
-      standard_names:
-        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
-        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
-        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
-        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
-        CMAGZZ_A: ADCP_correlation_magnitude_average raw
-        LERRAP01: error_velocity raw
-        LERRAP01_QC: error_velocity QC
-        PCGDAP01: Percent_good_beam_1 raw
-        PCGDAP02: Percent_good_beam_2 raw
-        PCGDAP03: Percent_good_beam_3 raw
-        PCGDAP04: Percent_good_beam_4 raw
-        POSITION_QC_flag: aggregate_quality_flag
-        PTCH01: platform_pitch
-        ROLL01: platform_roll
-        TEMP_QC: sea_water_temperature
-        TIME_QC_flag: aggregate_quality_flat
-        TNIHCE01: ADCP_echo_intensity_beam_1 raw
-        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
-        TNIHCE02: ADCP_echo_intensity_beam_2 raw
-        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
-        TNIHCE03: ADCP_echo_intensity_beam_3 raw
-        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
-        TNIHCE04: ADCP_echo_intensity_beam_4 raw
-        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
-        TNIHCEA: ADCP_echo_intensity_average raw
-        TNIHCEA_QC: ADCP_echo_intensity_average QC
+      standard_names: *id009
       time_coverage_end: '2025-02-17'
       time_coverage_start: '2024-08-21'
       time_resolution: PT3M
@@ -1536,32 +912,12 @@ entries:
       - - '{data(98766dff0fb84ab8)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - DEPH: depth
-          method_name: rename
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - depth
-          method_name: set_coords
+      - *id002
+      - *id003
     metadata:
-      axes:
-        T: TIME
-        X: LONGITUDE
-        Y: LATITUDE
-        Z: depth
+      axes: *id004
       dataset_page: https://www.seanoe.org/data/01021/113246/
-      depth_convention:
-        datum_z_m: 0.0
-        inferred:
-          positive: down
-          reason: vertical coordinate 'depth'
-          units: m
-        origin: fixed
-        positive: down
-        units: m
+      depth_convention: *id005
       doi: 10.17882/113246
       duplicate_standard_names: {}
       featureType: timeSeriesProfile
@@ -1573,35 +929,7 @@ entries:
       geospatial_vertical_max: 20.3
       geospatial_vertical_min: -7.699999999999999
       lon_convention: -180-180
-      standard_names:
-        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
-        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
-        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
-        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
-        CMAGZZ_A: ADCP_correlation_magnitude_average raw
-        LERRAP01: error_velocity raw
-        LERRAP01_QC: error_velocity QC
-        NSCT_QC: northward_sea_water_velocity
-        PCGDAP01: Percent_good_beam_1 raw
-        PCGDAP02: Percent_good_beam_2 raw
-        PCGDAP03: Percent_good_beam_3 raw
-        PCGDAP04: Percent_good_beam_4 raw
-        POSITION_QC_flag: aggregate_quality_flag
-        PTCH01: platform_pitch
-        ROLL01: platform_roll
-        TIME_QC_flag: aggregate_quality_flat
-        TNIHCE01: ADCP_echo_intensity_beam_1 raw
-        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
-        TNIHCE02: ADCP_echo_intensity_beam_2 raw
-        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
-        TNIHCE03: ADCP_echo_intensity_beam_3 raw
-        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
-        TNIHCE04: ADCP_echo_intensity_beam_4 raw
-        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
-        TNIHCEA: ADCP_echo_intensity_average raw
-        TNIHCEA_QC: ADCP_echo_intensity_average QC
-        VCSP_QC: upward_sea_water_velocity
-        WECT_QC: eastward_sea_water_velocity
+      standard_names: *id006
       time_coverage_end: '2025-04-28'
       time_coverage_start: '2025-02-17'
       time_resolution: PT3M
@@ -1622,23 +950,7 @@ entries:
       - '{data(61135f37195c2700)}'
       chunks: {}
       decode_times: false
-      drop_variables:
-      - WECT
-      - WECT_flag
-      - NSCT
-      - NSCT_flag
-      - VCSP
-      - VCSP_flag
-      - TEMP
-      - TEMP_flag
-      - PRES
-      - PRES_QC
-      - PRES_flag
-      - DEPH_QC_flag
-      - WECT_QC
-      - NSCT_QC
-      - VCSP_QC
-      - DEPH
+      drop_variables: *id007
       engine: h5netcdf
     metadata:
       axes:
@@ -1646,11 +958,7 @@ entries:
         X: LONGITUDE
         Y: LATITUDE
       dataset_page: https://www.seanoe.org/data/01021/113246/
-      depth_convention:
-        datum_z_m: 0.0
-        origin: fixed
-        positive: down
-        units: m
+      depth_convention: *id008
       doi: 10.17882/113246
       duplicate_standard_names: {}
       featureType: timeSeries
@@ -1662,33 +970,7 @@ entries:
       geospatial_vertical_max: 26.41000013350999
       geospatial_vertical_min: 26.41000013350999
       lon_convention: -180-180
-      standard_names:
-        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
-        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
-        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
-        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
-        CMAGZZ_A: ADCP_correlation_magnitude_average raw
-        LERRAP01: error_velocity raw
-        LERRAP01_QC: error_velocity QC
-        PCGDAP01: Percent_good_beam_1 raw
-        PCGDAP02: Percent_good_beam_2 raw
-        PCGDAP03: Percent_good_beam_3 raw
-        PCGDAP04: Percent_good_beam_4 raw
-        POSITION_QC_flag: aggregate_quality_flag
-        PTCH01: platform_pitch
-        ROLL01: platform_roll
-        TEMP_QC: sea_water_temperature
-        TIME_QC_flag: aggregate_quality_flat
-        TNIHCE01: ADCP_echo_intensity_beam_1 raw
-        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
-        TNIHCE02: ADCP_echo_intensity_beam_2 raw
-        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
-        TNIHCE03: ADCP_echo_intensity_beam_3 raw
-        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
-        TNIHCE04: ADCP_echo_intensity_beam_4 raw
-        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
-        TNIHCEA: ADCP_echo_intensity_average raw
-        TNIHCEA_QC: ADCP_echo_intensity_average QC
+      standard_names: *id009
       time_coverage_end: '2025-04-28'
       time_coverage_start: '2025-02-17'
       time_resolution: PT3M
@@ -1708,32 +990,12 @@ entries:
       - - '{data(835b22a78ea407ba)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - DEPH: depth
-          method_name: rename
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - depth
-          method_name: set_coords
+      - *id002
+      - *id003
     metadata:
-      axes:
-        T: TIME
-        X: LONGITUDE
-        Y: LATITUDE
-        Z: depth
+      axes: *id004
       dataset_page: https://www.seanoe.org/data/01021/113246/
-      depth_convention:
-        datum_z_m: 0.0
-        inferred:
-          positive: down
-          reason: vertical coordinate 'depth'
-          units: m
-        origin: fixed
-        positive: down
-        units: m
+      depth_convention: *id005
       doi: 10.17882/113246
       duplicate_standard_names: {}
       featureType: timeSeriesProfile
@@ -1745,35 +1007,7 @@ entries:
       geospatial_vertical_max: 26.968500095367432
       geospatial_vertical_min: -9.031499904632568
       lon_convention: -180-180
-      standard_names:
-        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
-        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
-        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
-        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
-        CMAGZZ_A: ADCP_correlation_magnitude_average raw
-        LERRAP01: error_velocity raw
-        LERRAP01_QC: error_velocity QC
-        NSCT_QC: northward_sea_water_velocity
-        PCGDAP01: Percent_good_beam_1 raw
-        PCGDAP02: Percent_good_beam_2 raw
-        PCGDAP03: Percent_good_beam_3 raw
-        PCGDAP04: Percent_good_beam_4 raw
-        POSITION_QC_flag: aggregate_quality_flag
-        PTCH01: platform_pitch
-        ROLL01: platform_roll
-        TIME_QC_flag: aggregate_quality_flat
-        TNIHCE01: ADCP_echo_intensity_beam_1 raw
-        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
-        TNIHCE02: ADCP_echo_intensity_beam_2 raw
-        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
-        TNIHCE03: ADCP_echo_intensity_beam_3 raw
-        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
-        TNIHCE04: ADCP_echo_intensity_beam_4 raw
-        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
-        TNIHCEA: ADCP_echo_intensity_average raw
-        TNIHCEA_QC: ADCP_echo_intensity_average QC
-        VCSP_QC: upward_sea_water_velocity
-        WECT_QC: eastward_sea_water_velocity
+      standard_names: *id006
       time_coverage_end: '2024-08-14'
       time_coverage_start: '2024-04-04'
       time_resolution: PT10M
@@ -1794,23 +1028,7 @@ entries:
       - '{data(e758916783f2ad1d)}'
       chunks: {}
       decode_times: false
-      drop_variables:
-      - WECT
-      - WECT_flag
-      - NSCT
-      - NSCT_flag
-      - VCSP
-      - VCSP_flag
-      - TEMP
-      - TEMP_flag
-      - PRES
-      - PRES_QC
-      - PRES_flag
-      - DEPH_QC_flag
-      - WECT_QC
-      - NSCT_QC
-      - VCSP_QC
-      - DEPH
+      drop_variables: *id007
       engine: h5netcdf
     metadata:
       axes:
@@ -1818,11 +1036,7 @@ entries:
         X: LONGITUDE
         Y: LATITUDE
       dataset_page: https://www.seanoe.org/data/01021/113246/
-      depth_convention:
-        datum_z_m: 0.0
-        origin: fixed
-        positive: down
-        units: m
+      depth_convention: *id008
       doi: 10.17882/113246
       duplicate_standard_names: {}
       featureType: timeSeries
@@ -1834,33 +1048,7 @@ entries:
       geospatial_vertical_max: 33.05595740429113
       geospatial_vertical_min: 33.05595740429113
       lon_convention: -180-180
-      standard_names:
-        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
-        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
-        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
-        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
-        CMAGZZ_A: ADCP_correlation_magnitude_average raw
-        LERRAP01: error_velocity raw
-        LERRAP01_QC: error_velocity QC
-        PCGDAP01: Percent_good_beam_1 raw
-        PCGDAP02: Percent_good_beam_2 raw
-        PCGDAP03: Percent_good_beam_3 raw
-        PCGDAP04: Percent_good_beam_4 raw
-        POSITION_QC_flag: aggregate_quality_flag
-        PTCH01: platform_pitch
-        ROLL01: platform_roll
-        TEMP_QC: sea_water_temperature
-        TIME_QC_flag: aggregate_quality_flat
-        TNIHCE01: ADCP_echo_intensity_beam_1 raw
-        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
-        TNIHCE02: ADCP_echo_intensity_beam_2 raw
-        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
-        TNIHCE03: ADCP_echo_intensity_beam_3 raw
-        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
-        TNIHCE04: ADCP_echo_intensity_beam_4 raw
-        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
-        TNIHCEA: ADCP_echo_intensity_average raw
-        TNIHCEA_QC: ADCP_echo_intensity_average QC
+      standard_names: *id009
       time_coverage_end: '2024-08-14'
       time_coverage_start: '2024-04-04'
       time_resolution: PT10M
@@ -1880,32 +1068,12 @@ entries:
       - - '{data(a2d6b234d687a175)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - DEPH: depth
-          method_name: rename
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - depth
-          method_name: set_coords
+      - *id002
+      - *id003
     metadata:
-      axes:
-        T: TIME
-        X: LONGITUDE
-        Y: LATITUDE
-        Z: depth
+      axes: *id004
       dataset_page: https://www.seanoe.org/data/01021/113246/
-      depth_convention:
-        datum_z_m: 0.0
-        inferred:
-          positive: down
-          reason: vertical coordinate 'depth'
-          units: m
-        origin: fixed
-        positive: down
-        units: m
+      depth_convention: *id005
       doi: 10.17882/113246
       duplicate_standard_names: {}
       featureType: timeSeriesProfile
@@ -1917,35 +1085,7 @@ entries:
       geospatial_vertical_max: 27.35800015258789
       geospatial_vertical_min: -8.641999847412109
       lon_convention: -180-180
-      standard_names:
-        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
-        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
-        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
-        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
-        CMAGZZ_A: ADCP_correlation_magnitude_average raw
-        LERRAP01: error_velocity raw
-        LERRAP01_QC: error_velocity QC
-        NSCT_QC: northward_sea_water_velocity
-        PCGDAP01: Percent_good_beam_1 raw
-        PCGDAP02: Percent_good_beam_2 raw
-        PCGDAP03: Percent_good_beam_3 raw
-        PCGDAP04: Percent_good_beam_4 raw
-        POSITION_QC_flag: aggregate_quality_flag
-        PTCH01: platform_pitch
-        ROLL01: platform_roll
-        TIME_QC_flag: aggregate_quality_flat
-        TNIHCE01: ADCP_echo_intensity_beam_1 raw
-        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
-        TNIHCE02: ADCP_echo_intensity_beam_2 raw
-        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
-        TNIHCE03: ADCP_echo_intensity_beam_3 raw
-        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
-        TNIHCE04: ADCP_echo_intensity_beam_4 raw
-        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
-        TNIHCEA: ADCP_echo_intensity_average raw
-        TNIHCEA_QC: ADCP_echo_intensity_average QC
-        VCSP_QC: upward_sea_water_velocity
-        WECT_QC: eastward_sea_water_velocity
+      standard_names: *id006
       time_coverage_end: '2025-01-16'
       time_coverage_start: '2024-08-15'
       time_resolution: PT3M
@@ -1966,23 +1106,7 @@ entries:
       - '{data(aa59fc4c5ee1cee0)}'
       chunks: {}
       decode_times: false
-      drop_variables:
-      - WECT
-      - WECT_flag
-      - NSCT
-      - NSCT_flag
-      - VCSP
-      - VCSP_flag
-      - TEMP
-      - TEMP_flag
-      - PRES
-      - PRES_QC
-      - PRES_flag
-      - DEPH_QC_flag
-      - WECT_QC
-      - NSCT_QC
-      - VCSP_QC
-      - DEPH
+      drop_variables: *id007
       engine: h5netcdf
     metadata:
       axes:
@@ -1990,11 +1114,7 @@ entries:
         X: LONGITUDE
         Y: LATITUDE
       dataset_page: https://www.seanoe.org/data/01021/113246/
-      depth_convention:
-        datum_z_m: 0.0
-        origin: fixed
-        positive: down
-        units: m
+      depth_convention: *id008
       doi: 10.17882/113246
       duplicate_standard_names: {}
       featureType: timeSeries
@@ -2006,33 +1126,7 @@ entries:
       geospatial_vertical_max: 33.51713812864938
       geospatial_vertical_min: 33.51713812864938
       lon_convention: -180-180
-      standard_names:
-        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
-        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
-        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
-        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
-        CMAGZZ_A: ADCP_correlation_magnitude_average raw
-        LERRAP01: error_velocity raw
-        LERRAP01_QC: error_velocity QC
-        PCGDAP01: Percent_good_beam_1 raw
-        PCGDAP02: Percent_good_beam_2 raw
-        PCGDAP03: Percent_good_beam_3 raw
-        PCGDAP04: Percent_good_beam_4 raw
-        POSITION_QC_flag: aggregate_quality_flag
-        PTCH01: platform_pitch
-        ROLL01: platform_roll
-        TEMP_QC: sea_water_temperature
-        TIME_QC_flag: aggregate_quality_flat
-        TNIHCE01: ADCP_echo_intensity_beam_1 raw
-        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
-        TNIHCE02: ADCP_echo_intensity_beam_2 raw
-        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
-        TNIHCE03: ADCP_echo_intensity_beam_3 raw
-        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
-        TNIHCE04: ADCP_echo_intensity_beam_4 raw
-        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
-        TNIHCEA: ADCP_echo_intensity_average raw
-        TNIHCEA_QC: ADCP_echo_intensity_average QC
+      standard_names: *id009
       time_coverage_end: '2025-01-16'
       time_coverage_start: '2024-08-15'
       time_resolution: PT3M
@@ -2052,32 +1146,12 @@ entries:
       - - '{data(6a7d489878a9afb9)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - DEPH: depth
-          method_name: rename
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - depth
-          method_name: set_coords
+      - *id002
+      - *id003
     metadata:
-      axes:
-        T: TIME
-        X: LONGITUDE
-        Y: LATITUDE
-        Z: depth
+      axes: *id004
       dataset_page: https://www.seanoe.org/data/01021/113246/
-      depth_convention:
-        datum_z_m: 0.0
-        inferred:
-          positive: down
-          reason: vertical coordinate 'depth'
-          units: m
-        origin: fixed
-        positive: down
-        units: m
+      depth_convention: *id005
       doi: 10.17882/113246
       duplicate_standard_names: {}
       featureType: timeSeriesProfile
@@ -2089,35 +1163,7 @@ entries:
       geospatial_vertical_max: 26.625000114440915
       geospatial_vertical_min: -9.374999885559085
       lon_convention: -180-180
-      standard_names:
-        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
-        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
-        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
-        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
-        CMAGZZ_A: ADCP_correlation_magnitude_average raw
-        LERRAP01: error_velocity raw
-        LERRAP01_QC: error_velocity QC
-        NSCT_QC: northward_sea_water_velocity
-        PCGDAP01: Percent_good_beam_1 raw
-        PCGDAP02: Percent_good_beam_2 raw
-        PCGDAP03: Percent_good_beam_3 raw
-        PCGDAP04: Percent_good_beam_4 raw
-        POSITION_QC_flag: aggregate_quality_flag
-        PTCH01: platform_pitch
-        ROLL01: platform_roll
-        TIME_QC_flag: aggregate_quality_flat
-        TNIHCE01: ADCP_echo_intensity_beam_1 raw
-        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
-        TNIHCE02: ADCP_echo_intensity_beam_2 raw
-        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
-        TNIHCE03: ADCP_echo_intensity_beam_3 raw
-        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
-        TNIHCE04: ADCP_echo_intensity_beam_4 raw
-        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
-        TNIHCEA: ADCP_echo_intensity_average raw
-        TNIHCEA_QC: ADCP_echo_intensity_average QC
-        VCSP_QC: upward_sea_water_velocity
-        WECT_QC: eastward_sea_water_velocity
+      standard_names: *id006
       time_coverage_end: '2025-04-28'
       time_coverage_start: '2025-02-17'
       time_resolution: PT3M
@@ -2138,23 +1184,7 @@ entries:
       - '{data(32ebe626dc1d0014)}'
       chunks: {}
       decode_times: false
-      drop_variables:
-      - WECT
-      - WECT_flag
-      - NSCT
-      - NSCT_flag
-      - VCSP
-      - VCSP_flag
-      - TEMP
-      - TEMP_flag
-      - PRES
-      - PRES_QC
-      - PRES_flag
-      - DEPH_QC_flag
-      - WECT_QC
-      - NSCT_QC
-      - VCSP_QC
-      - DEPH
+      drop_variables: *id007
       engine: h5netcdf
     metadata:
       axes:
@@ -2162,11 +1192,7 @@ entries:
         X: LONGITUDE
         Y: LATITUDE
       dataset_page: https://www.seanoe.org/data/01021/113246/
-      depth_convention:
-        datum_z_m: 0.0
-        origin: fixed
-        positive: down
-        units: m
+      depth_convention: *id008
       doi: 10.17882/113246
       duplicate_standard_names: {}
       featureType: timeSeries
@@ -2178,33 +1204,7 @@ entries:
       geospatial_vertical_max: 32.835165390303196
       geospatial_vertical_min: 32.835165390303196
       lon_convention: -180-180
-      standard_names:
-        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
-        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
-        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
-        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
-        CMAGZZ_A: ADCP_correlation_magnitude_average raw
-        LERRAP01: error_velocity raw
-        LERRAP01_QC: error_velocity QC
-        PCGDAP01: Percent_good_beam_1 raw
-        PCGDAP02: Percent_good_beam_2 raw
-        PCGDAP03: Percent_good_beam_3 raw
-        PCGDAP04: Percent_good_beam_4 raw
-        POSITION_QC_flag: aggregate_quality_flag
-        PTCH01: platform_pitch
-        ROLL01: platform_roll
-        TEMP_QC: sea_water_temperature
-        TIME_QC_flag: aggregate_quality_flat
-        TNIHCE01: ADCP_echo_intensity_beam_1 raw
-        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
-        TNIHCE02: ADCP_echo_intensity_beam_2 raw
-        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
-        TNIHCE03: ADCP_echo_intensity_beam_3 raw
-        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
-        TNIHCE04: ADCP_echo_intensity_beam_4 raw
-        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
-        TNIHCEA: ADCP_echo_intensity_average raw
-        TNIHCEA_QC: ADCP_echo_intensity_average QC
+      standard_names: *id009
       time_coverage_end: '2025-04-28'
       time_coverage_start: '2025-02-17'
       time_resolution: PT3M
@@ -2224,32 +1224,12 @@ entries:
       - - '{data(15017db7c70acc6d)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - DEPH: depth
-          method_name: rename
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - depth
-          method_name: set_coords
+      - *id002
+      - *id003
     metadata:
-      axes:
-        T: TIME
-        X: LONGITUDE
-        Y: LATITUDE
-        Z: depth
+      axes: *id004
       dataset_page: https://www.seanoe.org/data/01021/113246/
-      depth_convention:
-        datum_z_m: 0.0
-        inferred:
-          positive: down
-          reason: vertical coordinate 'depth'
-          units: m
-        origin: fixed
-        positive: down
-        units: m
+      depth_convention: *id005
       doi: 10.17882/113246
       duplicate_standard_names: {}
       featureType: timeSeriesProfile
@@ -2261,35 +1241,7 @@ entries:
       geospatial_vertical_max: 23.482999866485596
       geospatial_vertical_min: -8.517000133514404
       lon_convention: -180-180
-      standard_names:
-        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
-        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
-        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
-        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
-        CMAGZZ_A: ADCP_correlation_magnitude_average raw
-        LERRAP01: error_velocity raw
-        LERRAP01_QC: error_velocity QC
-        NSCT_QC: northward_sea_water_velocity
-        PCGDAP01: Percent_good_beam_1 raw
-        PCGDAP02: Percent_good_beam_2 raw
-        PCGDAP03: Percent_good_beam_3 raw
-        PCGDAP04: Percent_good_beam_4 raw
-        POSITION_QC_flag: aggregate_quality_flag
-        PTCH01: platform_pitch
-        ROLL01: platform_roll
-        TIME_QC_flag: aggregate_quality_flat
-        TNIHCE01: ADCP_echo_intensity_beam_1 raw
-        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
-        TNIHCE02: ADCP_echo_intensity_beam_2 raw
-        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
-        TNIHCE03: ADCP_echo_intensity_beam_3 raw
-        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
-        TNIHCE04: ADCP_echo_intensity_beam_4 raw
-        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
-        TNIHCEA: ADCP_echo_intensity_average raw
-        TNIHCEA_QC: ADCP_echo_intensity_average QC
-        VCSP_QC: upward_sea_water_velocity
-        WECT_QC: eastward_sea_water_velocity
+      standard_names: *id006
       time_coverage_end: '2024-08-14'
       time_coverage_start: '2024-04-04'
       time_resolution: PT10M
@@ -2310,23 +1262,7 @@ entries:
       - '{data(1a6be721e8062715)}'
       chunks: {}
       decode_times: false
-      drop_variables:
-      - WECT
-      - WECT_flag
-      - NSCT
-      - NSCT_flag
-      - VCSP
-      - VCSP_flag
-      - TEMP
-      - TEMP_flag
-      - PRES
-      - PRES_QC
-      - PRES_flag
-      - DEPH_QC_flag
-      - WECT_QC
-      - NSCT_QC
-      - VCSP_QC
-      - DEPH
+      drop_variables: *id007
       engine: h5netcdf
     metadata:
       axes:
@@ -2334,11 +1270,7 @@ entries:
         X: LONGITUDE
         Y: LATITUDE
       dataset_page: https://www.seanoe.org/data/01021/113246/
-      depth_convention:
-        datum_z_m: 0.0
-        origin: fixed
-        positive: down
-        units: m
+      depth_convention: *id008
       doi: 10.17882/113246
       duplicate_standard_names: {}
       featureType: timeSeries
@@ -2350,33 +1282,7 @@ entries:
       geospatial_vertical_max: 29.579647463863342
       geospatial_vertical_min: 29.579647463863342
       lon_convention: -180-180
-      standard_names:
-        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
-        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
-        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
-        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
-        CMAGZZ_A: ADCP_correlation_magnitude_average raw
-        LERRAP01: error_velocity raw
-        LERRAP01_QC: error_velocity QC
-        PCGDAP01: Percent_good_beam_1 raw
-        PCGDAP02: Percent_good_beam_2 raw
-        PCGDAP03: Percent_good_beam_3 raw
-        PCGDAP04: Percent_good_beam_4 raw
-        POSITION_QC_flag: aggregate_quality_flag
-        PTCH01: platform_pitch
-        ROLL01: platform_roll
-        TEMP_QC: sea_water_temperature
-        TIME_QC_flag: aggregate_quality_flat
-        TNIHCE01: ADCP_echo_intensity_beam_1 raw
-        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
-        TNIHCE02: ADCP_echo_intensity_beam_2 raw
-        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
-        TNIHCE03: ADCP_echo_intensity_beam_3 raw
-        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
-        TNIHCE04: ADCP_echo_intensity_beam_4 raw
-        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
-        TNIHCEA: ADCP_echo_intensity_average raw
-        TNIHCEA_QC: ADCP_echo_intensity_average QC
+      standard_names: *id009
       time_coverage_end: '2024-08-14'
       time_coverage_start: '2024-04-04'
       time_resolution: PT10M
@@ -2396,32 +1302,12 @@ entries:
       - - '{data(e1f0c76b838b1944)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - DEPH: depth
-          method_name: rename
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - depth
-          method_name: set_coords
+      - *id002
+      - *id003
     metadata:
-      axes:
-        T: TIME
-        X: LONGITUDE
-        Y: LATITUDE
-        Z: depth
+      axes: *id004
       dataset_page: https://www.seanoe.org/data/01021/113246/
-      depth_convention:
-        datum_z_m: 0.0
-        inferred:
-          positive: down
-          reason: vertical coordinate 'depth'
-          units: m
-        origin: fixed
-        positive: down
-        units: m
+      depth_convention: *id005
       doi: 10.17882/113246
       duplicate_standard_names: {}
       featureType: timeSeriesProfile
@@ -2433,35 +1319,7 @@ entries:
       geospatial_vertical_max: 23.87700015258789
       geospatial_vertical_min: -8.12299984741211
       lon_convention: -180-180
-      standard_names:
-        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
-        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
-        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
-        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
-        CMAGZZ_A: ADCP_correlation_magnitude_average raw
-        LERRAP01: error_velocity raw
-        LERRAP01_QC: error_velocity QC
-        NSCT_QC: northward_sea_water_velocity
-        PCGDAP01: Percent_good_beam_1 raw
-        PCGDAP02: Percent_good_beam_2 raw
-        PCGDAP03: Percent_good_beam_3 raw
-        PCGDAP04: Percent_good_beam_4 raw
-        POSITION_QC_flag: aggregate_quality_flag
-        PTCH01: platform_pitch
-        ROLL01: platform_roll
-        TIME_QC_flag: aggregate_quality_flat
-        TNIHCE01: ADCP_echo_intensity_beam_1 raw
-        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
-        TNIHCE02: ADCP_echo_intensity_beam_2 raw
-        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
-        TNIHCE03: ADCP_echo_intensity_beam_3 raw
-        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
-        TNIHCE04: ADCP_echo_intensity_beam_4 raw
-        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
-        TNIHCEA: ADCP_echo_intensity_average raw
-        TNIHCEA_QC: ADCP_echo_intensity_average QC
-        VCSP_QC: upward_sea_water_velocity
-        WECT_QC: eastward_sea_water_velocity
+      standard_names: *id006
       time_coverage_end: '2025-02-17'
       time_coverage_start: '2024-08-14'
       time_resolution: PT3M
@@ -2482,23 +1340,7 @@ entries:
       - '{data(2bc949cdcb335313)}'
       chunks: {}
       decode_times: false
-      drop_variables:
-      - WECT
-      - WECT_flag
-      - NSCT
-      - NSCT_flag
-      - VCSP
-      - VCSP_flag
-      - TEMP
-      - TEMP_flag
-      - PRES
-      - PRES_QC
-      - PRES_flag
-      - DEPH_QC_flag
-      - WECT_QC
-      - NSCT_QC
-      - VCSP_QC
-      - DEPH
+      drop_variables: *id007
       engine: h5netcdf
     metadata:
       axes:
@@ -2506,11 +1348,7 @@ entries:
         X: LONGITUDE
         Y: LATITUDE
       dataset_page: https://www.seanoe.org/data/01021/113246/
-      depth_convention:
-        datum_z_m: 0.0
-        origin: fixed
-        positive: down
-        units: m
+      depth_convention: *id008
       doi: 10.17882/113246
       duplicate_standard_names: {}
       featureType: timeSeries
@@ -2522,33 +1360,7 @@ entries:
       geospatial_vertical_max: 30.02182655057039
       geospatial_vertical_min: 30.02182655057039
       lon_convention: -180-180
-      standard_names:
-        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
-        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
-        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
-        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
-        CMAGZZ_A: ADCP_correlation_magnitude_average raw
-        LERRAP01: error_velocity raw
-        LERRAP01_QC: error_velocity QC
-        PCGDAP01: Percent_good_beam_1 raw
-        PCGDAP02: Percent_good_beam_2 raw
-        PCGDAP03: Percent_good_beam_3 raw
-        PCGDAP04: Percent_good_beam_4 raw
-        POSITION_QC_flag: aggregate_quality_flag
-        PTCH01: platform_pitch
-        ROLL01: platform_roll
-        TEMP_QC: sea_water_temperature
-        TIME_QC_flag: aggregate_quality_flat
-        TNIHCE01: ADCP_echo_intensity_beam_1 raw
-        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
-        TNIHCE02: ADCP_echo_intensity_beam_2 raw
-        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
-        TNIHCE03: ADCP_echo_intensity_beam_3 raw
-        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
-        TNIHCE04: ADCP_echo_intensity_beam_4 raw
-        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
-        TNIHCEA: ADCP_echo_intensity_average raw
-        TNIHCEA_QC: ADCP_echo_intensity_average QC
+      standard_names: *id009
       time_coverage_end: '2025-02-17'
       time_coverage_start: '2024-08-14'
       time_resolution: PT3M
@@ -2568,32 +1380,12 @@ entries:
       - - '{data(594099de15e82b2c)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - DEPH: depth
-          method_name: rename
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - depth
-          method_name: set_coords
+      - *id002
+      - *id003
     metadata:
-      axes:
-        T: TIME
-        X: LONGITUDE
-        Y: LATITUDE
-        Z: depth
+      axes: *id004
       dataset_page: https://www.seanoe.org/data/01021/113246/
-      depth_convention:
-        datum_z_m: 0.0
-        inferred:
-          positive: down
-          reason: vertical coordinate 'depth'
-          units: m
-        origin: fixed
-        positive: down
-        units: m
+      depth_convention: *id005
       doi: 10.17882/113246
       duplicate_standard_names: {}
       featureType: timeSeriesProfile
@@ -2605,35 +1397,7 @@ entries:
       geospatial_vertical_max: 23.62800011444092
       geospatial_vertical_min: -8.371999885559081
       lon_convention: -180-180
-      standard_names:
-        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
-        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
-        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
-        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
-        CMAGZZ_A: ADCP_correlation_magnitude_average raw
-        LERRAP01: error_velocity raw
-        LERRAP01_QC: error_velocity QC
-        NSCT_QC: northward_sea_water_velocity
-        PCGDAP01: Percent_good_beam_1 raw
-        PCGDAP02: Percent_good_beam_2 raw
-        PCGDAP03: Percent_good_beam_3 raw
-        PCGDAP04: Percent_good_beam_4 raw
-        POSITION_QC_flag: aggregate_quality_flag
-        PTCH01: platform_pitch
-        ROLL01: platform_roll
-        TIME_QC_flag: aggregate_quality_flat
-        TNIHCE01: ADCP_echo_intensity_beam_1 raw
-        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
-        TNIHCE02: ADCP_echo_intensity_beam_2 raw
-        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
-        TNIHCE03: ADCP_echo_intensity_beam_3 raw
-        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
-        TNIHCE04: ADCP_echo_intensity_beam_4 raw
-        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
-        TNIHCEA: ADCP_echo_intensity_average raw
-        TNIHCEA_QC: ADCP_echo_intensity_average QC
-        VCSP_QC: upward_sea_water_velocity
-        WECT_QC: eastward_sea_water_velocity
+      standard_names: *id006
       time_coverage_end: '2025-04-28'
       time_coverage_start: '2025-02-17'
       time_resolution: PT3M
@@ -2654,23 +1418,7 @@ entries:
       - '{data(e8f71ee01a7f3789)}'
       chunks: {}
       decode_times: false
-      drop_variables:
-      - WECT
-      - WECT_flag
-      - NSCT
-      - NSCT_flag
-      - VCSP
-      - VCSP_flag
-      - TEMP
-      - TEMP_flag
-      - PRES
-      - PRES_QC
-      - PRES_flag
-      - DEPH_QC_flag
-      - WECT_QC
-      - NSCT_QC
-      - VCSP_QC
-      - DEPH
+      drop_variables: *id007
       engine: h5netcdf
     metadata:
       axes:
@@ -2678,11 +1426,7 @@ entries:
         X: LONGITUDE
         Y: LATITUDE
       dataset_page: https://www.seanoe.org/data/01021/113246/
-      depth_convention:
-        datum_z_m: 0.0
-        origin: fixed
-        positive: down
-        units: m
+      depth_convention: *id008
       doi: 10.17882/113246
       duplicate_standard_names: {}
       featureType: timeSeries
@@ -2694,33 +1438,7 @@ entries:
       geospatial_vertical_max: 29.765566085847833
       geospatial_vertical_min: 29.765566085847833
       lon_convention: -180-180
-      standard_names:
-        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
-        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
-        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
-        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
-        CMAGZZ_A: ADCP_correlation_magnitude_average raw
-        LERRAP01: error_velocity raw
-        LERRAP01_QC: error_velocity QC
-        PCGDAP01: Percent_good_beam_1 raw
-        PCGDAP02: Percent_good_beam_2 raw
-        PCGDAP03: Percent_good_beam_3 raw
-        PCGDAP04: Percent_good_beam_4 raw
-        POSITION_QC_flag: aggregate_quality_flag
-        PTCH01: platform_pitch
-        ROLL01: platform_roll
-        TEMP_QC: sea_water_temperature
-        TIME_QC_flag: aggregate_quality_flat
-        TNIHCE01: ADCP_echo_intensity_beam_1 raw
-        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
-        TNIHCE02: ADCP_echo_intensity_beam_2 raw
-        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
-        TNIHCE03: ADCP_echo_intensity_beam_3 raw
-        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
-        TNIHCE04: ADCP_echo_intensity_beam_4 raw
-        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
-        TNIHCEA: ADCP_echo_intensity_average raw
-        TNIHCEA_QC: ADCP_echo_intensity_average QC
+      standard_names: *id009
       time_coverage_end: '2025-04-28'
       time_coverage_start: '2025-02-17'
       time_resolution: PT3M
@@ -2740,32 +1458,12 @@ entries:
       - - '{data(04f55911552b0b90)}'
         - []
         - {}
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - DEPH: depth
-          method_name: rename
-      - - '{func(intake.readers.transform:Method)}'
-        - []
-        - args:
-          - depth
-          method_name: set_coords
+      - *id002
+      - *id003
     metadata:
-      axes:
-        T: TIME
-        X: LONGITUDE
-        Y: LATITUDE
-        Z: depth
+      axes: *id004
       dataset_page: https://www.seanoe.org/data/01021/113246/
-      depth_convention:
-        datum_z_m: 0.0
-        inferred:
-          positive: down
-          reason: vertical coordinate 'depth'
-          units: m
-        origin: fixed
-        positive: down
-        units: m
+      depth_convention: *id005
       doi: 10.17882/113246
       duplicate_standard_names: {}
       featureType: timeSeriesProfile
@@ -2777,35 +1475,7 @@ entries:
       geospatial_vertical_max: 20.634000095367433
       geospatial_vertical_min: -7.365999904632567
       lon_convention: -180-180
-      standard_names:
-        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
-        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
-        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
-        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
-        CMAGZZ_A: ADCP_correlation_magnitude_average raw
-        LERRAP01: error_velocity raw
-        LERRAP01_QC: error_velocity QC
-        NSCT_QC: northward_sea_water_velocity
-        PCGDAP01: Percent_good_beam_1 raw
-        PCGDAP02: Percent_good_beam_2 raw
-        PCGDAP03: Percent_good_beam_3 raw
-        PCGDAP04: Percent_good_beam_4 raw
-        POSITION_QC_flag: aggregate_quality_flag
-        PTCH01: platform_pitch
-        ROLL01: platform_roll
-        TIME_QC_flag: aggregate_quality_flat
-        TNIHCE01: ADCP_echo_intensity_beam_1 raw
-        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
-        TNIHCE02: ADCP_echo_intensity_beam_2 raw
-        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
-        TNIHCE03: ADCP_echo_intensity_beam_3 raw
-        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
-        TNIHCE04: ADCP_echo_intensity_beam_4 raw
-        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
-        TNIHCEA: ADCP_echo_intensity_average raw
-        TNIHCEA_QC: ADCP_echo_intensity_average QC
-        VCSP_QC: upward_sea_water_velocity
-        WECT_QC: eastward_sea_water_velocity
+      standard_names: *id006
       time_coverage_end: '2024-08-15'
       time_coverage_start: '2024-04-04'
       time_resolution: PT10M
@@ -2826,23 +1496,7 @@ entries:
       - '{data(157f0bbbf6112ee4)}'
       chunks: {}
       decode_times: false
-      drop_variables:
-      - WECT
-      - WECT_flag
-      - NSCT
-      - NSCT_flag
-      - VCSP
-      - VCSP_flag
-      - TEMP
-      - TEMP_flag
-      - PRES
-      - PRES_QC
-      - PRES_flag
-      - DEPH_QC_flag
-      - WECT_QC
-      - NSCT_QC
-      - VCSP_QC
-      - DEPH
+      drop_variables: *id007
       engine: h5netcdf
     metadata:
       axes:
@@ -2850,11 +1504,7 @@ entries:
         X: LONGITUDE
         Y: LATITUDE
       dataset_page: https://www.seanoe.org/data/01021/113246/
-      depth_convention:
-        datum_z_m: 0.0
-        origin: fixed
-        positive: down
-        units: m
+      depth_convention: *id008
       doi: 10.17882/113246
       duplicate_standard_names: {}
       featureType: timeSeries
@@ -2866,33 +1516,7 @@ entries:
       geospatial_vertical_max: 26.729933123028403
       geospatial_vertical_min: 26.729933123028403
       lon_convention: -180-180
-      standard_names:
-        CMAGZZ01: ADCP_correlation_magnitude_beam_1 raw
-        CMAGZZ02: ADCP_correlation_magnitude_beam_2 raw
-        CMAGZZ03: ADCP_correlation_magnitude_beam_3 raw
-        CMAGZZ04: ADCP_correlation_magnitude_beam_4 raw
-        CMAGZZ_A: ADCP_correlation_magnitude_average raw
-        LERRAP01: error_velocity raw
-        LERRAP01_QC: error_velocity QC
-        PCGDAP01: Percent_good_beam_1 raw
-        PCGDAP02: Percent_good_beam_2 raw
-        PCGDAP03: Percent_good_beam_3 raw
-        PCGDAP04: Percent_good_beam_4 raw
-        POSITION_QC_flag: aggregate_quality_flag
-        PTCH01: platform_pitch
-        ROLL01: platform_roll
-        TEMP_QC: sea_water_temperature
-        TIME_QC_flag: aggregate_quality_flat
-        TNIHCE01: ADCP_echo_intensity_beam_1 raw
-        TNIHCE01_QC: ADCP_echo_intensity_beam_1 QC
-        TNIHCE02: ADCP_echo_intensity_beam_2 raw
-        TNIHCE02_QC: ADCP_echo_intensity_beam_2 QC
-        TNIHCE03: ADCP_echo_intensity_beam_3 raw
-        TNIHCE03_QC: ADCP_echo_intensity_beam_3 QC
-        TNIHCE04: ADCP_echo_intensity_beam_4 raw
-        TNIHCE04_QC: ADCP_echo_intensity_beam_4 QC
-        TNIHCEA: ADCP_echo_intensity_average raw
-        TNIHCEA_QC: ADCP_echo_intensity_average QC
+      standard_names: *id009
       time_coverage_end: '2024-08-15'
       time_coverage_start: '2024-04-04'
       time_resolution: PT10M
@@ -2908,20 +1532,7 @@ entries:
       - '{data(2bc949cdcb335313)}'
       chunks: {}
       decode_times: false
-      drop_variables:
-      - WECT
-      - WECT_flag
-      - NSCT
-      - NSCT_flag
-      - VCSP
-      - VCSP_flag
-      - TEMP
-      - TEMP_flag
-      - PRES
-      - PRES_QC
-      - PRES_flag
-      - DEPH_QC_flag
-      - TEMP_QC
+      drop_variables: *id001
       engine: h5netcdf
     metadata: {}
     output_instance: xarray:Dataset

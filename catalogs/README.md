@@ -4,6 +4,8 @@ These [intake](https://intake.readthedocs.io) catalogs describe the SEANOE Hvalf
 
 Each catalog records where its data lives, how to read it (columns, time axis, quality flags) and what it holds (standard names, units, how depth is measured). The data files are downloaded on first use and cached locally.
 
+Blocks that repeat across entries, such as the units, standard names, QC flags and shared reading steps, are written once and referenced with YAML anchors and aliases (`&id007` … `*id007`). A YAML reader expands them, so each entry still loads with its full definition.
+
 | Catalog | SEANOE dataset | File read | Entries | Used in the skill table for |
 |---|---|---|---|---|
 | `seanoe_discrete_samples.yaml` | Discrete water samples, [10.17882/110401](https://doi.org/10.17882/110401) | [`133793.csv`](https://www.seanoe.org/data/00992/110401/data/133793.csv) | one per station, HV1–HV12 | temperature, salinity, alkalinity, DIC, silicate, phosphate, ammonium, nitrate + nitrite |
