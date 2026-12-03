@@ -22,10 +22,6 @@ Blocks that repeat across entries, such as the units, standard names, QC flags a
 - **Moored CTDs** keep the provider's quality-controlled series (`_qc` columns). Each instrument is fixed relative to mean sea level, at its record's median pressure.
 - **ADCPs** keep the quality-controlled velocities and temperature. The velocities are depth × time, with bin depths from a fixed datum near mean sea level. The single temperature sensor is a separate entry, `adcp_mooring_<name>_temperature`.
 
-## The CTD casts: temporary local copy
-
-SEANOE has replaced the CTD-cast spreadsheet (`124334.xlsx`) with a CSV file (`133792.csv`). In most rows of that CSV the decimal point is misplaced: a latitude of 64.2638 appears as 642.638, and a salinity of 34.4795 as 344.795. Until a corrected file is published, `seanoe_ctd_profiles_timeSeriesProfiles.yaml` reads a copy of the original spreadsheet, downloaded from SEANOE on 2026-04-27 by `data/obs_data_staging.ipynb`. It is at `/anvil/projects/x-ees250129/x-uheede/C-Star-in-Hvalfjordur/data/raw/seanoe_hvalfjordur/2026-04-27/seanoe_110439/ctd_profiles_qc.xlsx`, so this one catalog only works on Anvil for now. Reading the spreadsheet needs `openpyxl`.
-
 ## Model catalogs
 
 `analysis/model_skill_metrics.ipynb` also writes the model catalogs here (`iceland2.yaml`, `iceland2_velocity_10min.yaml` and their `.sources.json` records). They hold absolute paths to the model output and are not tracked by git.
