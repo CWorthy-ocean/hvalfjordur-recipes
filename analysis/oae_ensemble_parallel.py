@@ -296,6 +296,9 @@ def bgc_extrema_and_fields(path, depth_levels):
 
     The anomaly is formed on the model grid and then regridded. Regridding is linear, so
     this equals the difference of the two regridded fields, at half the regridding work.
+
+    `DIC_anom_at_max_ALK` is the DIC anomaly in the cell (depth, lat, lon) that holds the
+    largest ALK anomaly of the record, i.e. the cell `max_ALK_anom` is taken from.
     """
     roms_output = _open(path)
     ds = roms_output.ds
@@ -304,18 +307,28 @@ def bgc_extrema_and_fields(path, depth_levels):
     roms_output.ds = ds
 
     regridded = roms_output.regrid(depth_levels=depth_levels, var_names=["ALK_anom", "DIC_anom"])
-    alk_anom, dic_anom = regridded["ALK_anom"], regridded["DIC_anom"]
+    regridded = regridded[["ALK_anom", "DIC_anom"]]
     volume = ["depth", "lat", "lon"]
-    result = xr.Dataset(
-        {
-            "max_ALK_anom": alk_anom.max(volume),
-            "max_ALK_surface_anom": alk_anom.isel(depth=0).max(["lat", "lon"]),
-            "max_DIC_anom": dic_anom.max(volume),
-            "ALK_anom": alk_anom.sel(depth=1, method="nearest"),
-            "DIC_anom": dic_anom.sel(depth=1, method="nearest"),
-        }
-    )
-    return _compute_by_record(result).drop_vars("depth", errors="ignore")
+
+    def extrema_and_fields(record):
+        """The saved quantities of one record, which is in memory."""
+        alk_anom, dic_anom = record["ALK_anom"], record["DIC_anom"]
+        at_max_alk = alk_anom.argmax(volume)  # indices of the cell with the largest ALK anomaly
+        return xr.Dataset(
+            {
+                "max_ALK_anom": alk_anom.max(volume),
+                "max_ALK_surface_anom": alk_anom.isel(depth=0).max(["lat", "lon"]),
+                "max_DIC_anom": dic_anom.max(volume),
+                # reset_coords: drop the depth, lat and lon of that cell, which change in time
+                "DIC_anom_at_max_ALK": dic_anom.isel(at_max_alk).reset_coords(drop=True),
+                "ALK_anom": alk_anom.sel(depth=1, method="nearest"),
+                "DIC_anom": dic_anom.sel(depth=1, method="nearest"),
+            }
+        )
+
+    # One record in memory at a time, as in _compute_by_record
+    records = [extrema_and_fields(regridded.isel(time=[i]).compute()) for i in range(regridded.sizes["time"])]
+    return xr.concat(records, dim="time").drop_vars("depth", errors="ignore")
 
 
 def dia_extrema_and_fields(path, depth_levels):
