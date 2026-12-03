@@ -19,7 +19,7 @@ archive/    files from the old layout, kept locally and not tracked (see archive
 ## Workflow
 
 1. **Set up and run the model.** See [setup/README.md](setup/README.md) for the nesting chain (Iceland0 2.5 km → Iceland1 750 m → Iceland2 200 m → Iceland3 50 m), what each domain folder contains, and the order of operations.
-2. **Stage the observations.** [data/obs_data_staging.ipynb](data/obs_data_staging.ipynb) downloads the SEANOE Hvalfjörður datasets into `data/raw/` and unpacks them into `data/staged/`. [data/obs_catalogs.ipynb](data/obs_catalogs.ipynb) shows how the SEANOE catalogs in `catalogs/` were built; `analysis/model_skill_metrics.ipynb` reads the observations through them.
+2. **Stage the observations.** [data/obs_data_staging.ipynb](data/obs_data_staging.ipynb) downloads the SEANOE Hvalfjörður datasets into `data/raw/` and unpacks them into `data/staged/`. `analysis/model_skill_metrics.ipynb` reads the observations through the intake catalogs in `catalogs/`; [catalogs/README.md](catalogs/README.md) lists their sources.
 3. **Analyze.** The notebooks in [analysis/](analysis/):
 
 | Notebook | Content |
@@ -35,7 +35,7 @@ archive/    files from the old layout, kept locally and not tracked (see archive
 
 The notebooks run on Anvil and read model output and intermediate files from absolute paths there; adapt the paths in each notebook's configuration cell to run them elsewhere.
 
-`model_skill_metrics.ipynb` and `obs_catalogs.ipynb` need [ocean-metrics](https://ocean-metrics.readthedocs.io): `conda install -c conda-forge ocean-metrics`, or `pip install "ocean-metrics[all]" openpyxl` (openpyxl reads the CTD-cast spreadsheet).
+`model_skill_metrics.ipynb` needs [ocean-metrics](https://ocean-metrics.readthedocs.io): `conda install -c conda-forge ocean-metrics`, or `pip install "ocean-metrics[all]" openpyxl` (openpyxl reads the CTD-cast spreadsheet).
 
 ## Documentation site
 

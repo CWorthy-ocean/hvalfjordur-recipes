@@ -20,7 +20,6 @@ project:
     - title: Observations
       children:
         - file: data/obs_data_staging.ipynb
-        - file: data/obs_catalogs.ipynb
     - title: Site and grids
       children:
         - file: analysis/site_description.ipynb
