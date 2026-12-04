@@ -58,4 +58,5 @@ The six ensemble members release alkalinity in July (CDR1–3) or November (CDR4
 - **`mixed_layer_depth.ipynb`**: the seasonal mixed-layer depth following Stevens (2010), used to compute the fraction of added alkalinity in the mixed layer.
 - **`OAE_ensemble.ipynb`**: turns the ROMS output of the ensemble into the intermediate files (inventories, CDR metrics, extrema, mean fields, snapshots) that the analysis plots.
 - **`oae_analysis.ipynb`**: the OAE figures: added alkalinity and its mixed-layer fraction, surface fields and extrema, sensitivity to the carbonate background, cumulative CO₂ uptake and CDR efficiency, and release snapshots.
+- **`oae_analysis_perlmutter.ipynb`**: a copy of `oae_analysis.ipynb` that reads the intermediate files from Perlmutter.
 - **`detectability_limits.ipynb`**: detectability limits for the OAE signal, from the variability of mooring pH, alkalinity and DIC at station HV10, and moored pCO₂.

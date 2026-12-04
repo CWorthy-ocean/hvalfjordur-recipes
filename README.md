@@ -31,6 +31,7 @@ archive/    files from the old layout, kept locally and not tracked (see archive
 | `sf6_observations.ipynb`, `sf6_model.ipynb` | SF₆ tracer release: observations and modelled dye |
 | `model_solution.ipynb` | Currents in the Iceland3 solution |
 | `mixed_layer_depth.ipynb` → `OAE_ensemble.ipynb` → `oae_analysis.ipynb` | OAE ensemble (CDR1–6): mixed-layer depth, pre-processing into intermediate files, figures |
+| `oae_analysis_perlmutter.ipynb` | Copy of `oae_analysis.ipynb` that reads the intermediate files from Perlmutter (`/global/cfs/cdirs/m4632/uheede/`) |
 | `detectability_limits.ipynb` | Detectability limits of the OAE signal |
 
 The notebooks run on Anvil and read model output and intermediate files from absolute paths there; adapt the paths in each notebook's configuration cell to run them elsewhere.
