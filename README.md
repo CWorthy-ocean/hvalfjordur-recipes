@@ -27,6 +27,7 @@ archive/    files from the old layout, kept locally and not tracked (see archive
 | `site_description.ipynb`, `grid_overview.ipynb`, `wind_conditions.ipynb` | Site, nested grids, wind and tidal conditions |
 | `ssh_comparison.ipynb`, `velocity_analysis.ipynb` | Sea level and currents vs. tide gauge and ADCP |
 | `ctd_comparison.ipynb`, `bgc_analysis.ipynb`, `pCO2_bias_calculation.ipynb` | Hydrography, carbonate system and nutrients vs. CTD, bottle and mooring data |
+| `bgc_analysis_fast.ipynb` | Same figures as `bgc_analysis.ipynb`, reading only the model records at the observation dates (with `bgc_station_parallel.py`); set up for the `Iceland2_glodap_woa` output on Perlmutter |
 | `sf6_observations.ipynb`, `sf6_model.ipynb` | SF₆ tracer release: observations and modelled dye |
 | `model_solution.ipynb` | Currents in the Iceland3 solution |
 | `mixed_layer_depth.ipynb` → `OAE_ensemble.ipynb` → `oae_analysis.ipynb` | OAE ensemble (CDR1–6): mixed-layer depth, pre-processing into intermediate files, figures |
