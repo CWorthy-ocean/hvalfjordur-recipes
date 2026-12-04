@@ -32,6 +32,8 @@ archive/    files from the old layout, kept locally and not tracked (see archive
 | `model_solution.ipynb` | Currents in the Iceland3 solution |
 | `mixed_layer_depth.ipynb` → `OAE_ensemble.ipynb` → `oae_analysis.ipynb` | OAE ensemble (CDR1–6): mixed-layer depth, pre-processing into intermediate files, figures |
 | `oae_analysis_perlmutter.ipynb` | Copy of `oae_analysis.ipynb` that reads the intermediate files from Perlmutter (`/global/cfs/cdirs/m4632/uheede/`) |
+| `mixed_layer_depth_perlmutter.ipynb` | `mixed_layer_depth.ipynb` with the paths of Perlmutter, and the same calculation and figures for the earlier simulation `Iceland3_MARBL_2024` |
+| `alk_near_release_perlmutter.ipynb` | Added alkalinity in the upper 10 m within 2 km of the release site: the earlier runs (`Iceland3_MARBL_2024_CDR{n}`) against the r2 runs, on Perlmutter |
 | `detectability_limits.ipynb` | Detectability limits of the OAE signal |
 
 The notebooks run on Anvil and read model output and intermediate files from absolute paths there; adapt the paths in each notebook's configuration cell to run them elsewhere.
