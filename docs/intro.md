@@ -29,7 +29,7 @@ Each domain is described by a C-Star **forge blueprint**, and its runs by one or
 ## Observations
 
 - **`obs_data_staging.ipynb`**: downloads the SEANOE Hvalfjörður datasets (CTD profiles, discrete samples, mooring CTD and ADCP data) into `data/raw/` and unpacks them into `data/staged/`.
-- **`catalogs/`** (not a notebook): the five intake catalogs through which [ocean-metrics](https://github.com/CWorthy-ocean/ocean-metrics) reads the SEANOE observations for `model_skill_metrics.ipynb`: discrete samples, bottle O₂, CTD casts, moored CTDs and ADCPs. `catalogs/README.md` lists their sources and the choices built into them. The CTD casts are read for now from a local copy on Anvil, until SEANOE publishes a corrected file.
+- **`catalogs/`** (not a notebook): the five intake catalogs through which [ocean-metrics](https://github.com/CWorthy-ocean/ocean-metrics) reads the SEANOE observations for `model_skill_metrics.ipynb`: discrete samples, bottle O₂, CTD casts, moored CTDs and ADCPs. `catalogs/README.md` lists their sources and the choices built into them.
 
 ## Site and grids
 
