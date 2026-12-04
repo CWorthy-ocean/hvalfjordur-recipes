@@ -11,6 +11,7 @@ setup/      per-domain forge blueprints, workplans and inputs prepared outside f
 data/       observed data: staging notebook, field data files; raw/ and staged/ are not tracked
 analysis/   model–observation comparison and OAE analysis notebooks, and the roms_regrid.py helper
 docs/       introduction page of the documentation site
+catalogs/   intake catalogs of the SEANOE observations, read by ocean-metrics (model catalogs are built here too, not tracked)
 images/     photographs and logos used by the documentation site
 archive/    files from the old layout, kept locally and not tracked (see archive/README.md)
 ```
@@ -18,12 +19,13 @@ archive/    files from the old layout, kept locally and not tracked (see archive
 ## Workflow
 
 1. **Set up and run the model.** See [setup/README.md](setup/README.md) for the nesting chain (Iceland0 2.5 km → Iceland1 750 m → Iceland2 200 m → Iceland3 50 m), what each domain folder contains, and the order of operations.
-2. **Stage the observations.** [data/obs_data_staging.ipynb](data/obs_data_staging.ipynb) downloads the SEANOE Hvalfjörður datasets into `data/raw/` and unpacks them into `data/staged/`.
+2. **Stage the observations.** [data/obs_data_staging.ipynb](data/obs_data_staging.ipynb) downloads the SEANOE Hvalfjörður datasets into `data/raw/` and unpacks them into `data/staged/`. `analysis/model_skill_metrics.ipynb` reads the observations through the intake catalogs in `catalogs/`; [catalogs/README.md](catalogs/README.md) lists their sources.
 3. **Analyze.** The notebooks in [analysis/](analysis/):
 
 | Notebook | Content |
 |---|---|
 | `site_description.ipynb`, `grid_overview.ipynb`, `wind_conditions.ipynb` | Site, nested grids, wind and tidal conditions |
+| `model_skill_metrics.ipynb` | Skill metrics table (R², RMSE, seasonal bias) of Iceland2 vs. all SEANOE observations, with [ocean-metrics](https://github.com/CWorthy-ocean/ocean-metrics) |
 | `ssh_comparison.ipynb`, `velocity_analysis.ipynb` | Sea level and currents vs. tide gauge and ADCP |
 | `ctd_comparison.ipynb`, `bgc_analysis.ipynb`, `pCO2_bias_calculation.ipynb` | Hydrography, carbonate system and nutrients vs. CTD, bottle and mooring data |
 | `sf6_observations.ipynb`, `sf6_model.ipynb` | SF₆ tracer release: observations and modelled dye |
@@ -32,6 +34,8 @@ archive/    files from the old layout, kept locally and not tracked (see archive
 | `detectability_limits.ipynb` | Detectability limits of the OAE signal |
 
 The notebooks run on Anvil and read model output and intermediate files from absolute paths there; adapt the paths in each notebook's configuration cell to run them elsewhere.
+
+`model_skill_metrics.ipynb` needs [ocean-metrics](https://ocean-metrics.readthedocs.io): `conda install -c conda-forge ocean-metrics`, or `pip install "ocean-metrics[all]" openpyxl` (openpyxl reads the CTD-cast spreadsheet).
 
 ## Documentation site
 
