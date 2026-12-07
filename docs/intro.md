@@ -61,4 +61,5 @@ The six ensemble members release alkalinity in July (CDR1–3) or November (CDR4
 - **`oae_analysis_perlmutter.ipynb`**: a copy of `oae_analysis.ipynb` that reads the intermediate files from Perlmutter.
 - **`mixed_layer_depth_perlmutter.ipynb`**: `mixed_layer_depth.ipynb` with the paths of Perlmutter, followed by the same calculation and figures for the earlier simulation, `Iceland3_MARBL_2024`.
 - **`alk_near_release_perlmutter.ipynb`**: compares the added alkalinity in the upper 10 m within 2 km of the release site between the earlier runs (`Iceland3_MARBL_2024_CDR{n}`) and the r2 runs, on Perlmutter.
+- **`ctd_comparison_perlmutter.ipynb`**: a copy of `ctd_comparison.ipynb` with the paths of Perlmutter, for the `Iceland2_glodap_woa` output.
 - **`detectability_limits.ipynb`**: detectability limits for the OAE signal, from the variability of mooring pH, alkalinity and DIC at station HV10, and moored pCO₂.
