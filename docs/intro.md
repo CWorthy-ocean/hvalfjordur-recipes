@@ -58,8 +58,8 @@ The six ensemble members release alkalinity in July (CDR1–3) or November (CDR4
 - **`mixed_layer_depth.ipynb`**: the seasonal mixed-layer depth following Stevens (2010), used to compute the fraction of added alkalinity in the mixed layer.
 - **`OAE_ensemble.ipynb`**: turns the ROMS output of the ensemble into the intermediate files (inventories, CDR metrics, extrema, mean fields, snapshots) that the analysis plots.
 - **`oae_analysis.ipynb`**: the OAE figures: added alkalinity and its mixed-layer fraction, surface fields and extrema, sensitivity to the carbonate background, cumulative CO₂ uptake and CDR efficiency, and release snapshots.
-- **`OAE_ensemble_perlmutter.ipynb`**: `OAE_ensemble.ipynb` with the paths of Perlmutter. It also saves the 0–96 h mean fields at 2 m, next to those at 1 m.
-- **`oae_analysis_perlmutter.ipynb`**: `oae_analysis.ipynb` reading the intermediate files from Perlmutter, with the mean maps of pH, alkalinity and DIC drawn at 2 m.
+- **`OAE_ensemble_perlmutter.ipynb`**: `OAE_ensemble.ipynb` with the paths of Perlmutter.
+- **`oae_analysis_perlmutter.ipynb`**: `oae_analysis.ipynb` reading the intermediate files from Perlmutter.
 - **`mixed_layer_depth_perlmutter.ipynb`**: `mixed_layer_depth.ipynb` with the paths of Perlmutter, followed by the same calculation and figures for the earlier simulation, `Iceland3_MARBL_2024`.
 - **`alk_near_release_perlmutter.ipynb`**: compares the added alkalinity in the upper 10 m within 2 km of the release site between the earlier runs (`Iceland3_MARBL_2024_CDR{n}`) and the r2 runs, on Perlmutter.
 - **`ctd_comparison_perlmutter.ipynb`**: a copy of `ctd_comparison.ipynb` with the paths of Perlmutter, for the `Iceland2_glodap_woa` output.

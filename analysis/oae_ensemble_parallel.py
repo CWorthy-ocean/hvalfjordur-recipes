@@ -11,7 +11,9 @@ over the data several times. Here it is split by output file instead:
 - a task opens its file with roms-tools, with one model record per dask chunk, and
   computes record by record, so a worker holds one record in memory at a time;
 - a task returns only what the notebook keeps (sums, extrema, 2-D fields), and the
-  notebook process joins the files along time, keeping each time stamp once.
+  notebook process joins the files along time, keeping each time stamp once;
+- with `save_dir`, the result of every file is saved as soon as it is done and reused by
+  the next run, so a session that ends early loses only the files that were in progress.
 
 The numbers come from the same roms-tools code as before: `ROMSOutput.regrid` for the
 regridding and `compute_cdr_metrics` for the CDR metrics.
@@ -20,10 +22,13 @@ The worker functions must live in a module, not in the notebook: the worker proc
 are started fresh ("spawn") and import this file.
 """
 
+import hashlib
+import inspect
+import json
 import multiprocessing
 import os
 import time
-from concurrent.futures import ProcessPoolExecutor
+from concurrent.futures import ProcessPoolExecutor, as_completed
 from concurrent.futures.process import BrokenProcessPool
 from contextlib import contextmanager
 
@@ -49,6 +54,10 @@ SPACE_3D = ["s_rho", "eta_rho", "xi_rho"]
 SPACE_2D = ["eta_rho", "xi_rho"]
 # All rho points but the outermost row and column on each side (the boundary points)
 INTERIOR = {"eta_rho": slice(1, -1), "xi_rho": slice(1, -1)}
+
+# Part of the name of the folder the per-file results are saved in (`save_dir` of map_files).
+# Raise it when a worker function changes what it returns, so older saved results are not reused.
+SAVED_RESULTS_VERSION = 1
 
 _GRID = None  # the roms-tools grid of a worker process, set by _init_worker
 
@@ -86,18 +95,9 @@ def _worker_environment():
                 os.environ[name] = value
 
 
-def map_files(task, files_by_member, grid_path, n_workers, **task_kwargs):
-    """Run `task(path, **task_kwargs)` on every file, `n_workers` files at a time.
-
-    files_by_member: {member: [output files]}. All files of all members are queued at
-    once, so the workers stay busy across members. Yields (member, dataset) in the order
-    of `files_by_member`, where dataset is the member's results joined along time.
-    """
-    n_files = sum(len(files) for files in files_by_member.values())
-    n_processes = max(1, min(int(n_workers), n_files))
-    start = time.time()
-    print(f"  {task.__name__}: {n_files} files on {n_processes} worker processes")
-
+@contextmanager
+def _worker_pool(n_processes, grid_path):
+    """A pool of worker processes; stopped at once if the work in the `with` block fails."""
     with _worker_environment():
         pool = ProcessPoolExecutor(
             max_workers=n_processes,
@@ -107,15 +107,7 @@ def map_files(task, files_by_member, grid_path, n_workers, **task_kwargs):
             initargs=(str(grid_path),),
         )
         try:
-            futures = {
-                member: [pool.submit(task, path, **task_kwargs) for path in files]
-                for member, files in files_by_member.items()
-            }
-            for member, member_futures in futures.items():
-                parts = [future.result() for future in member_futures]
-                member_futures.clear()  # let go of the per-file results once they are joined
-                print(f"  {member}: {len(parts)} files done after {(time.time() - start) / 60:.1f} min")
-                yield member, combine_records(parts)
+            yield pool
         except BrokenProcessPool as error:
             pool.shutdown(wait=False, cancel_futures=True)
             raise RuntimeError(
@@ -129,6 +121,113 @@ def map_files(task, files_by_member, grid_path, n_workers, **task_kwargs):
             pool.shutdown()
 
 
+def map_files(task, files_by_member, grid_path, n_workers, save_dir=None, **task_kwargs):
+    """Run `task(path, **task_kwargs)` on every file, `n_workers` files at a time.
+
+    files_by_member: {member: [output files]}. All files of all members are queued at
+    once, so the workers stay busy across members. Yields (member, dataset) in the order
+    of `files_by_member`, where dataset is the member's results joined along time.
+
+    save_dir: folder to save the result of every file in, as soon as it is done. A later
+    call with the same task, settings and output files reads those results and runs only
+    the files that are missing, so work that was interrupted carries on where it stopped.
+    """
+    if save_dir is not None:
+        yield from _map_files_saved(task, files_by_member, grid_path, n_workers, save_dir, task_kwargs)
+        return
+
+    n_files = sum(len(files) for files in files_by_member.values())
+    n_processes = max(1, min(int(n_workers), n_files))
+    start = time.time()
+    print(f"  {task.__name__}: {n_files} files on {n_processes} worker processes")
+
+    with _worker_pool(n_processes, grid_path) as pool:
+        futures = {
+            member: [pool.submit(task, path, **task_kwargs) for path in files]
+            for member, files in files_by_member.items()
+        }
+        for member, member_futures in futures.items():
+            parts = [future.result() for future in member_futures]
+            member_futures.clear()  # let go of the per-file results once they are joined
+            print(f"  {member}: {len(parts)} files done after {(time.time() - start) / 60:.1f} min")
+            yield member, combine_records(parts)
+
+
+def _map_files_saved(task, files_by_member, grid_path, n_workers, save_dir, task_kwargs):
+    """`map_files` with the result of every file saved in `save_dir` and reused if it is there."""
+    settings = json.dumps(task_kwargs, sort_keys=True, default=lambda value: np.asarray(value).tolist())
+    key = hashlib.sha1(f"{SAVED_RESULTS_VERSION} {settings}".encode()).hexdigest()[:8]
+    folder = os.path.join(save_dir, f"{task.__name__}_{key}")
+    saved = {
+        member: [os.path.join(folder, member, os.path.basename(path)) for path in files]
+        for member, files in files_by_member.items()
+    }
+    todo = [
+        (path, target)
+        for member, files in files_by_member.items()
+        for path, target in zip(files, saved[member])
+        if not _is_saved(path, target)
+    ]
+    n_files = sum(len(files) for files in files_by_member.values())
+    n_done = n_files - len(todo)
+    start = time.time()
+    print(f"  {task.__name__}: {n_files} files, {n_done} of them done earlier (results in {folder})")
+
+    if todo:
+        n_processes = max(1, min(int(n_workers), len(todo)))
+        print(f"  {len(todo)} files on {n_processes} worker processes")
+        with _worker_pool(n_processes, grid_path) as pool:
+            futures = [pool.submit(_save_result, task, path, target, task_kwargs) for path, target in todo]
+            for future in as_completed(futures):
+                target = future.result()
+                n_done += 1
+                minutes = (time.time() - start) / 60
+                print(f"    {n_done} of {n_files} done after {minutes:.1f} min: {os.path.relpath(target, folder)}")
+
+    for member, targets in saved.items():
+        yield member, combine_records([_load_saved(target) for target in targets])
+
+
+def _file_stamp(path):
+    """Size and modification time of a file: a saved result is reused only while they are unchanged."""
+    status = os.stat(path)
+    return f"{status.st_size} bytes, modified {status.st_mtime_ns}"
+
+
+def _is_saved(path, target):
+    """Whether `target` holds the result of the output file `path` as it is now."""
+    if not os.path.exists(target):
+        return False
+    try:
+        with xr.open_dataset(target) as ds:
+            return ds.attrs.get("output_file_stamp") == _file_stamp(path)
+    except Exception:  # not a readable file: run the task again
+        return False
+
+
+def _save_result(task, path, target, task_kwargs):
+    """Run `task` on one output file in a worker process and save its result as `target`."""
+    result = task(path, **task_kwargs)
+    result.attrs["output_file_stamp"] = _file_stamp(path)
+    os.makedirs(os.path.dirname(target), exist_ok=True)
+    encoding = {
+        name: {"zlib": True, "complevel": 1}
+        for name, variable in result.data_vars.items()
+        if variable.ndim >= 3 and variable.dtype.kind == "f"
+    }
+    part = f"{target}.{os.getpid()}.part"  # written under another name first: `target` is always whole
+    result.to_netcdf(part, encoding=encoding)
+    os.replace(part, target)
+    return target
+
+
+def _load_saved(target):
+    """A saved per-file result, in memory, as the task returned it."""
+    ds = xr.load_dataset(target)
+    del ds.attrs["output_file_stamp"]
+    return ds.drop_encoding()
+
+
 def combine_records(parts):
     """Join per-file results along time, sorted, with each time stamp once.
 
@@ -140,8 +239,13 @@ def combine_records(parts):
 
 
 def _open(path):
-    """One output file as a roms-tools ROMSOutput, lazily, one record per chunk."""
-    return ROMSOutput(grid=_GRID, path=[path], use_dask=True, chunks=RECORD_CHUNKS)
+    """One output file as a roms-tools ROMSOutput, lazily, one record per chunk.
+
+    roms-tools before 4.0 has no `chunks` argument and chooses the chunks itself.
+    """
+    if "chunks" in inspect.signature(ROMSOutput).parameters:
+        return ROMSOutput(grid=_GRID, path=[path], use_dask=True, chunks=RECORD_CHUNKS)
+    return ROMSOutput(grid=_GRID, path=[path], use_dask=True)
 
 
 def _compute_by_record(ds):
