@@ -31,7 +31,8 @@ archive/    files from the old layout, kept locally and not tracked (see archive
 | `sf6_observations.ipynb`, `sf6_model.ipynb` | SF₆ tracer release: observations and modelled dye |
 | `model_solution.ipynb` | Currents in the Iceland3 solution |
 | `mixed_layer_depth.ipynb` → `OAE_ensemble.ipynb` → `oae_analysis.ipynb` | OAE ensemble (CDR1–6): mixed-layer depth, pre-processing into intermediate files, figures |
-| `oae_analysis_perlmutter.ipynb` | Copy of `oae_analysis.ipynb` that reads the intermediate files from Perlmutter (`/global/cfs/cdirs/m4632/uheede/`) |
+| `OAE_ensemble_perlmutter.ipynb` | `OAE_ensemble.ipynb` with the paths of Perlmutter (`/global/cfs/cdirs/m4632/uheede/`); also saves the 0–96 h mean fields at 2 m |
+| `oae_analysis_perlmutter.ipynb` | `oae_analysis.ipynb` reading the intermediate files from Perlmutter (`/global/cfs/cdirs/m4632/uheede/`), with the mean maps at 2 m |
 | `mixed_layer_depth_perlmutter.ipynb` | `mixed_layer_depth.ipynb` with the paths of Perlmutter, and the same calculation and figures for the earlier simulation `Iceland3_MARBL_2024` |
 | `alk_near_release_perlmutter.ipynb` | Added alkalinity in the upper 10 m within 2 km of the release site: the earlier runs (`Iceland3_MARBL_2024_CDR{n}`) against the r2 runs, on Perlmutter |
 | `ctd_comparison_perlmutter.ipynb` | Copy of `ctd_comparison.ipynb` with the paths of Perlmutter, for the `Iceland2_glodap_woa` output (`/global/cfs/cdirs/m4632/uheede/Iceland2_glodap_woa`) |

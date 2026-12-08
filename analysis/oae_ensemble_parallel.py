@@ -1,4 +1,5 @@
-"""Parallel processing of the OAE members' ROMS output, for OAE_ensemble.ipynb.
+"""Parallel processing of the OAE members' ROMS output, for OAE_ensemble.ipynb and
+OAE_ensemble_perlmutter.ipynb.
 
 The CDR metrics, the regridded CDR fields and the ensemble extrema all need full 3-D
 fields at every model record (about 60 MB per field and record on the Iceland3 grid).
@@ -61,7 +62,13 @@ def _init_worker(grid_path):
     import dask
 
     dask.config.set(scheduler="synchronous")
-    _GRID = Grid._from_file(grid_path)
+    _GRID = read_grid(grid_path)
+
+
+def read_grid(grid_path):
+    """The roms-tools grid in a grid file, with whichever name this roms-tools has for the reader."""
+    reader = getattr(Grid, "from_file", None) or Grid._from_file
+    return reader(grid_path)
 
 
 @contextmanager
@@ -289,10 +296,26 @@ def cdr_flux_fields(path, depth_levels):
 
 
 # ==========================================================================================
-# Ensemble extrema and 1 m fields (section 6)
+# Ensemble extrema and near-surface fields (section 6)
 # ==========================================================================================
-def bgc_extrema_and_fields(path, depth_levels):
-    """ALK and DIC anomalies of one bgc file: domain maxima and the fields at 1 m.
+def _at_field_depths(field, field_depths):
+    """`field` at 1 m, or at every depth of `field_depths` along a `depth` dimension."""
+    if field_depths is None:
+        return field.sel(depth=1, method="nearest")
+    wanted = np.asarray(field_depths, dtype=float)
+    picked = field.sel(depth=wanted, method="nearest")
+    if not np.allclose(picked["depth"].values, wanted):
+        raise ValueError(
+            f"field_depths {wanted.tolist()} must all be among the regridding depths {field['depth'].values.tolist()}"
+        )
+    return picked.assign_coords(depth=wanted)
+
+
+def bgc_extrema_and_fields(path, depth_levels, field_depths=None):
+    """ALK and DIC anomalies of one bgc file: domain maxima and the fields at fixed depths.
+
+    The fields are returned at 1 m. With `field_depths` (m, each one of `depth_levels`)
+    they are returned at those depths instead, along a `depth` dimension.
 
     The anomaly is formed on the model grid and then regridded. Regridding is linear, so
     this equals the difference of the two regridded fields, at half the regridding work.
@@ -317,22 +340,26 @@ def bgc_extrema_and_fields(path, depth_levels):
         return xr.Dataset(
             {
                 "max_ALK_anom": alk_anom.max(volume),
-                "max_ALK_surface_anom": alk_anom.isel(depth=0).max(["lat", "lon"]),
+                "max_ALK_surface_anom": alk_anom.isel(depth=0, drop=True).max(["lat", "lon"]),
                 "max_DIC_anom": dic_anom.max(volume),
                 # reset_coords: drop the depth, lat and lon of that cell, which change in time
                 "DIC_anom_at_max_ALK": dic_anom.isel(at_max_alk).reset_coords(drop=True),
-                "ALK_anom": alk_anom.sel(depth=1, method="nearest"),
-                "DIC_anom": dic_anom.sel(depth=1, method="nearest"),
+                "ALK_anom": _at_field_depths(alk_anom, field_depths),
+                "DIC_anom": _at_field_depths(dic_anom, field_depths),
             }
         )
 
     # One record in memory at a time, as in _compute_by_record
     records = [extrema_and_fields(regridded.isel(time=[i]).compute()) for i in range(regridded.sizes["time"])]
-    return xr.concat(records, dim="time").drop_vars("depth", errors="ignore")
+    result = xr.concat(records, dim="time")
+    return result.drop_vars("depth", errors="ignore") if field_depths is None else result
 
 
-def dia_extrema_and_fields(path, depth_levels):
-    """pH and the surface pCO2 anomaly of one bgc_dia file: domain extrema and fields."""
+def dia_extrema_and_fields(path, depth_levels, field_depths=None):
+    """pH and the surface pCO2 anomaly of one bgc_dia file: domain extrema and fields.
+
+    pH is returned at 1 m, or with `field_depths` at those depths along a `depth` dimension.
+    """
     roms_output = _open(path)
     ds = roms_output.ds
     ds["pCO2SURF_anom"] = ds["pCO2SURF"] - ds["pCO2SURF_ALT_CO2"]
@@ -345,7 +372,8 @@ def dia_extrema_and_fields(path, depth_levels):
             "min_pCO2SURF_anom": pco2_anom.min(["lat", "lon"]),
             "max_pH": ph.max(["depth", "lat", "lon"]),
             "pCO2SURF_anom": pco2_anom,
-            "pH": ph.sel(depth=1, method="nearest"),
+            "pH": _at_field_depths(ph, field_depths),
         }
     )
-    return _compute_by_record(result).drop_vars("depth", errors="ignore")
+    result = _compute_by_record(result)
+    return result.drop_vars("depth", errors="ignore") if field_depths is None else result
