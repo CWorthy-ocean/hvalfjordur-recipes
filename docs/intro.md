@@ -46,6 +46,7 @@ Each domain is described by a C-Star **forge blueprint**, and its runs by one or
 - **`pCO2_bias_calculation.ipynb`**: quantifies the surface pCO₂ bias that follows from mean-state errors in the model.
 - **`sf6_observations.ipynb`**: the SF₆ tracer observations from the July 2024 field trial, where SF₆ was released as a passive analogue of an alkalinity plume.
 - **`sf6_model.ipynb`**: compares the modelled passive dye (Iceland2) with the observed SF₆.
+- **`sf6_comparison.ipynb`**: draws the observed SF₆ and the modelled dye against longitude in one figure, as two panels (with and without a limit on the SF₆ axis) and as one panel with the observations as lines over the model as filled areas, each with the median longitudes of the survey days.
 
 ## Model solution
 
