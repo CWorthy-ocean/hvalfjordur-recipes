@@ -25,12 +25,15 @@ archive/    files from the old layout, kept locally and not tracked (see archive
 | Notebook | Content |
 |---|---|
 | `site_description.ipynb`, `grid_overview.ipynb`, `wind_conditions.ipynb` | Site, nested grids, wind and tidal conditions |
+| `wind_conditions_perlmutter.ipynb` | `wind_conditions.ipynb` with the paths of Perlmutter |
 | `ssh_comparison.ipynb`, `velocity_analysis.ipynb` | Sea level and currents vs. tide gauge and ADCP |
+| `velocity_analysis_perlmutter.ipynb` | `velocity_analysis.ipynb` with the paths of Perlmutter |
 | `ctd_comparison.ipynb`, `bgc_analysis.ipynb`, `pCO2_bias_calculation.ipynb` | Hydrography, carbonate system and nutrients vs. CTD, bottle and mooring data |
 | `bgc_analysis_fast.ipynb` | Same figures as `bgc_analysis.ipynb`, reading only the model records at the observation dates (with `bgc_station_parallel.py`); set up for the `Iceland2_glodap_woa` output on Perlmutter |
 | `sf6_observations.ipynb`, `sf6_model.ipynb` | SF₆ tracer release: observations and modelled dye |
 | `sf6_comparison.ipynb` | Observed SF₆ and modelled dye along the fjord in one figure: two panels, the same without a limit on the SF₆ axis, and both in one panel |
-| `model_solution.ipynb` | Currents in the Iceland3 solution |
+| `model_solution.ipynb` | Currents in the Iceland3 solution (July 2024 run, `iceland3-jul2024`) |
+| `model_solution_perlmutter.ipynb` | `model_solution.ipynb` with the paths of Perlmutter |
 | `mixed_layer_depth.ipynb` → `OAE_ensemble.ipynb` → `oae_analysis.ipynb` | OAE ensemble (CDR1–6): mixed-layer depth, pre-processing into intermediate files, figures |
 | `OAE_ensemble_perlmutter.ipynb` | `OAE_ensemble.ipynb` with the paths of Perlmutter (`/global/cfs/cdirs/m4632/uheede/`) |
 | `oae_analysis_perlmutter.ipynb` | `oae_analysis.ipynb` reading the intermediate files from Perlmutter (`/global/cfs/cdirs/m4632/uheede/`) |

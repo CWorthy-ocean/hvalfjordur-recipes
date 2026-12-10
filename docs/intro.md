@@ -35,11 +35,13 @@ Each domain is described by a C-Star **forge blueprint**, and its runs by one or
 - **`site_description.ipynb`**: site-description plots for Hvalfjörður: bathymetry, regional setting, local forcing (wind roses, sea-level anomalies), and the locations of the CTD casts and moorings used for model validation.
 - **`grid_overview.ipynb`**: maps the outlines of the four nested grids.
 - **`wind_conditions.ipynb`**: wind forcing and sea-surface-height variability during the July and November windows of the Iceland3 simulation, including tidal-range statistics, to characterize the conditions of the release windows.
+- **`wind_conditions_perlmutter.ipynb`**: `wind_conditions.ipynb` with the paths of Perlmutter.
 
 ## Model–observation comparison
 
 - **`ssh_comparison.ipynb`**: compares Grundartangi tide-gauge sea level with the modelled sea-surface height.
-- **`velocity_analysis.ipynb`**: compares observed currents (ADCP) with ROMS output: time series, current roses, spectra of tidal and subtidal variability, and vertical profiles.
+- **`velocity_analysis.ipynb`**: compares observed currents (ADCP) with the 10-minute velocities of the Iceland2 10-minute velocity run (`iceland2_10min_velocity_fixgrid`): time series, current roses, spectra of tidal and subtidal variability, and vertical profiles.
+- **`velocity_analysis_perlmutter.ipynb`**: `velocity_analysis.ipynb` with the paths of Perlmutter.
 - **`ctd_comparison.ipynb`**: compares the SEANOE CTD profiles and HAFRO station time series in Hvalfjörður with the Iceland2 solution: temperature and salinity profiles, sections and monthly evolution, chlorophyll and oxygen.
 - **`bgc_analysis.ipynb`**: compares observed (SEANOE discrete samples) and modelled dissolved inorganic carbon, alkalinity, nutrients and oxygen at the HV stations along Hvalfjörður, and the moored pCO₂ sensor with the modelled surface pCO₂ (November 2024).
 - **`bgc_analysis_fast.ipynb`**: the same comparison and figures as `bgc_analysis.ipynb`, but it regrids only the model records nearest to the observation dates, and only at the stations, so it runs much faster.
@@ -50,7 +52,8 @@ Each domain is described by a C-Star **forge blueprint**, and its runs by one or
 
 ## Model solution
 
-- **`model_solution.ipynb`**: currents in the Iceland3 solution in Hvalfjörður: time-mean velocities on depth levels, as maps and sections.
+- **`model_solution.ipynb`**: currents in the Iceland3 solution in Hvalfjörður (July 2024 run, `iceland3-jul2024`): time-mean velocities on depth levels, as maps and sections.
+- **`model_solution_perlmutter.ipynb`**: `model_solution.ipynb` with the paths of Perlmutter.
 
 ## Ocean alkalinity enhancement
 
