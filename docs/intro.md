@@ -42,7 +42,7 @@ Each domain is described by a C-Star **forge blueprint**, and its runs by one or
 - **`velocity_analysis.ipynb`**: compares observed currents (ADCP) with ROMS output: time series, current roses, spectra of tidal and subtidal variability, and vertical profiles.
 - **`ctd_comparison.ipynb`**: compares the SEANOE CTD profiles and HAFRO station time series in Hvalfjörður with the Iceland2 solution: temperature and salinity profiles, sections and monthly evolution, chlorophyll and oxygen.
 - **`bgc_analysis.ipynb`**: compares observed (SEANOE discrete samples) and modelled dissolved inorganic carbon, alkalinity, nutrients and oxygen at the HV stations along Hvalfjörður, and the moored pCO₂ sensor with the modelled surface pCO₂ (November 2024).
-- **`bgc_analysis_fast.ipynb`**: the same comparison and figures as `bgc_analysis.ipynb`, but it regrids only the model records nearest to the observation dates, in parallel, so it runs much faster.
+- **`bgc_analysis_fast.ipynb`**: the same comparison and figures as `bgc_analysis.ipynb`, but it regrids only the model records nearest to the observation dates, and only at the stations, so it runs much faster.
 - **`pCO2_bias_calculation.ipynb`**: quantifies the surface pCO₂ bias that follows from mean-state errors in the model.
 - **`sf6_observations.ipynb`**: the SF₆ tracer observations from the July 2024 field trial, where SF₆ was released as a passive analogue of an alkalinity plume.
 - **`sf6_model.ipynb`**: compares the modelled passive dye (Iceland2) with the observed SF₆.
