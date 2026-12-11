@@ -50,6 +50,24 @@ Each domain is described by a C-Star **forge blueprint**, and its runs by one or
 - **`sf6_model.ipynb`**: compares the modelled passive dye (Iceland2) with the observed SF₆.
 - **`sf6_comparison.ipynb`**: draws the observed SF₆ and the modelled dye against longitude in one figure, as two panels (with and without a limit on the SF₆ axis) and as one panel with the observations as lines over the model as filled areas, each with the median longitudes of the survey days.
 
+### Skill metrics table with ocean-metrics
+
+`model_skill_metrics.ipynb` puts the agreement between the Iceland2 simulation and all the SEANOE observations into one table: R², RMSE, and bias by season, at the surface (0–5 m) and over the full column (0–65 m), for temperature, salinity, alkalinity, DIC, nutrients, oxygen and the ADCP velocities.
+
+The table is computed with [ocean-metrics](https://github.com/CWorthy-ocean/ocean-metrics) ([documentation](https://ocean-metrics.readthedocs.io)), a Python package for comparing ocean models with observations. It reads the model output and the observations through [intake](https://intake.readthedocs.io) catalogs, matches the model to each observation in space and time, and computes the metrics. Units, depth conventions, quality flags and time windows are handled by the package.
+
+To produce the table:
+
+1. **Install ocean-metrics** in the environment the notebook runs in: `conda install -c conda-forge ocean-metrics`, or `pip install "ocean-metrics[all]" openpyxl` (openpyxl reads the CTD-cast spreadsheet).
+2. **Set the paths** in the notebook's first code cell. They point at the model output on Anvil: the daily restart files of the Iceland2 run `iceland2_glodap_woa` (temperature, salinity and the BGC tracers), the 10-minute averages of the run `iceland2_10min_velocity_fixgrid` (for the ADCP comparison), and the grid file of each.
+3. **Run the notebook from top to bottom.** It does three things:
+   - `om.build.ensure_catalog` writes a catalog of the model output to `catalogs/` and an index of the files to `refs/`. If the output has changed since the last run, the catalog is rebuilt.
+   - `om.compare` matches the model with every observation source for each variable, depth range and season. The first run reads the model output and stores the matches in `cache/`; later runs reuse them and take minutes.
+   - `om.table` pools the matches and prints the table.
+4. **Export the table** if you need it elsewhere: `tbl.save("skill.tex")` writes LaTeX, and `.md`, `.html` and `.csv` work the same way.
+
+The observation catalogs are in `catalogs/`, and `catalogs/README.md` lists their sources and the choices built into them. The observations download on first use, except the CTD casts, which are read from a local copy on Anvil for now. The model catalogs, `refs/` and `cache/` hold absolute paths and are not tracked by git.
+
 ## Model solution
 
 - **`model_solution.ipynb`**: currents in the Iceland3 solution in Hvalfjörður (July 2024 run, `iceland3-jul2024`): time-mean velocities on depth levels with the tides filtered out, as maps and sections.
