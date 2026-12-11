@@ -9,6 +9,7 @@ project:
   # github: https://github.com/CWorthy-Ocean/hvalfjordur-recipes  # set once the repository exists
   exclude:
     - archive/**
+    - analysis/archive/**
   toc:
     - file: docs/intro.md
     - title: Model setup
@@ -31,10 +32,9 @@ project:
         - file: analysis/ssh_comparison.ipynb
         - file: analysis/velocity_analysis.ipynb
         - file: analysis/ctd_comparison.ipynb
-        - file: analysis/bgc_analysis.ipynb
+        - file: analysis/bgc_analysis_fast.ipynb
         - file: analysis/pCO2_bias_calculation.ipynb
-        - file: analysis/sf6_observations.ipynb
-        - file: analysis/sf6_model.ipynb
+        - file: analysis/sf6_comparison.ipynb
     - title: Model solution
       children:
         - file: analysis/model_solution.ipynb
