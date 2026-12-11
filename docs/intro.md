@@ -52,7 +52,7 @@ Each domain is described by a C-Star **forge blueprint**, and its runs by one or
 
 ## Model solution
 
-- **`model_solution.ipynb`**: currents in the Iceland3 solution in Hvalfjörður (July 2024 run, `iceland3-jul2024`): time-mean velocities on depth levels, as maps and sections.
+- **`model_solution.ipynb`**: currents in the Iceland3 solution in Hvalfjörður (July 2024 run, `iceland3-jul2024`): time-mean velocities on depth levels with the tides filtered out, as maps and sections.
 - **`model_solution_perlmutter.ipynb`**: `model_solution.ipynb` with the paths of Perlmutter.
 
 ## Ocean alkalinity enhancement
