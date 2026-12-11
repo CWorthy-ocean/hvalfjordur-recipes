@@ -1,6 +1,9 @@
 # Introduction
 
-This is the companion to the manuscript on modelling ocean alkalinity enhancement (OAE) in Hvalfjörður, Iceland. It collects the recipes used to set up and run a nested Regional Ocean Modeling System (ROMS-MARBL) configuration with [C-Star](https://github.com/CWorthy-ocean/C-Star), the notebooks that compare the model with field observations, and the analysis of the OAE experiments.
+This book serves two purposes.
+
+- **A guide to reproducing the work.** Follow it if you wish to rebuild the Hvalfjörður model domains and repeat the analysis of their output. It holds the recipes to set up and run the nested Regional Ocean Modeling System (ROMS-MARBL) configuration with [C-Star](https://github.com/CWorthy-ocean/C-Star), the notebooks that compare the model with field observations, and the analysis of the ocean alkalinity enhancement (OAE) experiments.
+- **A companion to the manuscript** on modelling OAE in Hvalfjörður, Iceland. The figures and tables of the manuscript's model evaluation and OAE analysis come from the notebooks collected here, which also record the steps the manuscript only summarizes.
 
 % A figure of a photograph of some mountains, followed by a caption
 :::{figure} ../images/20240718_THRAINN_534860.jpg
@@ -8,6 +11,19 @@ This is the companion to the manuscript on modelling ocean alkalinity enhancemen
 
 A photograph of Hvalfjörður, Iceland. July 2024
 :::
+
+## How to use this book
+
+To reproduce the work, follow the sections in the order they appear:
+
+1. **Model setup.** Build the four nested domains and run them, from Iceland0 down to Iceland3. [](../setup/README.md) gives the order of operations, the files for each experiment, and the files that are still to be added.
+2. **Observations.** Download and stage the SEANOE field datasets.
+3. **Site and grids, model–observation comparison, model solution.** Describe the site and evaluate the simulations against the observations.
+4. **Ocean alkalinity enhancement.** Run the OAE ensemble and analyze it; the notebooks of that section run in a fixed order.
+
+If you are reading alongside the manuscript, the sections below list every notebook with what it computes, so you can go straight to the one behind a given result.
+
+The notebooks read model output and intermediate files from absolute paths on Anvil, and those named `_perlmutter` are copies with the paths of Perlmutter. To run a notebook elsewhere, change the paths in its configuration cell. The model output and the forcing files are not stored in the repository.
 
 ## Model setup
 
