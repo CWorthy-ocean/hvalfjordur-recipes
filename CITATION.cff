@@ -1,0 +1,25 @@
+cff-version: "1.2.0"
+message: If you use these recipes or notebooks, please cite them as below.
+title: "hvalfjordur-recipes: model setup and analysis for ocean alkalinity enhancement in Hvalfjörður, Iceland"
+type: software
+abstract: >-
+  Recipes to set up and run the nested ROMS-MARBL simulations of Hvalfjörður, Iceland, with C-Star,
+  and notebooks to evaluate the model and analyze the ocean alkalinity enhancement experiments.
+  Companion to the manuscript on modelling ocean alkalinity enhancement in Hvalfjörður.
+authors:
+- family-names: Heede
+  given-names: Ulla K.
+  orcid: "https://orcid.org/0000-0002-3241-0552"
+- family-names: Thyng
+  given-names: Kristen M.
+  orcid: "https://orcid.org/0000-0002-8746-614X"
+repository-code: "https://github.com/CWorthy-ocean/hvalfjordur-recipes"
+license: Apache-2.0
+keywords:
+  - oceanography
+  - ROMS
+  - MARBL
+  - C-Star
+  - carbon dioxide removal
+  - ocean alkalinity enhancement
+  - Hvalfjörður

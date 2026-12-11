@@ -53,6 +53,10 @@ The notebooks are published as a [MyST / Jupyter Book](https://mystmd.org) site;
 
 `.github/workflows/deploy.yml` builds the site and deploys it to GitHub Pages on every push to `main`.
 
+## License and citation
+
+The code and notebooks are released under the [Apache License 2.0](LICENSE). To cite this repository, use the entry in [CITATION.cff](CITATION.cff) (on GitHub: "Cite this repository" in the sidebar).
+
 ## Status
 
 Work in progress towards resubmission:
