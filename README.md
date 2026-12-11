@@ -57,6 +57,11 @@ The notebooks are published as a [MyST / Jupyter Book](https://mystmd.org) site;
 
 The code and notebooks are released under the [Apache License 2.0](LICENSE). To cite this repository, use the entry in [CITATION.cff](CITATION.cff) (on GitHub: "Cite this repository" in the sidebar).
 
+The repository is archived on Zenodo:
+
+- Release `Manuscript_submission_1_v2`, the version that accompanies the revised manuscript: [10.5281/zenodo.25101383](https://doi.org/10.5281/zenodo.25101383)
+- All versions (always resolves to the latest release): [10.5281/zenodo.25101284](https://doi.org/10.5281/zenodo.25101284)
+
 ## Status
 
 Work in progress towards resubmission:

@@ -14,6 +14,14 @@ authors:
   given-names: Kristen M.
   orcid: "https://orcid.org/0000-0002-8746-614X"
 repository-code: "https://github.com/CWorthy-ocean/hvalfjordur-recipes"
+doi: 10.5281/zenodo.25101284
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25101284
+    description: All versions; always resolves to the latest release
+  - type: doi
+    value: 10.5281/zenodo.25101383
+    description: Release Manuscript_submission_1_v2, the version that accompanies the revised manuscript
 license: Apache-2.0
 keywords:
   - oceanography
