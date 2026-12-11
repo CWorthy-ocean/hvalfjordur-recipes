@@ -1,0 +1,58 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/CWorthy-ocean/C-Star/refs/heads/main/docs/schemas/wp/workplan_schema.1.0.0.json
+#
+# Iceland3 (50 m Hvalfjordur child domain), July 2024, on tanagra with C-Star 0.16.1.
+#
+#   nest_ic   interpolates the corrected Iceland2 restart of 2024-07-01 onto the
+#             Iceland3 grid (the "nest conversion")
+#   iceland3  runs ROMS-MARBL for the month:
+#               continue-from  initial state from nest_ic
+#               nest-from      boundary files from the corrected Iceland2 child_bry set
+#
+# Inputs were corrected for the Iceland2 ALK/DIC error with
+# /mnt/cooltub/cw/user/ullaheede/iceland3/scripts/correct_alk_dic.py
+#
+# Check and run (from the cstar_ice environment):
+#   ulimit -n 65536     # the default limit of 1024 open files is too low for mpirun
+#   cstar workplan check iceland3_jul2024.yaml
+#   cstar workplan run   iceland3_jul2024.yaml --run-id iceland3-jul2024
+#   cstar workplan status iceland3-jul2024
+#
+# The run step uses 128 MPI ranks (16 x 8), one per physical core on tanagra
+# (128 cores, 256 threads); the blueprint partitioning is set to match.
+name: iceland3-jul2024
+description: Iceland3 nested in corrected Iceland2 output, 2024-07-01 to 2024-08-01
+state: draft
+
+compute_environment:
+  launcher: local
+
+steps:
+  - name: nest_ic
+    application: nest_ic
+    blueprint: inline
+    blueprint_overrides:
+      parent_grid: /mnt/cooltub/cw/cstar-forge-data/Iceland2_rstfiles/Iceland2_NEW_customriver_Iceland2_NEW_256procs_grid.nc
+      parent_rst: /mnt/cooltub/cw/cstar-forge-data/Iceland2_rstfiles_corrected/output_rst.20240701000000.nc
+      child_grid: /mnt/cooltub/cw/cstar-forge-data/Iceland3_blueprint/input_data/Iceland3_256procs_grid.nc
+      pio: true
+    compute_overrides:
+      local:
+        max_walltime: "06:00:00"
+
+  - name: iceland3
+    application: roms_marbl
+    blueprint: /mnt/cooltub/cw/user/ullaheede/iceland3/blueprint/B_Iceland3_256procs_tanagra.yaml
+    depends_on:
+      - nest_ic
+    blueprint_overrides:
+      runtime_params:
+        start_date: "2024-07-01T00:00:00"
+        end_date: "2024-08-01T00:00:00"
+    directives:
+      continue-from:
+        step: nest_ic
+      nest-from:
+        path: /mnt/cooltub/cw/cstar-forge-data/Iceland2_bryfiles_corrected/202407
+    compute_overrides:
+      local:
+        max_walltime: "190:00:00"  # the local launcher default is 10 minutes

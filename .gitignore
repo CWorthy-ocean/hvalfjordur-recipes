@@ -1,5 +1,6 @@
-# Files from the old layout, kept locally only (see archive/README.md)
-archive/
+# Files from the old layout, kept locally only (see archive/README.md).
+# Only the top-level folder: analysis/archive/ is tracked.
+/archive/
 
 # Observational data downloaded and unpacked by data/obs_data_staging.ipynb
 data/raw/
