@@ -1,0 +1,123 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/CWorthy-ocean/C-Star/refs/heads/main/docs/schemas/bp/roms_marbl/roms_marbl_schema.3.0.0.json
+name: Iceland3_256procs
+description: Iceland3 blueprint, paths and ROMS ref updated for tanagra / C-Star 0.16.1
+application: roms_marbl
+state: notset
+schema_version: 3.0.0
+working_dir: /mnt/cooltub/cw/user/ullaheede/cstar/_roms_bp_runs/Iceland3_256procs
+valid_start_date: '2024-06-15T00:00:00'
+valid_end_date: '2024-11-30T00:00:00'
+code:
+  roms:
+    documentation: ''
+    locked: false
+    location: https://github.com/CWorthy-ocean/ucla-roms.git
+    commit: fc2b6d843fcb4965aef09186de9ef8b513e23127
+    branch: ''
+  run_time:
+    documentation: ''
+    locked: false
+    location: /mnt/cooltub/cw/user/ullaheede/iceland3/blueprint/builds/run-time
+    commit: ''
+    branch: na
+    filter:
+      directory: ''
+      files:
+      - marbl_in
+      - namelist.nml
+  compile_time:
+    documentation: ''
+    locked: false
+    location: /mnt/cooltub/cw/user/ullaheede/iceland3/blueprint/builds/compile-time
+    commit: ''
+    branch: na
+    filter:
+      directory: ''
+      files:
+      - cppdefs.opt
+  marbl:
+    documentation: ''
+    locked: false
+    location: https://github.com/CWorthy-ocean/MARBL.git
+    commit: marbl0.45.0-max-it-10
+    branch: ''
+  pio:
+    documentation: ''
+    locked: false
+    location: https://github.com/CWorthy-ocean/ParallelIO.git
+    commit: 2.7.1-fork
+    branch: ''
+initial_conditions:
+  documentation: Placeholder for a child domain with no generated initial conditions;
+    C-Star's 'nest-from' directive replaces this with the parent-derived initial state
+    at run time.
+  locked: false
+  data:
+  - location: cstar-forge:child-domain-initial-conditions-placeholder
+    partitioned: false
+grid:
+  documentation: ''
+  locked: false
+  data:
+  - location: /mnt/cooltub/cw/cstar-forge-data/Iceland3_blueprint/input_data/Iceland3_256procs_grid.nc
+    partitioned: false
+forcing:
+  boundary:
+    documentation: ''
+    locked: false
+    data: []
+  surface:
+    documentation: ''
+    locked: false
+    data:
+    - location: /mnt/cooltub/cw/cstar-forge-data/Iceland3_blueprint/input_data/Iceland3_256procs_surface-physics_202406.nc
+      partitioned: false
+    - location: /mnt/cooltub/cw/cstar-forge-data/Iceland3_blueprint/input_data/Iceland3_256procs_surface-physics_202407.nc
+      partitioned: false
+    - location: /mnt/cooltub/cw/cstar-forge-data/Iceland3_blueprint/input_data/Iceland3_256procs_surface-physics_202408.nc
+      partitioned: false
+    - location: /mnt/cooltub/cw/cstar-forge-data/Iceland3_blueprint/input_data/Iceland3_256procs_surface-physics_202409.nc
+      partitioned: false
+    - location: /mnt/cooltub/cw/cstar-forge-data/Iceland3_blueprint/input_data/Iceland3_256procs_surface-physics_202410.nc
+      partitioned: false
+    - location: /mnt/cooltub/cw/cstar-forge-data/Iceland3_blueprint/input_data/Iceland3_256procs_surface-physics_202411.nc
+      partitioned: false
+    - location: /mnt/cooltub/cw/cstar-forge-data/Iceland3_blueprint/input_data/Iceland3_256procs_surface-bgc-unified_clim.nc
+      partitioned: false
+    - location: /mnt/cooltub/cw/cstar-forge-data/Iceland3_blueprint/input_data/Iceland3_256procs_surface-bgc-mbl_co2_2024.nc
+      partitioned: false
+    - location: /mnt/cooltub/cw/cstar-forge-data/Iceland3_blueprint/input_data/Iceland3_256procs_surface-restoring_clim.nc
+      partitioned: false
+  tidal:
+    documentation: ''
+    locked: false
+    data:
+    - location: /mnt/cooltub/cw/cstar-forge-data/Iceland3_blueprint/input_data/Iceland3_256procs_tidal.nc
+      partitioned: false
+  river:
+    documentation: ''
+    locked: false
+    data:
+    - location: /mnt/cooltub/cw/user/ullaheede/iceland3/river/Iceland3_river_combined.nc
+      partitioned: false
+partitioning:
+  documentation: ''
+  locked: false
+  n_procs_x: 16
+  n_procs_y: 8
+  use_pio: true
+  auto_tiling: false
+runtime_params:
+  documentation: ''
+  locked: false
+  start_date: '2024-06-15T00:00:00'
+  end_date: '2024-11-30T00:00:00'
+  checkpoint_frequency: 1d
+namelist_overrides:
+  pio_settings:
+    pio_stride: 128
+  time_stepping:
+    dt: 6.0
+    ninfo: 1000
+  marbl_biogeochemistry_settings:
+    marbl_timestep: 18.0
