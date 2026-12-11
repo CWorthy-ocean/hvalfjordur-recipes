@@ -27,6 +27,7 @@ project:
         - file: analysis/wind_conditions.ipynb
     - title: Model–observation comparison
       children:
+        - file: analysis/model_skill_metrics.ipynb
         - file: analysis/ssh_comparison.ipynb
         - file: analysis/velocity_analysis.ipynb
         - file: analysis/ctd_comparison.ipynb

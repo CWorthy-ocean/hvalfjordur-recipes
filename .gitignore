@@ -5,6 +5,13 @@ archive/
 data/raw/
 data/staged/
 
+# ocean-metrics: model catalogs, kerchunk references and the comparison cache, built by
+# analysis/model_skill_metrics.ipynb (they hold absolute paths; the SEANOE catalogs are tracked)
+refs/
+cache/
+catalogs/iceland2*.yaml
+catalogs/*.sources.json
+
 # Build output and editor files
 **/_build
 **/__pycache__

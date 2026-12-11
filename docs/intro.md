@@ -45,6 +45,7 @@ Each domain is described by a C-Star **forge blueprint**, and its runs by one or
 ## Observations
 
 - **`obs_data_staging.ipynb`**: downloads the SEANOE Hvalfjörður datasets (CTD profiles, discrete samples, mooring CTD and ADCP data) into `data/raw/` and unpacks them into `data/staged/`.
+- **`catalogs/`** (not a notebook): the five intake catalogs through which [ocean-metrics](https://github.com/CWorthy-ocean/ocean-metrics) reads the SEANOE observations for `model_skill_metrics.ipynb`: discrete samples, bottle O₂, CTD casts, moored CTDs and ADCPs. `catalogs/README.md` lists their sources and the choices built into them.
 
 ## Site and grids
 
@@ -55,6 +56,7 @@ Each domain is described by a C-Star **forge blueprint**, and its runs by one or
 
 ## Model–observation comparison
 
+- **`model_skill_metrics.ipynb`**: a table of skill metrics (R², RMSE, and bias by season) for the Iceland2 run against all the SEANOE observations, at the surface and over the full column. It covers temperature, salinity, alkalinity, DIC, nutrients, oxygen and ADCP velocities, and is computed with [ocean-metrics](https://github.com/CWorthy-ocean/ocean-metrics).
 - **`ssh_comparison.ipynb`**: compares Grundartangi tide-gauge sea level with the modelled sea-surface height.
 - **`velocity_analysis.ipynb`**: compares observed currents (ADCP) with the 10-minute velocities of the Iceland2 10-minute velocity run (`iceland2_10min_velocity_fixgrid`): time series, current roses, spectra of tidal and subtidal variability, and vertical profiles.
 - **`velocity_analysis_perlmutter.ipynb`**: `velocity_analysis.ipynb` with the paths of Perlmutter.
